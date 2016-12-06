@@ -1,0 +1,1 @@
+<p align="center">[[Home|Home]] &bull; <a href="#">Calendar</a> &bull; <a href="#">Canvas</a> &bull; <a href="#">Piazza</a></p>
