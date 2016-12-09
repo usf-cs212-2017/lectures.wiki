@@ -6,17 +6,17 @@
   <td nowrap><sup>01</sup></td>
   <td width="33%">
     <sup>01/23 Monday</sup><br/>
-    [[Pending]]
+    [[Syllabus]], [[Introduction]]
   </td>
 
   <td width="33%">
     <sup>01/25 Wednesday</sup><br/>
-    [[Pending]]
+    [[File NIO]], [[Exceptions]]
   </td>
 
   <td width="33%">
     <sup>01/27 Friday</sup><br/>
-    [[Pending]]<br/>
+    [[Lab: Argument Parser]]<br/>
     <div align="right"><sub>Add Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 </tr>
@@ -26,17 +26,17 @@
   <td nowrap><sup>02</sup></td>
   <td width="33%">
     <sup>01/30 Monday</sup><br/>
-    [[Pending]]
+    [[Data Structures]]
   </td>
 
   <td width="33%">
     <sup>02/01 Wednesday</sup><br/>
-    [[Pending]]
+    [[Iteration]], [[Search]]
   </td>
 
   <td width="33%">
     <sup>02/03 Friday</sup><br/>
-    [[Pending]]
+    [[Lab: Word Index]]
   </td>
 </tr>
 
@@ -45,17 +45,17 @@
   <td nowrap><sup>03</sup></td>
   <td width="33%">
     <sup>02/06 Monday</sup><br/>
-    [[Pending]]
+    [[Regular Expressions]]
   </td>
 
   <td width="33%">
     <sup>02/08 Wednesday</sup><br/>
-    [[Pending]]
+    [[Unit Testing]]
   </td>
 
   <td width="33%">
     <sup>02/10 Friday</sup><br/>
-    [[Pending]]<br/>
+    [[Lab: HTML Parser]]<br/>
     <div align="right"><sub>Drop Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 </tr>
@@ -65,17 +65,17 @@
   <td nowrap><sup>04</sup></td>
   <td width="33%">
     <sup>02/13 Monday</sup><br/>
-    [[Pending]]
+    [[HTTP]], [[Sockets]]
   </td>
 
   <td width="33%">
     <sup>02/15 Wednesday</sup><br/>
-    [[Pending]]
+    [[OO Programming]]
   </td>
 
   <td width="33%">
     <sup>02/17 Friday</sup><br/>
-    [[Pending]]
+    [[Lab: HTML Fetcher]]
   </td>
 </tr>
 
@@ -91,12 +91,12 @@
 
   <td width="33%">
     <sup>02/22 Wednesday</sup><br/>
-    [[Pending]]
+    [[References]], [[Mutability]]
   </td>
 
   <td width="33%">
     <sup>02/24 Friday</sup><br/>
-    [[Pending]]
+    [[Lab: OOP]]
   </td>
 </tr>
 
@@ -105,17 +105,17 @@
   <td nowrap><sup>06</sup></td>
   <td width="33%">
     <sup>02/27 Monday</sup><br/>
-    [[Pending]]
+    [[Inheritance Hierarchy]]
   </td>
 
   <td width="33%">
     <sup>03/01 Wednesday</sup><br/>
-    [[Pending]]
+    [[Abstract and Nested Classes]]
   </td>
 
   <td width="33%">
     <sup>03/03 Friday</sup><br/>
-    [[Pending]]
+    [[Lab: URL Sorter]]
   </td>
 </tr>
 
@@ -152,18 +152,18 @@
   <td nowrap><sup>09</sup></td>
   <td width="33%">
     <sup>03/20 Monday</sup><br/>
-    [[Pending]]<br/>
+    [[Logging]], [[Assertions]]<br/>
     :checkered_flag: [[Project 2 Checkpoint|Project 2]]
   </td>
 
   <td width="33%">
     <sup>03/22 Wednesday</sup><br/>
-    [[Pending]]
+    [[Multithreading]]
   </td>
 
   <td width="33%">
     <sup>03/24 Friday</sup><br/>
-    [[Pending]]
+    [[Lab: Threads]]
   </td>
 </tr>
 
@@ -172,17 +172,17 @@
   <td nowrap><sup>10</sup></td>
   <td width="33%">
     <sup>03/27 Monday</sup><br/>
-    [[Pending]]
+    [[Conditional Synchronization]]
   </td>
 
   <td width="33%">
     <sup>03/29 Wednesday</sup><br/>
-    [[Pending]]
+    [[Thread Pools, Work Queues]]
   </td>
 
   <td width="33%">
     <sup>03/31 Friday</sup><br/>
-    [[Pending]]
+    [[Lab: Synchronization]]
   </td>
 </tr>
 
@@ -191,7 +191,7 @@
   <td nowrap><sup>11</sup></td>
   <td width="33%">
     <sup>04/03 Monday</sup><br/>
-    [[Pending]]
+    [[Volatile]], [[Deadlock]]
   </td>
 
   <td width="33%">
@@ -201,7 +201,7 @@
 
   <td width="33%">
     <sup>04/07 Friday</sup><br/>
-    [[Pending]]
+    [[Lab: Prime Finder]]
   </td>
 </tr>
 
@@ -210,14 +210,14 @@
   <td nowrap><sup>12</sup></td>
   <td width="33%">
     <sup>04/10 Monday</sup><br/>
-    [[Pending]]<br/>
+    [[Servlets]]<br/>
     :warning: [[Project Cutoff|Syllabus]]<br/>
     <div align="right"><sub>Withdraw Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
   <td width="33%">
     <sup>04/12 Wednesday</sup><br/>
-    [[Pending]]
+    [[Forms]]
   </td>
 
   <td width="33%">
@@ -232,7 +232,7 @@
   <td nowrap><sup>13</sup></td>
   <td width="33%">
     <sup>04/17 Monday</sup><br/>
-    [[Pending]]<br/>
+    [[Sessions]]<br/>
     :checkered_flag: [[Project 3 Checkpoint|Project 3]]
   </td>
 
@@ -243,7 +243,7 @@
 
   <td width="33%">
     <sup>04/21 Friday</sup><br/>
-    [[Pending]]
+    [[Lab: Header Fetcher]]
   </td>
 </tr>
 
@@ -252,17 +252,17 @@
   <td nowrap><sup>14</sup></td>
   <td width="33%">
     <sup>04/24 Monday</sup><br/>
-    [[Pending]]
+    [[SQL Basics]]
   </td>
 
   <td width="33%">
     <sup>04/26 Wednesday</sup><br/>
-    [[Pending]]
+    [[SQL Joins]]
   </td>
 
   <td width="33%">
     <sup>04/28 Friday</sup><br/>
-    [[Pending]]
+    [[Lab: SQL]]
   </td>
 </tr>
 
@@ -290,12 +290,12 @@
   <td nowrap><sup>16</sup></td>
   <td width="33%">
     <sup>05/08 Monday</sup><br/>
-    [[Pending]]
+    [[JDBC]]
   </td>
 
   <td width="33%">
     <sup>05/10 Wednesday</sup><br/>
-    [[Pending]]<br/>
+    [[User Accounts]]<br/>
     <div align="right"><sub>Classes End</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
