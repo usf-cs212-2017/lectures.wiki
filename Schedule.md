@@ -301,17 +301,10 @@
 <!-- Week FW //-->
 <tr valign="top">
   <td nowrap><sup>FW</sup></td>
-  <td width="33%">
-    <sup>05/15 Monday</sup><br/>
-    [[Pending]]
+  <td colspan="3" align="center">
+    <sup>05/15 Monday &nbsp; 05/18 Thursday</sup><br/>
+    [[Final Code Reviews]]
   </td>
-
-  <td width="33%">
-    <sup>05/17 Wednesday</sup><br/>
-    [[Pending]]
-  </td>
-
-  <td width="33%">&nbsp;</td>
 </tr>
 
 </tbody>
