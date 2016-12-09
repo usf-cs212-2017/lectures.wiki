@@ -124,17 +124,17 @@
   <td nowrap><sup>07</sup></td>
   <td width="33%">
     <sup>03/06 Monday</sup><br/>
-    [[Pending]]
+    [[Exam 1 Review]]
   </td>
 
   <td width="33%">
     <sup>03/08 Wednesday</sup><br/>
-    [[Pending]]
+    :memo: <strong>Exam 1</strong>
   </td>
 
   <td width="33%">
     <sup>03/10 Friday</sup><br/>
-    [[Pending]]
+    Exam 1 Retake
   </td>
 </tr>
 
@@ -271,17 +271,17 @@
   <td nowrap><sup>15</sup></td>
   <td width="33%">
     <sup>05/01 Monday</sup><br/>
-    [[Pending]]
+    [[Exam 2 Review]]
   </td>
 
   <td width="33%">
     <sup>05/03 Wednesday</sup><br/>
-    [[Pending]]
+    :memo: <strong>Exam 2</strong>
   </td>
 
   <td width="33%">
     <sup>05/05 Friday</sup><br/>
-    [[Pending]]
+    [[Exam 2 Retake]]
   </td>
 </tr>
 
