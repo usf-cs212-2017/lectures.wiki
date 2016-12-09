@@ -281,7 +281,7 @@
 
   <td width="33%">
     <sup>05/05 Friday</sup><br/>
-    [[Exam 2 Retake]]
+    Exam 2 Retake
   </td>
 </tr>
 
