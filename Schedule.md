@@ -211,6 +211,7 @@
   <td width="33%">
     <sup>04/10 Monday</sup><br/>
     [[Pending]]<br/>
+    :warning: [[Project Cutoff|Syllabus]]<br/>
     <div align="right"><sub>Withdraw Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
