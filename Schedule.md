@@ -85,6 +85,7 @@
   <td width="33%">
     <sup>02/20 Monday</sup><br/>
     <em>No Classes</em><br/>
+    :checkered_flag: [[Project 1 Checkpoint|Project 1]]<br/>
     <div align="right"><sub>President's Day</sub> <sup><sub>:statue_of_liberty:</sub></sup></div>
   </td>
 
@@ -151,7 +152,8 @@
   <td nowrap><sup>09</sup></td>
   <td width="33%">
     <sup>03/20 Monday</sup><br/>
-    [[Pending]]
+    [[Pending]]<br/>
+    :checkered_flag: [[Project 2 Checkpoint|Project 2]]
   </td>
 
   <td width="33%">
@@ -229,7 +231,8 @@
   <td nowrap><sup>13</sup></td>
   <td width="33%">
     <sup>04/17 Monday</sup><br/>
-    [[Pending]]
+    [[Pending]]<br/>
+    :checkered_flag: [[Project 3 Checkpoint|Project 3]]
   </td>
 
   <td width="33%">
