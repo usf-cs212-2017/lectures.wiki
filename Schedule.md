@@ -306,7 +306,7 @@
   <td nowrap><sup>FW</sup></td>
   <td colspan="3" align="center">
     <sup>05/15 Monday &ndash; 05/18 Thursday</sup><br/>
-    [[Final Code Reviews]]
+     :checkered_flag: [[Project 4 Checkpoint|Project 4]] &bull; [[Final Code Reviews]]
   </td>
 </tr>
 
