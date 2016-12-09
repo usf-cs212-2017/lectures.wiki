@@ -302,7 +302,7 @@
 <tr valign="top">
   <td nowrap><sup>FW</sup></td>
   <td colspan="3" align="center">
-    <sup>05/15 Monday &nbsp; 05/18 Thursday</sup><br/>
+    <sup>05/15 Monday &ndash; 05/18 Thursday</sup><br/>
     [[Final Code Reviews]]
   </td>
 </tr>
