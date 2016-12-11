@@ -59,6 +59,8 @@ one 15-week semester.
   >
   > &mdash; <cite>Source: <a href="https://www.usfca.edu/provost/vice-provost/resources-and-policies">usfca.edu/provost/vice-provost/resources-and-policies</a></cite>
 
+As this is a 4 credit course, students must spend a **minimum** of 8 hours of out-of-class work per week to earn a passing (D- or higher) letter grade. To earn a C or higher letter grade (as required for the CS major), students should expect to spend closer to **10 to 20 hours per week** on projects, homework, and participation assignments.
+
 Pending
 
 <sup><sub>:clock8:</sub></sup> <sub><em>Think of this class like a part-time job. If you do not put in the time, you will not make it to the final project. Many students do not pass due to poor time management!</em></sub>
