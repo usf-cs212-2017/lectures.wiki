@@ -63,6 +63,22 @@ As this is a 4 credit course, students must spend a **minimum** of 8 hours of ou
 
 <table><tr><td>:briefcase: <em>Think of this class like a part-time job. If you do not put in the time, you will not make it to the final project. Many students do not pass due to poor time management!</em></td></tr></table>
 
+### Academic Integrity
+
+Pending
+
+### Student Conduct
+
+All students are expected to behave in accordance with the [Student Conduct Code](https://myusf.usfca.edu/fogcutter/student-conduct/section-5-prohibited-conduct). Specifically:
+
+  > All members of the USF community have a responsibility to protect and maintain an academic climate in which the fundamental freedom to learn can be enjoyed by all and where the rights and well-being of all members of the community are protected.
+  > 
+  > &mdash; <cite>Source: <a href="https://myusf.usfca.edu/fogcutter/student-conduct/section-5-prohibited-conduct">myusf.usfca.edu/fogcutter/student-conduct</a></cite>
+
+Students whose behavior is disruptive or who fail to comply with the instructor may be dismissed from the class for the remainder of the class period and may need to meet with the instructor or Dean prior to returning to the next class period. If necessary, referrals may also be made to the [Student Conduct Process](https://myusf.usfca.edu/student-health-safety/student-conduct/conduct-process) for violations of the [Student Conduct Code](http://myusf.usfca.edu/fogcutter/student-conduct/section-5-prohibited-conduct).
+
+<table><tr><td>:speech_balloon: <em>Open discussion and disagreement is encouraged when done respectfully and in the spirit of academic discourse.</em></td></tr></table>
+
 ## Student Resources
 
 Pending
