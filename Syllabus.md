@@ -40,7 +40,7 @@ The following are the policies specific to this course. The policies for this cl
 
 ### Pass Requirements
 
-To receive a non-failing grade (D&ndash; or higher) for this course, students must meet the following minimum requirements. **Failure to meet 1 or more of the following requirements will result in an automatic F letter grade for this course.**
+To receive a non-failing grade (D&ndash; or higher) for this course, students must meet the following minimum requirements. <strong>Failure to meet 1 or more of the following requirements will result in an automatic F letter grade for this course.</strong>
 
 #### Exam Pass Requirement
 
@@ -51,11 +51,10 @@ Pending
 Pending
 
 <table><tr><td><em>
-:warning: Meeting the pass requirements does not guarantee a passing grade. See the Grade Breakdown section for how the final grade will be calculated.
+:warning: Meeting the pass requirements does not guarantee a passing grade. See the <a href="#grade-breakdown">Grade Breakdown</a> section for how the final grade will be calculated.
 </em></td></tr></table>
 
-
-### Grade Breakdown
+<h3>Grade Breakdown</h3>
 
 Students that meet the [Pass Requirements](#pass-requirements) will have the final grade for this course calculated based on a mix of projects (4), exams (2), homework, and participation assignments (including quizzes). The specific breakdown is as follows:
 
