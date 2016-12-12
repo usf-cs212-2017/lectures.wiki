@@ -84,15 +84,19 @@ Students whose behavior is disruptive or who fail to comply with the instructor 
 Students should be aware of university-wide deadlines for registration, financial aid, final exams, holidays, and more. For details, see:
 
 <ul type="none">
-<li>:information_source: <a href="https://myusf.usfca.edu/onestop/registration/spring-registration-calendar">myusf.usfca.edu/onestop/registration/spring-registration-calendar</a></li>
 <li>:information_source: <a href="https://myusf.usfca.edu/onestop/registration/academic-calendar">myusf.usfca.edu/onestop/registration/academic-calendar</a></li>
+<li>:information_source: <a href="https://myusf.usfca.edu/onestop/registration/spring-registration-calendar">myusf.usfca.edu/onestop/registration/spring-registration-calendar</a></li>
 <li>:information_source: <a href="https://myusf.usfca.edu/onestop/registration/spring-final-exam">myusf.usfca.edu/onestop/registration/spring-final-exam</a></li>
 </ul>
 
 Some key deadlines are highlighted below:
 
-- **Drop Deadline:** 
+- **Drop Deadline: Friday, February 10, 2017 (Census Date)**
 
+  Students who wish to have the tuition charges reversed on their student account should withdraw from the course(s) by the end of the business day on the last day to withdraw with tuition credit (census date). Also, note that:
+  > Following the census date in any term, classes dropped will receive a "W" symbol representing the fact that the class was dropped after the census date; the only exceptions to be made are classes canceled by the dean of the college, or a change from one section to another of the same course. Students are liable for the tuition for all courses withdrawn after the census dates.
+  >
+  > &mdash; <cite>Source: <a href="https://www.usfca.edu/catalog/regulations">usfca.edu/catalog/regulations</a></cite>
 
 - **Withdraw Deadline:** 
 
