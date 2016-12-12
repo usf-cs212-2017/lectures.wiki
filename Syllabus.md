@@ -81,7 +81,7 @@ The pledge all students must uphold is as follows:
   - Working too closely with others such that your code no longer represents an individual contribution
   - Sharing your solutions with others (either directly or indirectly)
 
-**Flagrant or repeat violations of the honor code will result in an F in the course, a report to the Academic Integrity Committee (AIC), and a report to the Dean.** At the discretion of the instructor, a less severe penalty may be imposed for minor or first offenses. This is at the sole discretion of the instructor and any violation may result in an F in the course.
+**Flagrant or repeat violations of the honor code will result in an F in the course, a report to the [Academic Integrity Committee (AIC)](https://myusf.usfca.edu/academic-integrity/review-process), and a report to the Dean.** At the discretion of the instructor, a less severe penalty may be imposed for minor or first offenses. This is at the sole discretion of the instructor and any violation may result in an F in the course.
 
 <table><tr><td><em>
 :warning: Unauthorized collaboration or discussion that results in the same or very similar code indicates that you have not placed enough independent work into your submission and is a violation of the honor code.
