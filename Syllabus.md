@@ -79,6 +79,24 @@ Students whose behavior is disruptive or who fail to comply with the instructor 
 
 <table><tr><td>:speech_balloon: <em>Open discussion and disagreement is encouraged when done respectfully and in the spirit of academic discourse.</em></td></tr></table>
 
+### University Deadlines
+
+Students should be aware of university-wide deadlines for registration, financial aid, final exams, holidays, and more. For details, see:
+
+<ul type="none">
+<li>:information_source: <a href="https://myusf.usfca.edu/onestop/registration/spring-registration-calendar">myusf.usfca.edu/onestop/registration/spring-registration-calendar</a></li>
+<li>:information_source: <a href="https://myusf.usfca.edu/onestop/registration/academic-calendar">myusf.usfca.edu/onestop/registration/academic-calendar</a></li>
+<li>:information_source: <a href="https://myusf.usfca.edu/onestop/registration/spring-final-exam">myusf.usfca.edu/onestop/registration/spring-final-exam</a></li>
+</ul>
+
+Some key deadlines are highlighted below:
+
+- **Drop Deadline:** 
+
+
+- **Withdraw Deadline:** 
+
+
 ## Student Resources
 
 Pending
