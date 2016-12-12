@@ -154,7 +154,7 @@ Please note this scale is subject to change. See the [Undergraduate Student Regu
 
 ### Piazza Policy
 
-Use [Piazza](#) for all course communication. When making posts, keep the following in mind:
+Use [Piazza](https://piazza.com/class/iwmqlv7bryz129) for all course communication. When making posts, keep the following in mind:
 
 - Make a **public** post when appropriate. This lets us answer questions once for all students. You can post **anonymously** if you are uncomfortable with attaching your name to a post or a response. If you make a private post that should be public, you will be asked to create a new public anonymous post before receiving an answer.
 
