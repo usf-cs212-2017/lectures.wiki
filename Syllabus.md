@@ -40,23 +40,23 @@ The following are the policies specific to this course. The policies for this cl
 
 ### Pass Requirements
 
-To receive a non-failing grade (D&ndash; or higher) for this course, students must meet the following minimum requirements. <strong>Failure to meet 1 or more of the following requirements will result in an automatic F letter grade for this course.</strong>
+To receive a non-failing grade (D&ndash; or higher) for this course, students must meet the following minimum requirements:
 
-#### Exam Pass Requirement
+- **Exam Pass Requirement:** Students must receive a C letter grade or higher on at least one exam (including retakes).
 
-Pending
+- **Project Pass Requirement 1:** Students must pass the functionality requirements for a minimum of 2 projects and the design requirements for at least 1 project by the [project cutoff](#project-cutoff) deadline. 
 
-#### Project Pass Requirements
+- **Project Pass Requirement 2:** Students must pass the functionality requirements for a minimum of 3 projects and the design requirements for at least 2 projects by the end of the semester.
 
-Pending
+**Failure to meet 1 or more of the following requirements will result in an automatic F letter grade for this course**, regardless of what your current letter grade is in Canvas.
 
 <table><tr><td><em>
-:warning: Meeting the pass requirements does not guarantee a passing grade. See the <a href="#grade-breakdown">Grade Breakdown</a> section for how the final grade will be calculated.
+:warning: Meeting the pass requirements does not guarantee a passing grade. See the <a href="#grade-breakdown">Grade Breakdown</a> section below for how the final grade will be calculated.
 </em></td></tr></table>
 
 <h3>Grade Breakdown</h3>
 
-Students that meet the [Pass Requirements](#pass-requirements) will have the final grade for this course calculated based on a mix of projects (4), exams (2), homework, and participation assignments (including quizzes). The specific breakdown is as follows:
+<p>Students that meet the <a href="#pass-requirements">Pass Requirements</a> will have the final grade for this course calculated based on a mix of projects (4), exams (2), homework, and participation assignments (including quizzes). The specific breakdown is as follows:</p>
 
 <table><tbody>
 <tr><td align="right">15%</td><td>Project 1 Web Crawler</td></tr>
@@ -70,11 +70,11 @@ Students that meet the [Pass Requirements](#pass-requirements) will have the fin
 <tr><td align="right">5%</td><td>Participation</td></tr>
 </tbody></table>
 
-See [Course Requirements](#course-requirements) for descriptions of each category.
+<p>See <a href="#course-requirements">Course Requirements</a> for descriptions of each category.</p>
 
-### Grading Scale
+<h3>Grading Scale</h3>
 
-The final letter grade will be assigned according to the following scale:
+<p>The final letter grade will be assigned according to the following scale:</p>
 
 <table>
 <tbody>
