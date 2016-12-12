@@ -79,6 +79,22 @@ Students whose behavior is disruptive or who fail to comply with the instructor 
 
 <table><tr><td>:speech_balloon: <em>Open discussion and disagreement is encouraged when done respectfully and in the spirit of academic discourse.</em></td></tr></table>
 
+### Mandatory Reporting
+
+As an instructor, one of my responsibilities is to help create a safe learning environment on our campus. I also have a **mandatory reporting responsibility** related to my role as a faculty member. I am required to share information regarding sexual misconduct or information about a crime that may have occurred on USFs campus with the University. 
+
+Here are other resources:
+
+  - To report any sexual misconduct, students may see many options by visiting the website: [usfca.edu/studentlife/safer](https://myusf.usfca.edu/title-ix)
+
+  - Students may speak to someone confidentially, or report a sexual assault confidentially by contacting [Counseling and Psychological Services](https://myusf.usfca.edu/student-health-safety/caps) at 1 (415) 422-6352.
+
+  - To find out more about reporting a sexual assault at USF, visit USFs Callisto website at: [www.usfca.callistocampus.org](http://www.usfca.callistocampus.org/)
+
+  - For an off-campus resource, contact San Francisco Women Against Rape (SFWAR) at 1 (415) 647-7273 or visit: [www.sfwar.org](http://sfwar.org/)
+
+<table><tr><td>:sos: <em>Students should contact <a href="https://myusf.usfca.edu/student-life/public-safety-transportation">USF Public Safety</a> immediately at 1 (415) 422-2911 for any emergencies.</em></td></tr></table>
+
 ### University Deadlines
 
 Students should be aware of university-wide deadlines for registration, financial aid, final exams, holidays, and more. For details, see:
