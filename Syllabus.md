@@ -65,7 +65,7 @@ As this is a 4 credit course, students must spend a **minimum** of 8 hours of ou
 
 ### Academic Integrity
 
-As a Jesuit institution committed to cura personalis&mdash;the care and education of the whole person&mdash;USF has an obligation to embody and foster the values of honesty and integrity. USF upholds the standards of honesty and integrity from all members of the academic community. All USF students will uphold the honor code by adhering to the core values of the university and supporting its mission to guide their academic careers and educational experiences. 
+As a Jesuit institution committed to <em>cura personalis</em>&mdash;the care and education of the whole person&mdash;USF has an obligation to embody and foster the values of honesty and integrity. USF upholds the standards of honesty and integrity from all members of the academic community. All USF students will uphold the honor code by adhering to the core values of the university and supporting its mission to guide their academic careers and educational experiences. 
 
 The pledge all students must uphold is as follows:
 
