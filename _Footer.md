@@ -1,1 +1,1 @@
-<p align="center">[[Home|Home]] &bull; <a href="#">Calendar</a> &bull; <a href="#">Canvas</a> &bull; <a href="https://piazza.com/class/iwmqlv7bryz129">Piazza</a></p>
+<p align="center">[[Home|Home]] &bull; <a href="#">Calendar</a> &bull; <a href="https://usfca.instructure.com/courses/1566054">Canvas</a> &bull; <a href="https://piazza.com/class/iwmqlv7bryz129">Piazza</a></p>
