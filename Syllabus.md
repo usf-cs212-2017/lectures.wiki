@@ -65,7 +65,21 @@ As this is a 4 credit course, students must spend a **minimum** of 8 hours of ou
 
 ### Academic Integrity
 
-Pending
+As a Jesuit institution committed to cura personalis&mdash;the care and education of the whole person&mdash;USF has an obligation to embody and foster the values of honesty and integrity. USF upholds the standards of honesty and integrity from all members of the academic community. All USF students will uphold the honor code by adhering to the core values of the university and supporting its mission to guide their academic careers and educational experiences. 
+
+The pledge all students must uphold is as follows:
+
+  > I pledge to demonstrate the core values of the University of San Francisco by upholding the standards of honesty and integrity, excellence in my academic work, and respect for others in my educational experiences, including supporting USF's mission.
+  >
+  > <cite>&mdash; Source: <a href="https://myusf.usfca.edu/academic-integrity/honor-code">myusf.usfca.edu/academic-integrity/honor-code</a></cite>
+
+**You must never represent another person's work as your own.** Examples of violations include (but are not limited to): copying and pasting code without attribution from the web, copying from another student, having anyone other than yourself complete your work, or working too closely with other students or tutors such that your code no longer represents an individual contribution. It also includes sharing your solutions with others (either directly or indirectly).
+
+**Flagrant or repeat violations of the honor code will result in an F in the course, a report to the Academic Integrity Committee (AIC), and a report to the Dean.** At the discretion of the instructor, a less severe penalty may be imposed for minor or first offenses. This is at the sole discretion of the instructor and any violation may result in an F in the course.
+
+<table><tr><td><em>
+:warning: Unauthorized collaboration or discussion that results in the same or very similar code indicates that you have not placed enough independent work into your submission and is a violation of the honor code.
+</em></td></tr></table>
 
 ### Student Conduct
 
