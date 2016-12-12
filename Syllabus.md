@@ -98,8 +98,15 @@ Some key deadlines are highlighted below:
   >
   > &mdash; <cite>Source: <a href="https://www.usfca.edu/catalog/regulations">usfca.edu/catalog/regulations</a></cite>
 
-- **Withdraw Deadline:** 
+- **Withdraw Deadline:** Monday, April 10, 2017
 
+  This is the last day to withdraw from a course and receive a "W"  on your transcript. To withdraw, students must fill out a [Registration Add/Drop Form](https://myusf.usfca.edu/onestop/registration/forms) and obtain signatures from their Advisor, Instructor(s) and Student's Dean. CS Majors should also be aware of the following policy:
+
+  > A student can repeat no more than two Mathematics or Computer Science courses required in the major, and a course can be repeated only one time. A withdrawal counts as an attempt at a course without passing or earning a minimum grade required in the course.
+  >
+  > &mdash; <cite>Source: <a href="https://www.usfca.edu/catalog/undergraduate/arts-sciences/computer-science/major">usfca.edu/catalog/undergraduate/arts-sciences/computer-science/major</a></cite>
+
+<table><tr><td>:calendar: <em>The <a href="#project-cutoff">Project Cutoff</a> deadline is on the same day. This allows you to withdraw from the course if you have little hope of completing the number of projects necessary to pass by the end of the semester.</em></td></tr></table>
 
 ## Student Resources
 
