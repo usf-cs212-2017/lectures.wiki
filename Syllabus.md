@@ -251,7 +251,7 @@ Here are other resources:
 
   - Students may speak to someone confidentially, or report a sexual assault confidentially by contacting [Counseling and Psychological Services](https://myusf.usfca.edu/student-health-safety/caps) at 1 (415) 422-6352.
 
-  - To find out more about reporting a sexual assault at USF, visit USFs Callisto website at: [www.usfca.callistocampus.org](http://www.usfca.callistocampus.org/)
+  - To find out more about reporting a sexual assault at USF, visit USFs Callisto website at: [usfca.callistocampus.org](http://usfca.callistocampus.org/)
 
   - For an off-campus resource, contact San Francisco Women Against Rape (SFWAR) at 1 (415) 647-7273 or visit: [www.sfwar.org](http://sfwar.org/)
 
