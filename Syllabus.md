@@ -73,7 +73,13 @@ The pledge all students must uphold is as follows:
   >
   > <cite>&mdash; Source: <a href="https://myusf.usfca.edu/academic-integrity/honor-code">myusf.usfca.edu/academic-integrity/honor-code</a></cite>
 
-**You must never represent another person's work as your own.** Examples of violations include (but are not limited to): copying and pasting code without attribution from the web, copying from another student, having anyone other than yourself complete your work, or working too closely with other students or tutors such that your code no longer represents an individual contribution. It also includes sharing your solutions with others (either directly or indirectly).
+**You must never represent another person's work as your own.** Examples of honor code violations include (but are not limited to): 
+
+  - Copying and pasting code (especially without attribution) from the web
+  - Copying from another student (past or current)
+  - Having anyone other than yourself complete your work (including tutors)
+  - Working too closely with others such that your code no longer represents an individual contribution
+  - Sharing your solutions with others (either directly or indirectly)
 
 **Flagrant or repeat violations of the honor code will result in an F in the course, a report to the Academic Integrity Committee (AIC), and a report to the Dean.** At the discretion of the instructor, a less severe penalty may be imposed for minor or first offenses. This is at the sole discretion of the instructor and any violation may result in an F in the course.
 
