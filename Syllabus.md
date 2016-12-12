@@ -36,6 +36,122 @@ Pending
 
 ## Course Policies
 
+The following are the policies specific to this course. The policies for this class are strict, but students concerned about their grades are welcome to inquire about extra credit opportunities.
+
+### Pass Requirements
+
+To receive a non-failing grade (D– or higher) for this course, students must meet the following minimum requirements. **Failure to meet 1 or more of the following requirements will result in an automatic F letter grade for this course.**
+
+#### Exam Pass Requirement
+
+Pending
+
+#### Project Pass Requirements
+
+Pending
+
+<table><tr><td><em>
+:warning: Meeting the pass requirements does not guarantee a passing grade. See the Grade Breakdown section for how the final grade will be calculated.
+</em></td></tr></table>
+
+### Grade Breakdown
+
+Students that meet the [Pass Requirements](#pass-requirements) will have the final grade for this course calculated based on a mix of projects (4), exams (2), homework, and participation assignments (including quizzes). The specific breakdown is as follows:
+
+<table><tbody>
+<tr><td align="right">15%</td><td>Project 1 Web Crawler</td></tr>
+<tr><td align="right">15%</td><td>Project 2 Partial Search</td></tr>
+<tr><td align="right">15%</td><td>Project 3 Multithreading</td></tr>
+<tr><td align="right">15%</td><td>Project 4 Search Engine</td></tr>
+<tr><td align="right">10%</td><td>Exam 1</td></tr>
+<tr><td align="right">10%</td><td>Exam 2</td></tr>
+<tr><td align="right">10%</td><td>Homework</td></tr>
+<tr><td align="right">5%</td><td>Quizzes</td></tr>
+<tr><td align="right">5%</td><td>Participation</td></tr>
+</tbody></table>
+
+See [Course Requirements](#course-requirements) for descriptions of each category.
+
+### Grading Scale
+
+The final letter grade will be assigned according to the following scale:
+
+<table>
+<tbody>
+<tr>
+<td align="right">100% ≥</td>
+<td align="left"><b>A+</b></td>
+<td align="left">≥ 97%</td>
+</tr>
+<tr>
+<td align="right">97% &gt;</td>
+<td align="left"><b>A</b></td>
+<td align="left">≥ 94%</td>
+</tr>
+<tr>
+<td align="right">94% &gt;</td>
+<td align="left"><b>A–</b></td>
+<td align="left">≥ 90%</td>
+</tr>
+
+<tr>
+<td align="right">90% &gt;</td>
+<td align="left"><b>B+</b></td>
+<td align="left">≥ 87%</td>
+</tr>
+<tr>
+<td align="right">87% &gt;</td>
+<td align="left"><b>B</b></td>
+<td align="left">≥ 84%</td>
+</tr>
+<tr>
+<td align="right">84% &gt;</td>
+<td align="left"><b>B–</b></td>
+<td align="left">≥ 80%</td>
+</tr>
+
+<tr>
+<td align="right">80% &gt;</td>
+<td align="left"><b>C+</b></td>
+<td align="left">≥ 77%</td>
+</tr>
+<tr>
+<td align="right">77% &gt;</td>
+<td align="left"><b>C</b></td>
+<td align="left">≥ 74%</td>
+</tr>
+<tr>
+<td align="right">74% &gt;</td>
+<td align="left"><b>C–</b></td>
+<td align="left">≥ 70%</td>
+</tr>
+
+<tr>
+<td align="right">70% &gt;</td>
+<td align="left"><b>D+</b></td>
+<td align="left">≥ 67%</td>
+</tr>
+<tr>
+<td align="right">67% &gt;</td>
+<td align="left"><b>D</b></td>
+<td align="left">≥ 64%</td>
+</tr>
+<tr>
+<td align="right">64% &gt;</td>
+<td align="left"><b>D–</b></td>
+<td align="left">≥ 60%</td>
+</tr>
+
+<tr>
+<td align="right">60% &gt;</td>
+<td align="left"><b>F</b></td>
+<td align="left">≥ 0%</td>
+</tr>
+</tbody>
+</table>
+
+Please note this scale is subject to change. See the [Undergraduate Student Regulations](https://www.usfca.edu/catalog/regulations/student) for more information about letter grades and how they are translated into GPA.
+
 ### Piazza Policy
 
 Use [Piazza](#) for all course communication. When making posts, keep the following in mind:
