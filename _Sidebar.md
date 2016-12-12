@@ -7,5 +7,5 @@
 [[Projects|Projects]]
 
 [Calendar](#)  
-[Canvas](#)  
+[Canvas](https://usfca.instructure.com/courses/1566054)  
 [Piazza](https://piazza.com/class/iwmqlv7bryz129)
