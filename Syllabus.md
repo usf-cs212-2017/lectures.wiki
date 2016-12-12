@@ -93,7 +93,7 @@ Here are other resources:
 
   - For an off-campus resource, contact San Francisco Women Against Rape (SFWAR) at 1 (415) 647-7273 or visit: [www.sfwar.org](http://sfwar.org/)
 
-<table><tr><td>:sos: <em>Students should contact <a href="https://myusf.usfca.edu/student-life/public-safety-transportation">USF Public Safety</a> immediately at 1 (415) 422-2911 for any emergencies.</em></td></tr></table>
+<table><tr><td>:sos: <em>Students should contact <a href="https://myusf.usfca.edu/student-life/public-safety-transportation">USF Public Safety</a> immediately at 1 (415) 422-2911 for any on-campus emergencies and 911 for any off-campus emergencies.</em></td></tr></table>
 
 ### University Deadlines
 
@@ -126,4 +126,32 @@ Some key deadlines are highlighted below:
 
 ## Student Resources
 
-Pending
+The following are general resources available to students at the University of San Francisco. For more information, please contact the relevant office.
+
+### Student Disability Services
+
+The University of San Francisco is committed to providing equal access to students with disabilities. If you are a student with a disability, or if you think you may have a disability, please contact [Student Disability Services (SDS)](https://myusf.usfca.edu/student-life/sds) at 1 (415) 422-2613 to speak with a disability specialist (please note all communication with SDS is private and confidential).
+
+If you are eligible for accommodations, please request that your accommodation letter be sent to me as soon as possible (students are encouraged to contact SDS at the beginning of the semester), as accommodations are not retroactive. Once I have been notified by SDS of your accommodations we can discuss your accommodations and ensure your access to this class or clinical setting.
+
+:information_source: Visit [myusf.usfca.edu/sds](https://myusf.usfca.edu/student-life/sds) or call 1 (415) 422-2613 for more.
+
+### Learning and Writing Center
+
+The [Learning and Writing Center](https://myusf.usfca.edu/student-life/lwc) provides assistance to students in their academic pursuits. Services are free to all USF students and include individual and group tutoring appointments, writing assistance provided by Rhetoric and Composition professors, and consultations to develop specific study strategies and approaches. International students may also contact the Center to learn more about communicating with professors and general academic study skills.
+
+:information_source: Visit [myusf.usfca.edu/lwc](https://myusf.usfca.edu/student-life/lwc) or call 1 (415) 422-6713 for more.
+
+### Counseling and Psychological Services
+
+The diverse staff at [Counseling and Psychological Services (CAPS)](https://myusf.usfca.edu/student-health-safety/caps) offers brief individual, couple, and group counseling to student members of our community. CAPS services are confidential and free of charge. Call 1 (415) 422-6352 for an initial consultation appointment. Having a crisis at 3am? CAPS is still there for you. Telephone consultation through CAPS After Hours is available between the hours of 5:00pm to 8:30am.
+
+:information_source: Visit [myusf.usfca.edu/caps](https://myusf.usfca.edu/student-health-safety/caps) or call 1 (415) 422-6352 for more.
+
+### Computer Science Tutoring Center
+
+The [CS Tutoring Center](http://tutoringcenter.cs.usfca.edu/) provides free peer-to-peer support for all students in lower division computer science courses, as well as hosts various CS-related events and workshops. Tutors are located in rooms 530 and 535 in Harney Science Center or Lo Schiavo (CSI) 307.
+
+:information_source: Visit [tutoringcenter.cs.usfca.edu](http://tutoringcenter.cs.usfca.edu/) for more.
+
+<table><tr><td>:bulb: <em>The rule of thumb is to be stuck on a problem for an hour before seeking help (but to seek help or step away from the problem if you are stuck for an hour). Overusing this or any resource hinders your ability to problem-solve independently.</em></td></tr></table>  
