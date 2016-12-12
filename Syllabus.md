@@ -36,7 +36,33 @@ Pending
 
 ## Course Policies
 
-Pending
+### Piazza Policy
+
+Use [Piazza](#) for all course communication. When making posts, keep the following in mind:
+
+- Make a **public** post when appropriate. This lets us answer questions once for all students. You can post **anonymously** if you are uncomfortable with attaching your name to a post or a response. If you make a private post that should be public, you will be asked to create a new public anonymous post before receiving an answer.
+
+- Do not post code on Piazza. If you have a question regarding your specific code, please commit and push your code to your GitHub repository and post a link. That ensures only those with access to your repository (instructor and teacher assistants) will see your code.
+
+  Small code snippets (under 5 lines) are okay as long as they are not revealing a homework, quiz, or project solution. For example, it is okay to post a small snippet from lecture and ask for clarification. It is not okay to publicly post the exact 1 line regular expression code needed to answer a quiz question.
+
+- Make posts regarding grades or specific solutions private to the instructor and teacher assistants. When making private posts, they should always be marked as visible by both the instructor and teacher assistants so there is no confusion.
+
+<table><tr><td><em>
+:incoming_envelope: Any emails sent directly to the instructor or teacher assistants will redirected to Piazza before being answered.
+</em></td></tr></table>
+
+### Class Attendance
+
+Students are expected to be on-time to all classes to minimize disruption. Attendance is **mandatory** for all exams, quizzes, guest speakers, and in-class exercises. Exam dates will be posted on the [[course schedule|Schedule]].
+
+### Policy Exceptions
+
+Exceptions to most course policies are made only in the case of <strong>verifiable</strong> exceptional circumstances. This includes medical emergencies, mental health and well-being crisis, or family-related emergencies. Extensions must be arranged prior to the original deadline unless in case of extreme emergency (such as an emergency room visit).
+
+<table><tr><td><em>
+:airplane: Have travel plans for a family event (such as a wedding or graduation) or academic/professional conference (such as Grace Hopper or an internship interview)? Contact the instructor ahead of time to make arrangements. Keep in mind you will likely be asked to submit assignments early versus getting an extension. Please note exceptions will not be made for other events (such as concerts, comic cons, and so on).
+</em></td></tr></table>
 
 ## University Policies
 
