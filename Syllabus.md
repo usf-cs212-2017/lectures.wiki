@@ -4,15 +4,27 @@ Pending
 
 ## Highlights
 
-This syllabus serves like a contract between the student and the instructor, and as such it is quite long (with many sections required by the university). While students are required to read through the entire syllabus, a few points have been highlighted here:
+This syllabus is similar to a contract between students and the instructor, and as such it is quite long (with many sections required by the university). A few key points from this syllabus are highlighted here:
 
-- Use [Piazza](https://piazza.com/class/iwmqlv7bryz129) for all course communication, and make a public (may be anonymous) post whenever appropriate.
+- Use [Piazza](https://piazza.com/class/iwmqlv7bryz129) for all course communication.  
+  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
 
-- Treat this class like a part-time job. You must spend 8 hours of time outside of class for *any* 4-unit course. To do well in this course, you should spend between 10 to 20 hours coding every week outside of class. Many students fail this class because of poor time management.
+- You should be **stuck for an hour** on a problem before seeking help, but you should definitely seek help if you have been stuck for an hour.  
+  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
 
-- Do not cheat. If you are caught, you may receive an F in the course and will have a difficult time getting a letter of recommendation from any CS professor in the department. Even if you are not caught you will have to suffer the consequences of cheating eventually, either in exams, code reviews, or technical interviews with potential employers.
+- **Do not cheat.** This includes working too closely with your classmates or the CS tutors.  
+  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup> 
 
-- Pending
+- You must **pass at least one exam** to avoid an automatic F in this class.  
+  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
+
+- You must make enough **progress on projects** to avoid an automatic F in this class.  
+  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
+
+- Treat this class like a **part-time job** and plan to spend 10 to 20 hours coding per week outside of class.  
+  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
+
+Students are still required to read through the entire syllabus below.
 
 ## Course Details
 
