@@ -2,14 +2,14 @@
 
 This course gives students experience designing, implementing, testing, and debugging large programs. Students will also get advanced Java programming experience; covering topics such as inheritance, multithreading, networking, database programming, and web development.
 
-<table><tr><td>
-<h4>Table of Contents</h4>
-<p><a href="#course-details">Course Details</a><br/>
-<p><a href="#course-requirements">Course Requirements</a><br/>
-<p><a href="#course-policies">Course Policies</a><br/>
-<p><a href="#university-policies">University Policies</a><br/>
-<p><a href="#student-resources">Student Resources</a></p>
-</td></tr></table>
+<div><table><tr><td>
+<strong>Table of Contents</strong><br/>
+<a href="#course-details">Course Details</a><br/>
+<a href="#course-requirements">Course Requirements</a><br/>
+<a href="#course-policies">Course Policies</a><br/>
+<a href="#university-policies">University Policies</a><br/>
+<a href="#student-resources">Student Resources</a>
+</td></tr></table></div>
 
 ## Highlights
 
