@@ -7,7 +7,7 @@ Pending
 This syllabus is similar to a contract between students and the instructor, and as such it is quite long (with many sections required by the university). A few key points from this syllabus are highlighted here:
 
 - Use [Piazza](https://piazza.com/class/iwmqlv7bryz129) for all course communication.  
-  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
+  <sup>(See [Piazza Policy](#piazza-policy).)</sup>
 
 - You should be **stuck for an hour** on a problem before seeking help, but you should definitely seek help if you have been stuck for an hour.  
   <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
@@ -16,10 +16,10 @@ This syllabus is similar to a contract between students and the instructor, and 
   <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup> 
 
 - You must **pass at least one exam** to avoid an automatic F in this class.  
-  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
+  <sup>(See [Pass Requirements](#pass-requirements).)</sup>
 
 - You must make enough **progress on projects** to avoid an automatic F in this class.  
-  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
+  <sup>(See [Pass Requirements](#pass-requirements).)</sup>
 
 - Treat this class like a **part-time job** and plan to spend 10 to 20 hours coding per week outside of class.  
   <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
