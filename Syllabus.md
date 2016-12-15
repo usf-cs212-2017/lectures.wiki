@@ -4,11 +4,11 @@ Pending
 
 ## Highlights
 
-This serves like a contract between the student and the instructor, and as such it is quite long (with many sections required by the university). While students are required to read through the entire syllabus, a few points have been highlighted here:
+This syllabus serves like a contract between the student and the instructor, and as such it is quite long (with many sections required by the university). While students are required to read through the entire syllabus, a few points have been highlighted here:
 
 - Use [Piazza](https://piazza.com/class/iwmqlv7bryz129) for all course communication, and make a public (may be anonymous) post whenever appropriate.
 
-- Treat this class like a part-time job (10 to 20 hours per week). Time management is a critical skill to being successful in your future careers. Many students fail this class because of poor time management.
+- Treat this class like a part-time job. You must spend 8 hours of time outside of class for *any* 4-unit course. To do well in this course, you should spend between 10 to 20 hours coding every week outside of class. Many students fail this class because of poor time management.
 
 - Do not cheat. If you are caught, you may receive an F in the course and will have a difficult time getting a letter of recommendation from any CS professor in the department. Even if you are not caught you will have to suffer the consequences of cheating eventually, either in exams, code reviews, or technical interviews with potential employers.
 
