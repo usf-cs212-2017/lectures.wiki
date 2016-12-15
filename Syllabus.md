@@ -10,10 +10,10 @@ This syllabus is similar to a contract between students and the instructor, and 
   <sup>(See [Piazza Policy](#piazza-policy).)</sup>
 
 - You should be **stuck for an hour** on a problem before seeking help, but you should definitely seek help if you have been stuck for an hour.  
-  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
+  <sup>(See [CS Tutoring Center](#computer-science-tutoring-center).)</sup>
 
 - **Do not cheat.** This includes working too closely with your classmates or the CS tutors.  
-  <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup> 
+  <sup>(See [Academic Integrity](#academic-integrity).)</sup> 
 
 - You must **pass at least one exam** to avoid an automatic F in this class.  
   <sup>(See [Pass Requirements](#pass-requirements).)</sup>
@@ -248,6 +248,8 @@ The pledge all students must uphold is as follows:
   - Sharing your solutions with others (either directly or indirectly)
 
 **Flagrant or repeat violations of the honor code will result in an F in the course, a report to the [Academic Integrity Committee (AIC)](https://myusf.usfca.edu/academic-integrity/review-process), and a report to the Dean.** At the discretion of the instructor, a less severe penalty may be imposed for minor or first offenses. This is at the sole discretion of the instructor and any violation may result in an F in the course.
+
+There are other less tangible consequences as well. Most CS professors do not write letters of recommendation for students caught cheating (making it more challenging to get into graduate school or be competitive on the job market). Even if you are not caught cheating, it is unlikely you will do well in future exams, one-on-one code reviews, or technical interviews. 
 
 <table><tr><td><em>
 :warning: Unauthorized collaboration or discussion that results in the same or very similar code indicates that you have not placed enough independent work into your submission and is a violation of the honor code.
