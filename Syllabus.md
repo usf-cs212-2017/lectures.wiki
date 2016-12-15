@@ -19,7 +19,7 @@ This syllabus is similar to a contract between students and the instructor, and 
   <sup>(See [Pass Requirements](#pass-requirements).)</sup>
 
 - You must make enough **progress on projects** to avoid an automatic F in this class.  
-  <sup>(See [Pass Requirements](#pass-requirements).)</sup>
+  <sup>(See [Project Cutoff](#project-cutoff) and [Pass Requirements](#pass-requirements).)</sup>
 
 - Treat this class like a **part-time job** and plan to spend 10 to 20 hours coding per week outside of class.  
   <sup>(See [Credit Hour Policy](#credit-hour-policy).)</sup>
