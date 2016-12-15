@@ -41,13 +41,20 @@ Students are still required to read through the entire syllabus below.
 
 :calendar: **Mondays, Wednesdays, Fridays**  
 :clock330: 3:30pm &ndash; 4:35pm  
-:door: Lo Schiavo G12
+:school: Lo Schiavo G12
 
 ### Instructor
 
-Pending
+**Professor Sophie Engle**  
+:link: [sjengle.cs.usfca.edu](http://sjengle.cs.usfca.edu)  
+:email: [sjengle@cs.usfca.edu](mailto:sjengle@cs.usfca.edu)  
+:school: Harney Science Center 531/532
 
 #### Office Hours
+
+:calendar: Pending  
+:clock1: Pending  
+:card_index: *and by appointment*
 
 ### Teacher Assistant
 
