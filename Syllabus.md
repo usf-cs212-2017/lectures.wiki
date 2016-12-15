@@ -1,6 +1,15 @@
 <h3>Software Development<br/><sup>CS 212-01 &bull; Spring 2017 &bull; 4 Credits</sup></h3>
 
-Pending
+This course gives students experience designing, implementing, testing, and debugging large programs. Students will also get advanced Java programming experience; covering topics such as inheritance, multithreading, networking, database programming, and web development.
+
+<table><tr><td>
+<h4>Table of Contents</h4>
+<p><a href="#course-details">Course Details</a><br/>
+<p><a href="#course-requirements">Course Requirements</a><br/>
+<p><a href="#course-policies">Course Policies</a><br/>
+<p><a href="#university-policies">University Policies</a><br/>
+<p><a href="#student-resources">Student Resources</a></p>
+</td></tr></table>
 
 ## Highlights
 
