@@ -39,7 +39,9 @@ Students are still required to read through the entire syllabus below.
 
 ### Lectures
 
-Pending
+:calendar: **Mondays, Wednesdays, Fridays**  
+:clock330: 3:30pm &ndash; 4:35pm  
+:door: Lo Schiavo G12
 
 ### Instructor
 
