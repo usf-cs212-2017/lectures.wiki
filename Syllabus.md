@@ -284,7 +284,7 @@ Some key deadlines are highlighted below:
   >
   > &mdash; <cite>Source: <a href="https://www.usfca.edu/catalog/undergraduate/arts-sciences/computer-science/major">usfca.edu/catalog/undergraduate/arts-sciences/computer-science/major</a></cite>
 
-<table><tr><td>:calendar: <em>The <a href="#project-cutoff">Project Cutoff</a> deadline is on the same day. This allows you to withdraw from the course if you have little hope of completing the number of projects necessary to pass by the end of the semester.</em></td></tr></table>
+<table><tr><td>:calendar: <em>The <a href="#project-cutoff">Project Cutoff</a> deadline is on the same day as the withdraw deadline. This allows you to withdraw from the course if you have little hope of completing the number of projects necessary to pass by the end of the semester.</em></td></tr></table>
 
 ## Student Resources
 
