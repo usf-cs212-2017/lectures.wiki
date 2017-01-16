@@ -45,6 +45,24 @@ Click the "Eclipse IDE for Java Developers" download link and install the downlo
 
 *Mac Users: I recommend you download the `Eclipse.app` file into your Applications folder.*
 
-## Configure Eclipse
+## Setup Eclipse
+
+There are several more steps you must follow to configure Eclipse for this class. I recommend you go through these steps even if you have a previous Eclipse installation!
+
+### Setup Folders
+
+I recommend you create a `CS 212` folder, and within it create these subfolders:
+
+  - `Workspace`: This will be the folder for your CS 212 Eclipse workspace.
+  - `Libraries`: This will be the folder for your CS 212 User Libraries that will be installed in Eclipse.
+  - `Repositories`: This will be the folder for your CS 212 GitHub Repositories that will be used for homework and project submission (and in Eclipse).
+
+Eclipse does not behave well when you combine or nest the `Workspace` and `Repositories` folders. Please keep these separate!
+
+### Configure Eclipse
+
+Pending
+
+### Import Lectures
 
 Pending
