@@ -29,7 +29,22 @@ javac 1.8.0_111
 
 Note that `$` above indicates the command prompt, and the lines below that are the output.
 
-## Install Eclipse 
+## Install Eclipse Neon
+
+You need to make sure you have the latest version of **Eclipse Neon (v4.6) IDE for Java Developers** installed on your system. When downloading, keep in mind:
+
+  - Do NOT download Eclipse Mars (v4.5) or Luna (v4.4) as these will differ in look and feel from what is used in class. 
+
+  - Do NOT download the IDE for Java EE Developers, as we are using Java SE in class.
+
+To install Eclipse Neon, go to:
+
+  > <https://www.eclipse.org/downloads/eclipse-packages/>
+
+Click the "Eclipse IDE for Java Developers" download link and install the downloaded file on your system. 
+
+*Mac Users: I recommend you download the `Eclipse.app` file into your Applications folder.*
+
+## Configure Eclipse
 
 Pending
-
