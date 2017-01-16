@@ -10,9 +10,24 @@ You need to make sure you have the latest version of **Java Standard Edition (SE
 
   - Do NOT download just the Java Runtime Environment (JRE). The Java Development Kit (JDK) includes the JRE, which is necessary to run Java code. The JDK also includes the Java compiler, which we will need in class.
 
-To install JDK 8, go to <http://www.oracle.com/technetwork/java/javase/downloads/index.html> and click the JDK download link. 
+To install JDK 8, go to: 
 
-Pending
+  > <http://www.oracle.com/technetwork/java/javase/downloads/index.html> 
+
+Click the JDK download link, accept the license agreement, and download the appropriate file for your system. Run the installer and follow the prompts.
+
+Once done, open a terminal window and verify the version using `java -version` and `javac -version`. The output will be similar to:
+
+```
+$ java -version
+java version "1.8.0_111"
+Java(TM) SE Runtime Environment (build 1.8.0_111-b14)
+Java HotSpot(TM) 64-Bit Server VM (build 25.111-b14, mixed mode)
+$ javac -version
+javac 1.8.0_111
+```
+
+Note that `$` above indicates the command prompt, and the lines below that are the output.
 
 ## Install Eclipse 
 
