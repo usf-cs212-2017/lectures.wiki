@@ -111,11 +111,15 @@ Homework will receive a late deduction if submitted after the deadline as follow
   - –15% deduction for homework submitted 15 minutes to 24 hours after the deadline
   - –30% deduction for homework submitted 24 hours to 48 hours after the deadline
 
-:alarm_clock: Homework submitted over 48 hours after the deadline will not be graded.
+:alarm_clock: *Homework submitted over 48 hours after the deadline will not be graded.*
 
 ### Exams
 
-Pending
+There will be two exams. The exams are *not* comprehensive. Each exam will have a retake opportunity where students may earn back a small fraction of the points missed on the original attempt.
+
+Instead of a final exam, students will have a final project graded during finals week. A signup sheet will be posted towards the end of the semester. If you have travel plans during finals week, please confirm your travel dates first with the instructor.
+
+:warning: *Students must receive a C letter grade or higher on at least one exam (including retakes). See the [Pass Requirements](#pass-requirements) for more.*
 
 ### Projects
 
