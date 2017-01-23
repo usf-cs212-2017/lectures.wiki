@@ -45,11 +45,7 @@ Click the "Eclipse IDE for Java Developers" download link and install the downlo
 
 *Mac Users: I recommend you download the `Eclipse.app` file into your Applications folder.*
 
-## Setup Eclipse
-
-There are several more steps you must follow to configure Eclipse for this class. I recommend you go through these steps even if you have a previous Eclipse installation!
-
-### Setup Folders
+## Setup Folders
 
 I recommend you create a `CS 212` folder, and within it create these subfolders:
 
@@ -59,10 +55,23 @@ I recommend you create a `CS 212` folder, and within it create these subfolders:
 
 Eclipse does not behave well when you combine or nest the `Workspace` and `Repositories` folders. Please keep these separate!
 
-### Configure Eclipse
+## Configure Eclipse
 
-Pending
+Eclipse is a free, powerful, and configurable IDE. I recommend you spend some time configuring Eclipse to meet your needs. For example:
+
+  - Change the fonts used in the editor ([reference](http://help.eclipse.org/neon/topic/org.eclipse.platform.doc.user/reference/ref-fonts.htm)). You can find several options on [Google Fonts](https://fonts.google.com/?category=Monospace). My favorites are [Source Code Pro](https://fonts.google.com/specimen/Source+Code+Pro) Light, [Anonymous Pro](https://fonts.google.com/specimen/Anonymous+Pro), and [Incosolata](https://fonts.google.com/specimen/Inconsolata). There are many fans of [Input](http://input.fontbureau.com/) as well.
+
+  - Customize the autocomplete code templates ([reference](http://help.eclipse.org/neon/topic/org.eclipse.jdt.doc.user/reference/preferences/java/editor/ref-preferences-templates.htm), [tutorial](http://www.ibm.com/developerworks/opensource/tutorials/os-eclipse-code-templates/), [examples](http://stackoverflow.com/questions/1028858/useful-eclipse-java-code-templates)). I usually create one for `printf` myself.
+
+  - Change your save actions ([reference](http://help.eclipse.org/neon/topic/org.eclipse.jdt.doc.user/reference/preferences/java/editor/ref-preferences-save-actions.htm), [tutorial](http://www.ibm.com/developerworks/library/os-eclipse-clean/)). I usually remove unused imports and fix indentation at least.
+
+  - Change the layout. I usually add the [Tasks view](http://help.eclipse.org/neon/topic/org.eclipse.platform.doc.user/reference/ref-31.htm), and move several of the other views around so I can navigate a little easier.
+
+  - Change the code formatter ([reference](http://help.eclipse.org/neon/topic/org.eclipse.jdt.doc.user/reference/preferences/java/codestyle/ref-preferences-formatter.htm)). You can set the brace style, where newlines and spaces are used, and fix how Eclipse formats try-with-resources code blocks.
 
 ### Import Lectures
 
 Pending
+
+
+:information_source: *Close projects in Eclipse when you are no longer working on them. This can improve performance.*
