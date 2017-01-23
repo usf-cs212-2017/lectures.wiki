@@ -52,8 +52,8 @@ Students are still required to read through the entire syllabus below.
 
 #### Office Hours
 
-:calendar: Pending  
-:clock1: Pending  
+:calendar: Mondays, 1:00pm &ndash; 2:00pm  
+:calendar: Thursdays, 1:00pm &ndash; 3:00pm  
 :card_index: *and by appointment*
 
 ### Teacher Assistant
