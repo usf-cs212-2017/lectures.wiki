@@ -119,7 +119,9 @@ There will be two exams. The exams are *not* comprehensive. Each exam will have 
 
 Instead of a final exam, students will have a final project graded during finals week. A signup sheet will be posted towards the end of the semester. If you have travel plans during finals week, please confirm your travel dates first with the instructor.
 
-:warning: *Students must receive a C letter grade or higher on at least one exam (including retakes). See the [Pass Requirements](#pass-requirements) for more.*
+<div><table><tr><td>
+:warning: <em>Students must receive a C letter grade or higher on at least one exam (including retakes). See the <a href="#pass-requirements">Pass Requirements</a> for more.</em>
+</td></tr></table></div>
 
 ### Projects
 
