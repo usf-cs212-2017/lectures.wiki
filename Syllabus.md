@@ -125,11 +125,29 @@ Instead of a final exam, students will have a final project graded during finals
 
 ### Projects
 
-Pending
+Projects place an emphasis on code quality—it is not enough to achieve correct results. Each project must pass several functionality tests and then undergo a rigorous code review checking for specific criteria, such as proper encapsulation and generalization, efficiency, and maintainability.
+
+We use a **mastery learning approach** with projects: students must perfect both the functionality and design of the current project before moving on to the next project. The final project grade will depend on when and how many projects are completed.
+
+Each project grade is split into two components: functionality (evaluated with project checkpoints) and design (evaluated with code reviews). The project checkpoint must be passed before the code review may be passed, students must pass code review for each project sequentially, and may only have one review appointment per week. See the [[Projects]] page for more details on how projects will be graded.
+
+:alarm_clock: *There are only 2 hard deadlines for projects: the project cutoff deadline and the end of the semester. See below for details.* 
 
 ### Project Cutoff
 
-Pending
+There are two project pass requirements for this course:
+
+  1. Students must pass the functionality requirements for a minimum of 2 projects and the design requirements for at least 1 project by the project cutoff deadline. **The project cutoff deadline is Sunday, April 9, 2017 at 11:59pm** (the day before the withdraw deadline).
+
+  2. Students must pass the functionality requirements for a minimum of 3 projects and the design requirements for at least 2 projects by the end of the semester. More specifically, this milestone must be met by your final code review appointment during finals week.
+
+**Failure to meet these requirements will result in an automatic F for the course.** See the [Pass Requirements](#pass-requirements) section for details.
+
+It is generally infeasible for students that miss the first milestone to complete the code review process for enough projects to meet the second milestone by the end of the semester. Students that miss the project cutoff deadline are encouraged to withdraw from the course to avoid the automatic F letter grade. However, majors should be aware of the following policy:
+
+> A student can repeat no more than two Mathematics or Computer Science courses required in the major, and a course can be repeated only one time. A withdrawal counts as an attempt at a course without passing or earning a minimum grade required in the course.
+
+Because of this, students are encouraged to take this course only *after* they have mastered time management. Otherwise, it is possible to miss the first milestone and not only fail this course, but to be disqualified from the CS major as well.
 
 ## Course Policies
 
