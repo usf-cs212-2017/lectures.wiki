@@ -1,3 +1,4 @@
 - [[Guides: Java and Eclipse Setup]]
+- [[Guides: Using CS Lab Computers]]
 - [[Guides: Configuring SSH Keys]]
 - [[Guides: Importing Eclipse Projects from Github]]
