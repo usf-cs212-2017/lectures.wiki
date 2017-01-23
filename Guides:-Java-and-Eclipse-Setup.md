@@ -43,7 +43,7 @@ To install Eclipse Neon, go to:
 
 Click the "Eclipse IDE for Java Developers" download link and install the downloaded file on your system. 
 
-*Mac Users: I recommend you download the `Eclipse.app` file into your Applications folder.*
+*Mac Users: I recommend you move the `Eclipse.app` file into your Applications folder.*
 
 ## Setup Folders
 
