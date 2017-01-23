@@ -88,19 +88,30 @@ Assessment of these outcomes will be done by a combination of quizzes, exams, ho
 
 ## Course Requirements
 
-Pending
+This course will be a hybrid flipped classroom, with an emphasis on mastery learning. The majority of the grade will be derived from projects and exams. See the [Grade Breakdown](#grade-breakdown) section for more details.
 
 ### Participation
 
-Pending
+Participation assignments include participating in surveys, discussions on Piazza, in class lab exercises, and attendance at guest lectures and other on-campus CS events.
+
+:alarm_clock: *Late submissions are not accepted for participation assignments.*
 
 ### Quizzes 
 
-Pending
+Quizzes are sometimes given unannounced at the start of class, but students will often be given an opportunity to retake those quizzes during lab time. Quizzes will be conducted on Canvas, and the answers will automatically be released after the quiz deadline. Because of this, late submissions are not accepted for quizzes.
+
+:alarm_clock: *Late submissions are not accepted for quizzes.*
 
 ### Homework
 
-Pending
+Homework programming assignments are assigned on a semi-weekly basis and are due the following week. Students will often be given class time to work on these assignments, allowing them to get immediate help from the instructor and teacher assistants.
+
+Homework will receive a late deduction if submitted after the deadline as follows:
+
+  - –15% deduction for homework submitted 15 minutes to 24 hours after the deadline
+  - –30% deduction for homework submitted 24 hours to 48 hours after the deadline
+
+:alarm_clock: Homework submitted over 48 hours after the deadline will not be graded.
 
 ### Exams
 
