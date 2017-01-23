@@ -69,9 +69,4 @@ Eclipse is a free, powerful, and configurable IDE. I recommend you spend some ti
 
   - Change the code formatter ([reference](http://help.eclipse.org/neon/topic/org.eclipse.jdt.doc.user/reference/preferences/java/codestyle/ref-preferences-formatter.htm)). You can set the brace style, where newlines and spaces are used, and fix how Eclipse formats try-with-resources code blocks.
 
-### Import Lectures
-
-Pending
-
-
 :information_source: *Close projects in Eclipse when you are no longer working on them. This can improve performance.*
