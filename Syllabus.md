@@ -47,7 +47,7 @@ Students are still required to read through the entire syllabus below.
 
 **Professor Sophie Engle**  
 :link: [sjengle.cs.usfca.edu](http://sjengle.cs.usfca.edu)  
-:email: [sjengle@cs.usfca.edu](mailto:sjengle@cs.usfca.edu)  
+:email: ~~[sjengle@cs.usfca.edu](mailto:sjengle@cs.usfca.edu)~~<sup><em>*Use <a href="https://piazza.com/class/iwmqlv7bryz129">Piazza</a> instead.</em></sup>  
 :school: Harney Science Center 531/532
 
 #### Office Hours
@@ -58,21 +58,59 @@ Students are still required to read through the entire syllabus below.
 
 ### Teacher Assistant
 
-Pending
+**Gordon Li**  
+:email: ~~[gli17@dons.usfca.edu](mailto:gli17@dons.usfca.edu)~~ <sup><em>*Use <a href="https://piazza.com/class/iwmqlv7bryz129">Piazza</a> instead.</em></sup>
+
+*Office hours to be announced.*
 
 ### Prerequisites
 
-Pending
+Students must have completed **CS 112 Introduction to Computer Science II** with a grade of C or better *before* taking this class.
+
+:warning: Students may not take CS 112 and CS 212 concurrently.
 
 ### Required Materials
 
-Pending
+There are no required books for this class. However, it is recommended that students have a Java reference book. Please see the instructor for recommendations.
 
 ### Learning Outcomes
 
-Pending
+At the end of this course, students should be able to:
+
+- Independently design programs
+- Produce professional-quality code
+- Implement large programs with 1,000 to 2,000 lines of code
+- Design and execute tests to identify software bugs
+- Repair software bugs, redesigning and refactoring code when necessary
+- Utilize, analyze, and critique code written by others
+
+Assessment of these outcomes will be done by a combination of quizzes, exams, homework, projects, and code review.
 
 ## Course Requirements
+
+Pending
+
+### Participation
+
+Pending
+
+### Quizzes 
+
+Pending
+
+### Homework
+
+Pending
+
+### Exams
+
+Pending
+
+### Projects
+
+Pending
+
+### Project Cutoff
 
 Pending
 
