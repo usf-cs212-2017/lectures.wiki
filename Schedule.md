@@ -314,4 +314,4 @@
 </tbody>
 </table>
 
-<p><sup><em>**This schedule is only for lecture material. See Canvas for assignment deadlines.</em></sup></p>
+<p><sup><em>**This schedule is tentative and will be updated as we progress throughout the semester.</em></sup></p>
