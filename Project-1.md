@@ -37,7 +37,36 @@ The design of your project will be evaluated with one-on-one code reviews. Pleas
 
 ## Input
 
-Pending
+Your `main` method must be placed in a class named `Driver`. The `Driver` class should accept the following command-line arguments:
+
+  - `-path path` where the flag `-path` indicates the next argument is a path to either a single HTML file or a directory of HTML files that must be processed and added to the inverted index
+
+  - `-index path` where the flag `-index` is an *optional* flag that indicates the next argument is the path tto use for the inverted index output file. If the `path` argument is not provided, use `index.json` as the default output path. If the `-index` flag is not provided, <strong>do not produce an output file</strong>.
+
+The command-line flag/value pairs may be provided in any order.
+
+## Examples
+
+The following are a few examples (non-comprehensive) to illustrate the usage of the command-line arguments. Consider the following example:
+
+```
+java Driver -path input/html/simple/hello.html
+            -index index-path-hello.json
+```
+
+The above arguments indicate that `Driver` should build an inverted index from the single `hello.html` file in the `input/html/simple` subdirectory of the current working directory, and output the inverted index as JSON to the `index-path-hello.json` file in the current working directory.
+
+```
+java Driver -path input/html/simple -index
+```
+
+The above arguments indicate that `Driver` should build an inverted index from all of the HTML files found in the `input/html/simple` subdirectory of the current working directory, and output the inverted index as JSON to the default path `index.json` in the current working directory.
+
+```
+java Driver -path input/html/simple
+```
+
+The above arguments indicate that `Driver` should build an inverted index from all of the HTML files found in the `input/html/simple` subdirectory of the current working directory, but it should **NOT** produce an output file. It must still build the inverted index however! (This will be useful in the future when we add the ability to search.) 
 
 ## Output
 
