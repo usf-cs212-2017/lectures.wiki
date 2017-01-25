@@ -11,7 +11,7 @@
 
   <td width="33%">
     <sup>01/25 Wednesday</sup><br/>
-    [Files and Exceptions](../tree/master/Files%20and%20Exceptions)
+    <a href="../tree/master/Files%20and%20Exceptions">Files and Exceptions</a>
   </td>
 
   <td width="33%">
