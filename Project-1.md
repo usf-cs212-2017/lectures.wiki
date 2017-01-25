@@ -29,9 +29,11 @@ This indicates that the word `capybara` is found in the file `input/mammals.html
 
 Pending
 
+The functionality of your project will be evaluated with the `Project1Test.java` suite of JUnit tests. Please see the [[Projects]] page for more details.
+
 ## Design
 
-Pending
+The design of your project will be evaluated with one-on-one code reviews. Please see the [[Projects]] page for more details.
 
 ## Input
 
