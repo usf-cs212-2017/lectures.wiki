@@ -11,7 +11,7 @@
 
   <td width="33%">
     <sup>01/25 Wednesday</sup><br/>
-    [[File NIO]], [[Exceptions]]
+    [Files and Exceptions](../tree/master/Files%20and%20Exceptions)
   </td>
 
   <td width="33%">
