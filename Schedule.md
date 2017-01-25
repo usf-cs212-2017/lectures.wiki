@@ -11,6 +11,7 @@
 
   <td width="33%">
     <sup>01/25 Wednesday</sup><br/>
+    <a href="https://usfca.instructure.com/courses/1566054/quizzes/2309703">Survey: File IO</a><br/>
     <a href="../tree/master/Files%20and%20Exceptions">Files and Exceptions</a>
   </td>
 
