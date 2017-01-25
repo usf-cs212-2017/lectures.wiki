@@ -101,5 +101,24 @@ Each path should be a normalized relative path. Make sure there are no trailing 
 
 ## Hints
 
-Pending
+It is important to develop the project iteratively. In fact, you may already have certain components complete thanks to the homework assignments. One possible breakdown of tasks are:
 
+  - Create code that handles parsing command-line arguments into flag/value pairs, and supports default values if a flag is missing a value.
+
+  - Create code that is able to traverse a directory and return a list of all the HTML files found within that directory. The [File I/O (Featuring NIO.2)](https://docs.oracle.com/javase/tutorial/essential/io/fileio.html) tutorials might be useful for this.
+
+  - Create code that is able to parse text into words, including converting that text to lowercase, replacing special characters and digits with a space, and finally splitting that text by spaces. 
+
+  - Create code that is able to clean all of the HTML tags from text, and then parse that text into words. 
+
+  - Create code that handles storing a word, file path, and location into an inverted index data structure.
+
+  - Create code that is capable of writing a nested data structure (matching your inverted index data structure) to a file in JSON format.
+
+Test each part of your code. Keep in mind the tests provided only test the final output of your Java program. You are responsible for testing the individual components of your code. 
+
+Once you have the above components working, then you can work on integrating your code together. 
+
+<table><tr><td>
+:bulb: <em>These hints may or may not be useful depending on your approach. Do not be overly concerned if you do not find these hints helpful for your approach for this project.</em>
+</td></tr></table>
