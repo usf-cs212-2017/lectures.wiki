@@ -117,7 +117,7 @@ It is important to develop the project iteratively. In fact, you may already hav
 
 Test each part of your code. Keep in mind the tests provided only test the final output of your Java program. You are responsible for testing the individual components of your code. 
 
-Once you have the above components working, then you can work on integrating your code together. 
+Once you have the above components working, then you can work on integrating your code together. This part must still be done iteratively! Do not try to combine all of the code at once. First, work on being able to traverse a directory based on command-line parameters. Then, clean the HTML files found and output the cleaned words to the console. Finally, add those words to the index and write that index as JSON.
 
 <table><tr><td>
 :bulb: <em>These hints may or may not be useful depending on your approach. Do not be overly concerned if you do not find these hints helpful for your approach for this project.</em>
