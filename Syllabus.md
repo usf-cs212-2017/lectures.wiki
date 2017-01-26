@@ -174,10 +174,10 @@ To receive a non-failing grade (D&ndash; or higher) for this course, students mu
 <p>Students that meet the <a href="#pass-requirements">Pass Requirements</a> will have the final grade for this course calculated based on a mix of projects (4), exams (2), homework, and participation assignments (including quizzes). The specific breakdown is as follows:</p>
 
 <table><tbody>
-<tr><td align="right">15%</td><td>Project 1 Web Crawler</td></tr>
-<tr><td align="right">15%</td><td>Project 2 Partial Search</td></tr>
-<tr><td align="right">15%</td><td>Project 3 Multithreading</td></tr>
-<tr><td align="right">15%</td><td>Project 4 Search Engine</td></tr>
+<tr><td align="right">15%</td><td>Project 1</td></tr>
+<tr><td align="right">15%</td><td>Project 2</td></tr>
+<tr><td align="right">15%</td><td>Project 3</td></tr>
+<tr><td align="right">15%</td><td>Project 4</td></tr>
 <tr><td align="right">10%</td><td>Exam 1</td></tr>
 <tr><td align="right">10%</td><td>Exam 2</td></tr>
 <tr><td align="right">10%</td><td>Homework</td></tr>
