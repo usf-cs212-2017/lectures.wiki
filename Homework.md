@@ -23,7 +23,11 @@ You can find additional instructions in the `README.md` file or in the template 
 
 ## Local Testing
 
-Pending
+Most of the Java classes provided to you do not have a `public static void main(String[] args)` method, so you cannot run those files normally. You are welcome to create a `main()` method for testing purposes if you want.
+
+You should also run the JUnit tests provided with the homework template. Those can be found in the `test` subdirectory. You should focus on only the first test in the file, and the move on from there. It is important you only try to pass one test at a time, because the changes you make may affect other tests. 
+
+If you are unsure how to run JUnit tests from Eclipse, please post on [Piazza](https://piazza.com/class/iwmqlv7bryz129), stop by [office hours](http://sjengle.cs.usfca.edu/contact.html), or stop by the [CS Tutoring Center](http://tutoringcenter.cs.usfca.edu/).
 
 ## Remote Testing
 
