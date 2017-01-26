@@ -54,7 +54,7 @@ Follow these steps to import an Eclipse project from your Github repository. The
 
     ![](https://usf-cs212-2016.github.io/images/junit-library.png)
 
-  - Select "User Library" to add a third-party user library (if necessary). This could be log4j2, StringTemplate, Apache Commons, etc. depending on the assignment. See [[Third-Party Libraries]] for more details on how to set those up. 
+  - Select "User Library" to add a third-party user library (if necessary). This could be log4j2, StringTemplate, Apache Commons, etc. depending on the assignment. See [[Guides: Adding User Libraries in Eclipse]] for more details on how to set those up. 
 
 4. Click "Apply" and "OK" when done. You should see all of the scary red icons disappear. If not, ask on Piazza or during office hours for help!
 
