@@ -14,4 +14,7 @@ These steps assume you have already created a professional GitHub account to use
 
 5. Follow the "Submission", "Local Testing", and "Remote Testing" sections of the [[Homework]] page. You should be failing several unit tests at this point. We are just making sure your setup is working at this point.
 
-6. Pending
+  :+1: You need to try to make it at least this far for the lab!
+
+6. With the remaining time in class, begin working on the homework and start trying to pass the tests one at a time. You are done once you are passing all of the tests locally and remotely!
+
