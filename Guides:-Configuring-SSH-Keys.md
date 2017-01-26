@@ -28,14 +28,14 @@ Once you complete this process, you should be able to clone, pull, and push your
 
 In a Terminal window on your system (Mac or Linux), change to the directory with your SSH keys. Make sure your public key is listed there. You *should* be able to use these commands:
 
-```
+```bash
 cd ~/.ssh/
 ls
 ```
 
 Next, you need to let `stargate.cs.usfca.edu` know your public key is authorized. You do this by copying the contents of your public key to the `authorized_keys2` file in the `.ssh` directory. You *should* be able to use these commands to do this in one step:
 
-```
+```bash
 cat [keyname].pub | ssh [username]@stargate.cs.usfca.edu "cat >> ~/.ssh/authorized_keys2"
 ```
 
@@ -51,7 +51,7 @@ To start, SSH in to `stargate.cs.usfca.edu` and then SSH into any CS lab compute
 
 On a CS lab computer, copy the contents of your `*.pub` key into the `authorized_keys` file on its own line. Since this is a copy between two local files, you *should* be able to use this command:
 
-```
+```bash
 cd ~/.ssh/
 cat id_rsa.pub >> authorized_keys
 ```
