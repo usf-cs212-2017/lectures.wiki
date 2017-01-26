@@ -8,9 +8,9 @@ You should first authorize our CS lab computers to access your Github repositori
 
 1. Log into one of the CS lab computers using your CS account. See the [[Guides: Using CS Lab Computers]] for help if you are unsure how to do this step.
 
-2. Follow the Github [Generating a New SSH Key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) guide for Linux. A couple notes before you start:
+2. Follow the Github [Generating a New SSH Key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) guide for Linux. Before you start:
 
-  - When prompted for a passphrase for your key, you can press Enter without entering anything. It is more secure to enter a passphrase, but less convenient. See the [Working with SSH Key Passphrases](https://help.github.com/articles/working-with-ssh-key-passphrases/) guide from Github for more information.
+  - When prompted for a passphrase for your key, you can press <kbd>Enter</kbd> without entering anything. It is more secure to enter a passphrase, but less convenient. See the [Working with SSH Key Passphrases](https://help.github.com/articles/working-with-ssh-key-passphrases/) guide from Github for more information.
 
   - Do <strong>NOT</strong> forget to complete the [Add the SSH Key to Github](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) step at the very end!
 
