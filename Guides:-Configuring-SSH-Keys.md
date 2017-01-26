@@ -20,8 +20,13 @@ At this point, you should be able to run the homework and project scripts from t
 
 ## Authorize Your System on GitHub
 
-Pending
+I recommend you follow the same process above on your own local laptop or computer system. The GitHub guides linked above have steps for Mac, Windows, and Linux systems. 
 
+Once you complete this process, you should be able to clone, pull, and push your Github repositories in Eclipse.
+
+## Authorize Your System on CS Labs
+
+Pending
 
 ---------
 
