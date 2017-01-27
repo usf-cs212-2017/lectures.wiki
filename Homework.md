@@ -23,17 +23,36 @@ You can find additional instructions in the `README.md` file or in the template 
 
 ## Local Testing
 
-Most of the Java classes provided to you do not have a `public static void main(String[] args)` method, so you cannot run those files normally. You are welcome to create a `main()` method for testing purposes if you want.
-
-You should also run the JUnit tests provided with the homework template. Those can be found in the `test` subdirectory. You should focus on only the first test in the file, and the move on from there. It is important you only try to pass one test at a time, because the changes you make may affect other tests. 
+Before trying to submit your homework, you should run the JUnit tests provided with the homework template. Those can be found in the `test` subdirectory. It is important you only try to pass one test at a time, because the changes you make may affect other tests. 
 
 If you are unsure how to run JUnit tests from Eclipse, please post on [Piazza](https://piazza.com/class/iwmqlv7bryz129), stop by [office hours](http://sjengle.cs.usfca.edu/contact.html), or stop by the [CS Tutoring Center](http://tutoringcenter.cs.usfca.edu/).
 
 ## Remote Testing
 
-Pending
+Once you are passing all of the tests locally, it is time to test your homework remotely. There are two primary steps to this process: committing and pushing your changes to Github, and then logging into a CS Lab computer and running the `homework` script.
+
+### Commit and Push
+
+Before you can run the `homework` script, you must [commit and push your local changes](http://wiki.eclipse.org/EGit/User_Guide#Committing_Changes) to your remote Github repository. 
+
+If you are unfamiliar with git, the "[commit](https://help.github.com/articles/github-glossary/#commit)" operation creates a checkpoint of your code (almost like a backup you can restore later if you want). The "[push](https://help.github.com/articles/github-glossary/#push)" operation pushes that checkpoint to your remote repository. You should commit your code often while you are coding, and push your commits at the end of each coding session.
+
+### Run Homework Script
+
+After you have updated your remote Github repository, [[login to a CS lab computer| Guides: Using CS Lab Computers]] and run the following command from a terminal:
+
+  ```bash
+  /home/public/cs212/homework GitUser HomeworkName
+  ```
+
+  Replace `GitUser` with your **GitHub** username and `HomeworkName` with the name of the homework you want to test. For example:
+
+  ```bash
+  /home/public/cs212/homework sjengle ArgumentMap
+  ```
+
+  This script will clone your remote Github repository, fetch fresh test code (in case you changed anything) from the template repository, compile the Java code, and then run all of the JUnit tests and report how many tests passed or failed. This script is used for grading homework.
 
 ## Submission
 
 Pending
-
