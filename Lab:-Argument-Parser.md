@@ -1,5 +1,11 @@
 These steps assume you have already created a professional GitHub account to use for this class.
 
+0. Enter your GitHub username (not the email associated with your account or the profile link) in Canvas at:
+
+  - <https://usfca.instructure.com/courses/1566054/quizzes/2309794>
+
+  We need this information to give you access to the homework template repositories. Until we add you to the `usf-cs212-2017` organization, you will not be able to remotely test your code! Please make sure you accept the invitation ASAP.
+
 1. Follow the steps in [[Guides: Java and Eclipse Setup]]. If you are *not* using your own laptop in class, skip to the "Setup Folders" and "Configure Eclipse" sections.
 
 2. Follow the steps in [[Guides: Configuring SSH Keys]]. If you are *not* using your own laptop in class, you only need to complete the "Authorize CS Labs on GitHub" section.
