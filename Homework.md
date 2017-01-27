@@ -53,6 +53,30 @@ After you have updated your remote Github repository, [[login to a CS lab comput
 
   This script will clone your remote Github repository, fetch fresh test code (in case you changed anything) from the template repository, compile the Java code, and then run all of the JUnit tests and report how many tests passed or failed. This script is used for grading homework.
 
+### Bonus: Aliases
+
+You will be doing this quite a bit, so I recommend making an alias. For example, I can add the following line to my `~/.bashrc` file on a lab computer:
+
+```bash
+alias hw="/home/public/cs212/homework sjengle"
+```
+
+After logging out and in again, I can test the `ArgumentMap` homework using:
+
+```bash
+hw WordIndex
+```
+
+Not sure how to add an alias to your `~/.bashrc` file? There are lots of guides on the web, but you could run the following command from any lab computer:
+
+```bash
+echo "alias hw=\"/home/public/cs212/homework username\"" >> ~/.bashrc; . ~/.bashrc
+```
+
+Do not forget to replace `username` with your **Github** username before pressing <kbd>Enter</kbd>. After running the above line, you should be able to use `hw` instead of `/home/public/cs212/homework username` to run the homework script.
+
+You only need to set the alias once. Every time you login again, the `.bashrc` file will re-add that alias for you.
+
 ## Submission
 
 Pending
