@@ -1,3 +1,4 @@
+- [[Guides: Learning Git and GitHub]]
 - [[Guides: Java and Eclipse Setup]]
 - [[Guides: Using CS Lab Computers]]
 - [[Guides: Configuring SSH Keys]]
