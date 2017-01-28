@@ -59,9 +59,14 @@ Students are still required to read through the entire syllabus below.
 ### Teacher Assistant
 
 **Gordon Li**  
-:email: ~~[gli17@dons.usfca.edu](mailto:gli17@dons.usfca.edu)~~ <sup><em>*Use <a href="https://piazza.com/class/iwmqlv7bryz129">Piazza</a> instead.</em></sup>
+:email: ~~[gli17@dons.usfca.edu](mailto:gli17@dons.usfca.edu)~~ <sup><em>*Use <a href="https://piazza.com/class/iwmqlv7bryz129">Piazza</a> instead.</em></sup><br/>
+:spiral_calendar: Tuesdays, 1:00pm &ndash; 3:00pm  
+:school: Harney Science Center 530/535
 
-*Office hours to be announced.*
+**Pedram Namiranian**  
+:email: ~~[pnamiranian@dons.usfca.edu](mailto:pnamiranian@dons.usfca.edu)~~ <sup><em>*Use <a href="https://piazza.com/class/iwmqlv7bryz129">Piazza</a> instead.</em></sup><br/>
+:spiral_calendar: Fridays, 1:00pm &ndash; 2:00pm  
+:school: Harney Science Center 530/535
 
 ### Prerequisites
 
