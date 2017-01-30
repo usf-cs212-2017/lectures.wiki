@@ -23,7 +23,7 @@ For example, suppose we have the following mapping stored in our inverted index:
 }
 ```
 
-This indicates that the word `capybara` is found in the file `input/mammals.html` in position 11. The word `platypus` is found in two files, `input/mammals.html` and `input/dangerous/venomous.html`. In the file `input/mammals.html`, the word `platypus` appears twice in positions `3` and `8`. In file `input/dangerous/venomous.html`, the word `platypus` is in position `2` in the file.
+This indicates that after cleaning the HTML tags from the files, the word `capybara` is found in the file `input/mammals.html` in position 11. The word `platypus` is found in two files, `input/mammals.html` and `input/dangerous/venomous.html`. In the file `input/mammals.html`, the word `platypus` appears twice in positions `3` and `8`. In file `input/dangerous/venomous.html`, the word `platypus` is in position `2` in the file.
 
 ## Functionality
 
@@ -44,29 +44,6 @@ Your `main` method must be placed in a class named `Driver`. The `Driver` class 
   - `-index path` where the flag `-index` is an *optional* flag that indicates the next argument is the path tto use for the inverted index output file. If the `path` argument is not provided, use `index.json` as the default output path. If the `-index` flag is not provided, <strong>do not produce an output file</strong>.
 
 The command-line flag/value pairs may be provided in any order.
-
-## Examples
-
-The following are a few examples (non-comprehensive) to illustrate the usage of the command-line arguments. Consider the following example:
-
-```
-java Driver -path input/html/simple/hello.html
-            -index index-path-hello.json
-```
-
-The above arguments indicate that `Driver` should build an inverted index from the single `hello.html` file in the `input/html/simple` subdirectory of the current working directory, and output the inverted index as JSON to the `index-path-hello.json` file in the current working directory.
-
-```
-java Driver -path input/html/simple -index
-```
-
-The above arguments indicate that `Driver` should build an inverted index from all of the HTML files found in the `input/html/simple` subdirectory of the current working directory, and output the inverted index as JSON to the default path `index.json` in the current working directory.
-
-```
-java Driver -path input/html/simple
-```
-
-The above arguments indicate that `Driver` should build an inverted index from all of the HTML files found in the `input/html/simple` subdirectory of the current working directory, but it should **NOT** produce an output file. It must still build the inverted index however! (This will be useful in the future when we add the ability to search.) 
 
 ## Output
 
@@ -99,6 +76,30 @@ Each path should be a normalized relative path. Make sure there are no trailing 
 :bulb: <em>The project tests account for different path separators (forward slash <code>/</code> for Linux/Mac systems, and backward slash <code>\</code> for Windows systems). Your code does <strong>not</strong> have to convert between the two!</em>
 </td></tr></table>
 
+
+## Examples
+
+The following are a few examples (non-comprehensive) to illustrate the usage of the command-line arguments. Consider the following example:
+
+```
+java Driver -path input/html/simple/hello.html
+            -index index-path-hello.json
+```
+
+The above arguments indicate that `Driver` should build an inverted index from the single `hello.html` file in the `input/html/simple` subdirectory of the current working directory, and output the inverted index as JSON to the `index-path-hello.json` file in the current working directory.
+
+```
+java Driver -path input/html/simple -index
+```
+
+The above arguments indicate that `Driver` should build an inverted index from all of the HTML files found in the `input/html/simple` subdirectory of the current working directory, and output the inverted index as JSON to the default path `index.json` in the current working directory.
+
+```
+java Driver -path input/html/simple
+```
+
+The above arguments indicate that `Driver` should build an inverted index from all of the HTML files found in the `input/html/simple` subdirectory of the current working directory, but it should **NOT** produce an output file. It must still build the inverted index however! (This will be useful in the future when we add the ability to search.) 
+
 ## Hints
 
 It is important to develop the project iteratively. In fact, you may already have certain components complete thanks to the homework assignments. One possible breakdown of tasks are:
@@ -107,7 +108,7 @@ It is important to develop the project iteratively. In fact, you may already hav
 
   - Create code that is able to traverse a directory and return a list of all the HTML files found within that directory. The [File I/O (Featuring NIO.2)](https://docs.oracle.com/javase/tutorial/essential/io/fileio.html) tutorials might be useful for this.
 
-  - Create code that is able to parse text into words, including converting that text to lowercase, replacing special characters and digits with a space, and finally splitting that text by spaces. 
+  - Create code that is able to parse text (not HTML) into words, including converting that text to lowercase, replacing special characters and digits with a space, and finally splitting that text by spaces. 
 
   - Create code that is able to clean all of the HTML tags from text, and then parse that text into words. 
 
@@ -115,7 +116,7 @@ It is important to develop the project iteratively. In fact, you may already hav
 
   - Create code that is capable of writing a nested data structure (matching your inverted index data structure) to a file in JSON format.
 
-Test each part of your code. Keep in mind the tests provided only test the final output of your Java program. You are responsible for testing the individual components of your code. 
+Test each part of your code. Keep in mind the tests provided only test the final output of your Java program. **You are responsible for testing the individual components of your code.**
 
 Once you have the above components working, then you can work on integrating your code together. This part must still be done iteratively! Do not try to combine all of the code at once. First, work on being able to traverse a directory based on command-line parameters. Then, clean the HTML files found and output the cleaned words to the console. Finally, add those words to the index and write that index as JSON.
 
