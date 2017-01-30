@@ -55,10 +55,6 @@ The core functionality of your project must satisfy the following requirements:
 
 The functionality of your project will be evaluated with the `Project1Test.java` suite of JUnit tests. Please see the [[Projects]] page for more details.
 
-## Design
-
-The design of your project will be evaluated with one-on-one code reviews. Please see the [[Projects]] page for more details.
-
 ## Input
 
 Your `main` method must be placed in a class named `Driver`. The `Driver` class should accept the following command-line arguments:
