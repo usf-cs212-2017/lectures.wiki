@@ -1,9 +1,13 @@
-[[Project 1 Inverted Index|Project 1]]  
-[[Project 2 Partial Search|Project 2]]  
-[[Project 3 Multithreading|Project 3]]  
-[[Project 4 Search Engine|Project 4]]
+| Project Specification                  | Project Guides                   |
+|:---------------------------------------|:---------------------------------|
+| [[Project 1 Inverted Index|Project 1]] | [[Guide: Project Setup]]         |
+| [[Project 2 Partial Search|Project 2]] | [[Guide: Project Grading]]       |
+| [[Project 3 Multithreading|Project 3]] | [[Guide: Project Functionality]] |
+| [[Project 4 Search Engine|Project 4]]  | [[Guide: Project Design]]        |
 
 ## Project Setup
+
+:memo: **[[Guide: Project Setup]]**
 
 There are two repositories and Eclipse projects you must setup before being able to work on your projects: 
 
@@ -12,26 +16,17 @@ There are two repositories and Eclipse projects you must setup before being able
 
 For step-by-step instructions on how to setup these repositories, please see the [[Project Setup|Guide: Project Setup]] guide.
 
-:link: **[[Guide: Project Setup]]**
-
 ## Project Grading
 
-[[Project Functionality]]  
-[[Project Design]]
+:memo: **[[Guide: Project Grading]]**  
+:memo: **[[Guide: Project Functionality]]**  
+:memo: **[[Guide: Project Design]]**
+
+Pending
 
 ### Project Deadlines
 
 Pending
-
-### Project Extra Credit
-
-Have you fallen behind, and worried about how the deductions are affecting your final grade? Ask the instructor about extra credit opportunities for your projects!
-
-Extra credit opportunities will often involve creating new unit or system tests for the projects, using new techniques (such as generics or lambda functions) in your projects, or using other third-party packages (such as StringTemplate) in your projects.
-
-You must inquire on Piazza (may be anonymous, but must be public) for extra credit opportunities to be created for specific projects, but these opportunities will be opened up to any interested student (even if you have already passed that project).
-
-**Last minute requests will not be accommodated.** All students must have ample opportunity to participate in the extra credit opportunity. Last minute requests right before the end of the semester will be denied. 
 
 ## Time Management
 
