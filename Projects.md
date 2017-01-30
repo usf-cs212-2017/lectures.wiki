@@ -5,7 +5,14 @@
 
 ## Project Setup
 
-[[Project Setup]]
+There are two repositories and Eclipse projects you must setup before being able to work on your projects: 
+
+  1. The first is the `Project` repository, which is for your individual project implementation. This is where `Driver` and any other classes you create will be placed.
+  2. The second is the `Project Tests` repository, which contains the project tests and is identical for all students. 
+
+For step-by-step instructions on how to setup these repositories, please see the [[Project Setup|Guide: Project Setup]] guide.
+
+:link: **[[Guide: Project Setup]]**
 
 ## Project Grading
 
