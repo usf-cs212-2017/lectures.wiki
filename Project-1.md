@@ -29,7 +29,7 @@ This indicates that after cleaning the HTML tags from the files, the word `capyb
 
 The core functionality of your project must satisfy the following requirements:
 
-  - Process command-line arguments to determine the directory or file to parse and output to produce. See the [Input](#input) and [Output](#output) sections below for specifics.
+  - Process command-line arguments to determine the input to process and output to produce. See the [Input](#input) and [Output](#output) sections below for specifics.
 
   - Create a custom **inverted index** data structure that stores a mapping from a word to the HTML file(s) the word was found, and the position(s) in that file the word is located. The positions should start at 1. *This will require nesting multiple built-in data structures.*
 
@@ -45,11 +45,11 @@ The core functionality of your project must satisfy the following requirements:
 
     - In the remaining text, replace any non-alphabetic character (such as punctuation like `?` or digits like `41`) with a single space. 
 
-      :bulb: The regular expression `(?U)[^\p{Alpha}\p{Space}]+` may be useful for the replace operation.
+      :bulb: *The regular expression `(?U)[^\p{Alpha}\p{Space}]+` may be useful for the replace operation.*
 
     - In the remaining text, convert all remaining characters to lowercase, split the text into individual words by spaces, and store each word in an inverted index along with the normalized relative path to the original HTML file.
 
-    :memo: You may read in the entire HTML file into memory for this replace/parse operation. It is possible to read and process line-by-line, but significantly more complicated!
+    :memo: *You may read in the entire HTML file into memory for this replace/parse operation. It is possible to read and process line-by-line, but significantly more complicated!*
 
   -  If the appropriate command-line arguments are provided, output the inverted index in pretty JSON format. See the [Output](#output) section below for specifics.
 
