@@ -27,7 +27,31 @@ This indicates that after cleaning the HTML tags from the files, the word `capyb
 
 ## Functionality
 
-Pending
+The core functionality of your project must satisfy the following requirements:
+
+  - Process command-line arguments to determine the directory or file to parse and output to produce. See the [Input](#input) and [Output](#output) sections below for specifics.
+
+  - Create a custom **inverted index** data structure that stores a mapping from a word to the HTML file(s) the word was found, and the position(s) in that file the word is located. The positions should start at 1. *This will require nesting multiple built-in data structures.*
+
+  - If provided a directory as input, must find all files within that directory and all subdirectories and parse each HTML file found.  If provided a single HTML file as input, only parse that individual file. 
+
+  - Any files that end in the `.html` or `.htm` extension (case insensitive) should be considered an HTML file.
+
+  - Use the `UTF-8` character encoding for all file processing, including reading and writing.
+
+  - For each HTML file, parse the file as follows:
+
+    - In the raw HTML, replace any HTML comments, `head`, `style`, or `script` sections, remaining HTML tags, and HTML entities with a single space character. 
+
+    - In the remaining text, replace any non-alphabetic character (such as punctuation like `?` or digits like `41`) with a single space. 
+
+      :bulb: The regular expression `(?U)[^\p{Alpha}\p{Space}]+` may be useful for the replace operation.
+
+    - In the remaining text, convert all remaining characters to lowercase, split the text into individual words by spaces, and store each word in an inverted index along with the normalized relative path to the original HTML file.
+
+    :memo: You may read in the entire HTML file into memory for this replace/parse operation. It is possible to read and process line-by-line, but significantly more complicated!
+
+  -  If the appropriate command-line arguments are provided, output the inverted index in pretty JSON format. See the [Output](#output) section below for specifics.
 
 The functionality of your project will be evaluated with the `Project1Test.java` suite of JUnit tests. Please see the [[Projects]] page for more details.
 
@@ -75,7 +99,6 @@ Each path should be a normalized relative path. Make sure there are no trailing 
 <table><tr><td>
 :bulb: <em>The project tests account for different path separators (forward slash <code>/</code> for Linux/Mac systems, and backward slash <code>\</code> for Windows systems). Your code does <strong>not</strong> have to convert between the two!</em>
 </td></tr></table>
-
 
 ## Examples
 
