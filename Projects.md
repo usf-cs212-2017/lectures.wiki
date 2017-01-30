@@ -1,9 +1,9 @@
 | Project Specification                  | Project Guides                   |
 |:---------------------------------------|:---------------------------------|
 | [[Project 1 Inverted Index|Project 1]] | [[Guide: Project Setup]]         |
-| [[Project 2 Partial Search|Project 2]] | [[Guide: Project Grading]]       |
-| [[Project 3 Multithreading|Project 3]] | [[Guide: Project Functionality]] |
-| [[Project 4 Search Engine|Project 4]]  | [[Guide: Project Design]]        |
+| [[Project 2 Partial Search|Project 2]] | [[Guide: Project Functionality]] |
+| [[Project 3 Multithreading|Project 3]] | [[Guide: Project Design]]        |
+| [[Project 4 Search Engine|Project 4]]  | [[Guide: Final Code Review]]     |
 
 ## Project Setup
 
@@ -19,13 +19,19 @@ Please see the [[Project Setup|Guide: Project Setup]] guide for step-by-step ins
 
 ## Project Grading
 
-:memo: **[[Guide: Project Grading]]**  
 :memo: **[[Guide: Project Functionality]]**  
-:memo: **[[Guide: Project Design]]**
+:memo: **[[Guide: Project Design]]**  
+:memo: **[[Guide: Final Code Review]]**
 
-Each project grade is split into two components: [[functionality|Guide: Project Functionality]] (evaluated with project checkpoints) and [[design|Guide: Project Design]] (evaluated with code reviews).
+Each project grade is split into two components: [[functionality|Guide: Project Functionality]] (evaluated with project checkpoints) and [[design|Guide: Project Design]] (evaluated with code reviews). The last project you complete is graded differently. See the [[final code review|Guide: Final Code Review]] guide for details.
 
-Pending
+Keep in mind that there are both **pass requirements** and a related **cutoff deadline** for projects. Specifically:
+
+  - Students must pass the functionality requirements for a minimum of 2 projects and the design requirements for at least 1 project by the [[project cutoff|Syllabus#project-cutoff]] deadline. **The project cutoff deadline is Sunday, April 9, 2017 at 11:59pm (the day before the withdraw deadline).**
+
+  - Students must pass the functionality requirements for a minimum of 3 projects and the design requirements for at least 2 projects by the end of the semester. More specifically, this milestone must be met by your [[final code review|Guides: Final Code Review]] appointment during finals week.
+
+Failure to meet these requirements will result in an automatic F for the course. See the [[course syllabus|Syllabus]] for more details.
 
 ### Project Deadlines
 
