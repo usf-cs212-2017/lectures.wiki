@@ -35,6 +35,11 @@ The quotation marks are *very* important since there is a space in the path. Thi
 
 On a Windows system, the path separators `/` should be `\` instead.
 
+<details>
+<summary><b>View Screenshots</b></summary>
+<img src="https://usf-cs212-2017.github.io/lectures/project-runconfig-main.png"><br/>
+<img src="https://usf-cs212-2017.github.io/lectures/project-runconfig-args.png">
+</details>
 
 Testing Remotely
 -------------------------------------------------
