@@ -46,7 +46,7 @@ The *tentative* functionality checkpoint grade schedule is as follows:
 | [[Project 3]] | 04/10 | **04/17** | 04/24 | 05/01 | 05/08 | *After* 05/15&#42;&#42; |
 | [[Project 4]] | 05/08 | **05/15** | N/A   | N/A   | N/A   | *After* 05/15&#42;&#42; |
 
-See the [[project functionality guide|Guide: Project Functionality]] for details on functionality checkpoints.
+See the [[project functionality guide|Guides: Project Functionality]] for details on functionality checkpoints.
 
 <sub>&#42; Both projects 1 and 2 are subject to the [[project cutoff deadline|Syllabus#project-cutoff]].   
 &#42;&#42; The final project requirements are due during your [[final code review|Guides: Final Code Review]].</sub>
