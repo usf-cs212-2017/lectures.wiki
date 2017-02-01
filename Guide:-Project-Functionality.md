@@ -61,8 +61,20 @@ Your first release should be `v1.0.0` because it is for project 1, you have not 
 
 ### Project Script
 
-Pending
+Now that you have created a release, you can run the `project` script remotely on the CS Lab computers. First, you need to [[connect remotely|Guides: Using CS Lab Computers#remote-access]] to one of the CS Lab computers. The `project` script will NOT run properly on `stargate.cs.usfca.edu`!
 
+Then, you can run the script as follows:
+
+```
+/home/public/cs212/project GitHubUserName v#.#.#
+```
+
+Replace `GitHubUserName` with your GitHub username (not your USF/CS username), and `v#.#.#` with your release number. The script will output which tests you passed or failed. If all of the tests passed, you are ready for project verification and code review! If not, you can view a detailed report of what went wrong in your home directory.
+
+<details>
+<summary><b>View Example</b></summary>
+Running the command `project sjengle v1.0.0` will fetch the `v1.0.0` release from the `project-sjengle` repository, and run the `Project1Test.java` test suite. It will generate a report file located at `~/cs212-sjengle-project-v1.0.0.txt` with the test results.
+</details>
 
 Functionality Grading
 -------------------------------------------------
