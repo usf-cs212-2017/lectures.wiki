@@ -1,3 +1,5 @@
+### :cinema: [View Video Walkthrough (YouTube, 12:46 min)](https://youtu.be/n3159AmZV2M)
+
 Testing Locally
 -------------------------------------------------
 
