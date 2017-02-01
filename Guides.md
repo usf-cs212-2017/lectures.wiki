@@ -9,7 +9,8 @@
 
 ### Project Guides
 
-- [[Guide: Project Setup]]
-- [[Guide: Project Functionality]]
-- [[Guide: Project Design]]
-- [[Guide: Final Code Review]]
+- [[Guides: Project Setup]]
+- [[Guides: Project Testing]]
+- [[Guides: Project Functionality]]
+- [[Guides: Project Design]]
+- [[Guides: Final Code Review]]
