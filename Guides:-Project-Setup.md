@@ -38,5 +38,18 @@ When prompted, change the location (if necessary) of where the project will be d
 
 ## Import Test Repository
 
-Pending
+Follow the same steps as above, except for the `Project Test` repository instead. This repository is located at:
+
+<https://github.com/usf-cs212-2017/project-tests>
+
+You can use the following clone URI:
+
+```
+git@github.com:usf-cs212-2017/project-tests.git
+```
+
+Make sure when you import this repository, that you store it in the same folder as the `Project` repository. When you are done, you should see something like this in Eclipse:
+
+<img src="https://usf-cs212-2017.github.io/lectures/eclipse-project-files.png">
+
 
