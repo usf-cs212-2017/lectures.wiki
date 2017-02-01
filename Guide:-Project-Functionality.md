@@ -57,7 +57,7 @@ Your first release should be `v1.0.0` because it is for project 1, you have not 
 
 <p>:bulb: *There is no need to delete a release if you get the name wrong. Instead, [edit the release](https://help.github.com/articles/editing-and-deleting-releases/) to have the correct name.*
 
-:warning:* All releases should have the "This is a pre-release" option checked unless otherwise instructed by the professor. (Your final release for each project will NOT have this option checked.)*
+:warning: *All releases should have the "This is a pre-release" option checked unless otherwise instructed by the professor. (Your final release for each project will NOT have this option checked.)*
 
 ### Project Script
 
