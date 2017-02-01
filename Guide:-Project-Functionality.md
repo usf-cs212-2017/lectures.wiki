@@ -76,16 +76,10 @@ Replace `GitHubUserName` with your GitHub username (not your USF/CS username), a
 Running the command `project sjengle v1.0.0` will fetch the `v1.0.0` release from the `project-sjengle` repository, and run the `Project1Test.java` test suite. It will generate a report file located at `~/cs212-sjengle-project-v1.0.0.txt` with the test results.
 </details>
 
-Functionality Grading
+Project Verification
 -------------------------------------------------
 
-The functionality grade of your project is 0% until you are passing all of the required functionality tests (e.g. the associated project test suite, like `Project1Test.java`).
-
-Once you are passing 100% of the functionality tests, you must successfully request
-
-### Project Verification
-
-Follow these steps to have your project verified and receive credit for functionality:
+To earn credit for project functionality, you must successfully complete the following project verification process:
 
   1. Make sure you have a properly named release and have already tested that release remotely (see the "[Testing Remotely](#testing-remotely)" section).
 
@@ -97,14 +91,17 @@ Follow these steps to have your project verified and receive credit for function
 
     b. Click on the "Add Card" and located the issue you just created. Drag it to the `Verification` column.
 
-The TA will remotely test your project. If everything passes *and* you created the issue correctly, he will enter instructions on how to sign up for a code review appointment. Otherwise, you will be asked to fix the issues and resubmit.
+The TA will remotely test your project. If everything passes *and* you created the issue correctly, he will update your grade on Canvas and enter instructions on how to sign up for a code review appointment. Otherwise, you will be asked to fix the issues and resubmit.
 
-#### Changes Before Code Review
+### Changes Before Code Review
 
-  6. *Optional:* Consider cleaning up your code in preparation of code review. This includes making sure your code is properly formatted and your variable/member, function/method, and class names follow the naming conventions ([1](http://www.oracle.com/technetwork/java/index-135089.html),[2](https://google.github.io/styleguide/javaguide.html)), as well as making sure all classes and methods have Javadoc comments ([1](http://www.oracle.com/technetwork/articles/java/index-137868.html)). If you clean up your code *after* making a release, please make a new one before
+Consider cleaning up your code in preparation of code review. This includes making sure your code is properly formatted and your variable/member, function/method, and class names follow the naming conventions ([1](http://www.oracle.com/technetwork/java/index-135089.html),[2](https://google.github.io/styleguide/javaguide.html)), as well as making sure all classes and methods have Javadoc comments ([1](http://www.oracle.com/technetwork/articles/java/index-137868.html)). 
 
+However, if you clean up your code *after* making a release, please make a new release before your code review appointment. **If you made significant changes (changes to the functionality), please re-request verification.** 
 
-### Checkpoint Deadlines
+## Functionality Grading
+
+After the first time you successfully complete the verification process, the TA will update your functionality grade in Canvas. This grade will be based on the date you created the issue that passed verification. If the issue date is before the checkpoint deadline, you will earn between 100% to 105% (depending on how early). If the issue date is after the checkpoint deadline, your grade will be deducted 10% (up to a maximum of 30%) per week.
 
 The *tentative* functionality checkpoint grade schedule is as follows:
 
@@ -115,7 +112,7 @@ The *tentative* functionality checkpoint grade schedule is as follows:
 | [[Project 3]] | 04/10 | **04/17** | 04/24 | 05/01 | 05/08 | *After* 05/15&#42;&#42; |
 | [[Project 4]] | 05/08 | **05/15** | N/A   | N/A   | N/A   | *After* 05/15&#42;&#42; |
 
-See the [[project functionality guide|Guide: Project Functionality]] for details on functionality checkpoints.
+For example, if you create an issue that passes verification for project 1 on 02/12, then you will earn 105% for functionality. If your issue date is 02/14, then you will earn 100% for functionality. If your issue date is 02/21, then you will earn 90% for functionality. If you do not pass functionality by 04/10, then you failed to meet one of the pass requirements for the course. In that case, you will receive an F letter grade for the entire course regardless of your current percentage grades.
 
 <sub>&#42; Both projects 1 and 2 are subject to the [[project cutoff deadline|Syllabus#project-cutoff]].   
 &#42;&#42; The final project requirements are due during your [[final code review|Guide: Final Code Review]].</sub>
