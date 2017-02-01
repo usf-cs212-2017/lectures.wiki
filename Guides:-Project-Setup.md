@@ -52,4 +52,9 @@ Make sure when you import this repository, that you store it in the same folder 
 
 <img src="https://usf-cs212-2017.github.io/lectures/eclipse-project-files.png">
 
+## Testing Locally
+
+You should test your setup works by running the provided JUnit tests. See the [[Project Testing|Guides: Project Testing]] guide for step-by-step instructions.
+
+If you run into any issues being able to run those tests, please post on Piazza or stop by office hours.
 
