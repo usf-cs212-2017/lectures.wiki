@@ -17,7 +17,7 @@
 
   <td width="33%">
     <sup>01/27 Friday</sup><br/>
-    [[Lab: Argument Parser]]<br/>
+    [[Lab: Argument Map]]<br/>
     <div align="right"><sub>Add Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 </tr>
