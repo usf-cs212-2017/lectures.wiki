@@ -8,7 +8,7 @@
 
 ## Project Setup
 
-:memo: **[[Guides: Project Setup]]**
+:memo: **[[Guides: Project Setup]]**  
 :memo: **[[Guides: Project Testing]]**
 
 There are two repositories and Eclipse projects you must setup before being able to work on your projects: 
