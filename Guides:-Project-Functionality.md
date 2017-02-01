@@ -43,4 +43,4 @@ The *tentative* functionality checkpoint grade schedule is as follows:
 For example, if you create an issue that passes verification for project 1 on 02/12, then you will earn 105% for functionality. If your issue date is 02/14, then you will earn 100% for functionality. If your issue date is 02/21, then you will earn 90% for functionality. If you do not pass functionality by 04/10, then you failed to meet one of the pass requirements for the course. In that case, you will receive an F letter grade for the entire course regardless of your current percentage grades.
 
 <sub>&#42; Both projects 1 and 2 are subject to the [[project cutoff deadline|Syllabus#project-cutoff]].   
-&#42;&#42; The final project requirements are due during your [[final code review|Guide: Final Code Review]].</sub>
+&#42;&#42; The final project requirements are due during your [[final code review|Guides: Final Code Review]].</sub>
