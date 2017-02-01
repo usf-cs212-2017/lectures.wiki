@@ -1,11 +1,8 @@
 Each project grade is split into two components: functionality and design. This guide details the process for testing the functionality of your projects.
 
-### :cinema: [View Video Walkthrough (YouTube, 12:46 min)](https://youtu.be/n3159AmZV2M)
-
-Project Testing
--------------------------------------------------
-
 You should only request project verification to earn credit for project functionality (or to sign up for code review) if you are [[passing all of the necessary tests|Guides: Project Testing]] locally and remotely.
+
+### :cinema: [View Video Walkthrough (YouTube, 12:46 min)](https://youtu.be/n3159AmZV2M)
 
 Project Verification
 -------------------------------------------------
