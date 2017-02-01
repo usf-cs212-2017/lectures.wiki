@@ -1,3 +1,5 @@
+### :cinema: [View Video Walkthrough (YouTube, 8:13 min)](https://youtu.be/PO66ooR9n1g)
+
 You will be accessing your Github repositories and CS lab computers for this course *frequently*. It will save you a lot of time to setup your SSH keys to avoid having to enter a username and password each time.
 
 <sub><sup>:key:</sup> SSH "passwordless login" uses public key authentication instead of passwords.</sub>
