@@ -1,4 +1,4 @@
-This guide will walk through getting your `Project` and `Project Tests` projects imported into Eclipse. It assumes you already [[setup Java and Eclipse|Guides: Java and Eclipse Setup]] and [[configured your SSH keys|Guide: Configuring SSH Keys]].
+This guide will walk through getting your `Project` and `Project Tests` projects imported into Eclipse. It assumes you already [[setup Java and Eclipse|Guides: Java and Eclipse Setup]] and [[configured your SSH keys|Guides: Configuring SSH Keys]].
 
 ## Folder Setup
 
