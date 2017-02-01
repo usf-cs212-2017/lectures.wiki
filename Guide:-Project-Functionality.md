@@ -83,7 +83,7 @@ To earn credit for project functionality, you must successfully complete the fol
 
   1. Make sure you have a properly named release and have already tested that release remotely (see the "[Testing Remotely](#testing-remotely)" section).
 
-  2. [Create an issue in GitHub](https://guides.github.com/features/issues/) titled `Project v# Verification` where `v#` is the release number to verify. You can leave the body blank. Assign the issue to our TA, Gordon Li (`@gordongli` on GitHub), and to the `Project #` milestone where `#` is the project number (either `1`, `2`, `3`, or `4`).
+  2. [Create an issue in GitHub](https://guides.github.com/features/issues/) titled `Project v#` where `v#` is the release number to verify. You can leave the body blank. Assign the issue to our TA, Gordon Li (`@gordongli` on GitHub), and to the `Project #` milestone where `#` is the project number (either `1`, `2`, `3`, or `4`).
 
   5. *New:* GitHub introduced a new "[Projects](https://help.github.com/articles/about-projects/)" feature that we are going to try out in class. Add this issue to the appropriate GitHub project as follows:
 
