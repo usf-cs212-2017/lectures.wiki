@@ -1,13 +1,15 @@
 | Project Specification                  | Project Guides                   |
 |:---------------------------------------|:---------------------------------|
-| [[Project 1 Inverted Index|Project 1]] | [[Guide: Project Setup]]         |
-| [[Project 2 Partial Search|Project 2]] | [[Guide: Project Functionality]] |
-| [[Project 3 Multithreading|Project 3]] | [[Guide: Project Design]]        |
-| [[Project 4 Search Engine|Project 4]]  | [[Guide: Final Code Review]]     |
+| [[Project 1 Inverted Index|Project 1]] | [[Guides: Project Setup]]         |
+| [[Project 2 Partial Search|Project 2]] | [[Guides: Project Testing]]       |
+| [[Project 3 Multithreading|Project 3]] | [[Guides: Project Functionality]] |
+| [[Project 4a Web Crawler|Project 4]]   | [[Guides: Project Design]]        |
+| [[Project 4b Search Engine|Project 4]] | [[Guides: Final Code Review]]     |
 
 ## Project Setup
 
-:memo: **[[Guide: Project Setup]]**
+:memo: **[[Guides: Project Setup]]**
+:memo: **[[Guides: Project Testing]]**
 
 There are two repositories and Eclipse projects you must setup before being able to work on your projects: 
 
@@ -15,15 +17,15 @@ There are two repositories and Eclipse projects you must setup before being able
 
   2. The second is the `Project Tests` repository, which contains the project tests and is identical for all students. 
 
-Please see the [[Project Setup|Guide: Project Setup]] guide for step-by-step instructions on how to setup these repositories.
+Please see the [[Project Setup|Guides: Project Setup]] guide for step-by-step instructions on how to setup these repositories and [[Project Testing|Guides: Project Testing]] for how to test your projects once setup.
 
 ## Project Grading
 
-:memo: **[[Guide: Project Functionality]]**  
-:memo: **[[Guide: Project Design]]**  
-:memo: **[[Guide: Final Code Review]]**
+:memo: **[[Guides: Project Functionality]]**  
+:memo: **[[Guides: Project Design]]**  
+:memo: **[[Guides: Final Code Review]]**
 
-Each project grade is split into two components: [[functionality|Guide: Project Functionality]] (evaluated with project checkpoints) and [[design|Guide: Project Design]] (evaluated with code reviews). The last project you complete is graded differently. See the [[final code review|Guide: Final Code Review]] guide for details.
+Each project grade is split into two components: [[functionality|Guides: Project Functionality]] (evaluated with project checkpoints) and [[design|Guides: Project Design]] (evaluated with code reviews). The last project you complete is graded differently. See the [[final code review|Guides: Final Code Review]] guide for details.
 
 Keep in mind that there are both **pass requirements** and a related **cutoff deadline** for projects. Specifically:
 
@@ -47,7 +49,7 @@ The *tentative* functionality checkpoint grade schedule is as follows:
 See the [[project functionality guide|Guide: Project Functionality]] for details on functionality checkpoints.
 
 <sub>&#42; Both projects 1 and 2 are subject to the [[project cutoff deadline|Syllabus#project-cutoff]].   
-&#42;&#42; The final project requirements are due during your [[final code review|Guide: Final Code Review]].</sub>
+&#42;&#42; The final project requirements are due during your [[final code review|Guides: Final Code Review]].</sub>
 
 ## Time Management
 
