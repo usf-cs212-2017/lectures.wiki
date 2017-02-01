@@ -1,6 +1,6 @@
 This guide will walk through getting your `Project` and `Project Tests` projects imported into Eclipse. It assumes you already [[setup Java and Eclipse|Guides: Java and Eclipse Setup]] and [[configured your SSH keys|Guides: Configuring SSH Keys]].
 
-### :cinema: [View Video Walkthrough (YouTube)](https://youtu.be/n3159AmZV2M)
+### :cinema: [View Video Walkthrough (YouTube, 12:46 min)](https://youtu.be/n3159AmZV2M)
 
 ## Folder Setup
 
@@ -26,10 +26,15 @@ Assuming your SSH keys are already setup, you want to copy the "Clone with SSH" 
 
 <details><summary><b>View Screenshot</b></summary><img src="https://usf-cs212-2017.github.io/lectures/project-repository-clone.png"></details>
 
-Under the "File" menu select "Import..." and then in the dialog window that opens up, select "Projects from Git" within the "Git" folder.
+Under the "File" menu select "Import..." and then in the dialog window that opens up, select "Projects from Git" within the "Git" folder. Click the "Next" button.
 
-<details><summary><b>View Screenshot</b></summary><img src="https://usf-cs212-2017.github.io/lectures/project-repository-clone.png"></details>
+<details><summary><b>View Screenshot</b></summary><img src="https://usf-cs212-2017.github.io/lectures/import-projects-from-git.png"></details>
 
+Select "Clone URI" and click the "Next" button. Eclipse will automatically paste the Clone URI you copied from GitHub, so you should not need to change anything. Click the "Next" button.
+
+<details><summary><b>View Screenshot</b></summary><img src="https://usf-cs212-2017.github.io/lectures/import-projects-from-git-uri.png"></details>
+ 
+When prompted, change the location (if necessary) of where the project will be downloaded. Remember, you want this repository and the test repository (imported next) in the same parent folder. Then, follow the remaining prompts until the project is imported into Eclipse.
 
 ## Import Test Repository
 
