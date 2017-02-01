@@ -11,5 +11,5 @@
 
 - [[Guide: Project Setup]]
 - [[Guide: Project Functionality]]
-- [[Guide: Guide: Project Design]]
+- [[Guide: Project Design]]
 - [[Guide: Final Code Review]]
