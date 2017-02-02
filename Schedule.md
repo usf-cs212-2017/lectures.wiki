@@ -56,7 +56,7 @@
 
   <td width="33%">
     <sup>02/10 Friday</sup><br/>
-    [[Lab: HTML Parser]]<br/>
+    [[Lab: HTML Cleaner]]<br/>
     <div align="right"><sub>Drop Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 </tr>
@@ -66,7 +66,7 @@
   <td nowrap><sup>04</sup></td>
   <td width="33%">
     <sup>02/13 Monday</sup><br/>
-    [[HTTP]], [[Sockets]]
+    [[OO Programming]]
   </td>
 
   <td width="33%">
@@ -76,7 +76,7 @@
 
   <td width="33%">
     <sup>02/17 Friday</sup><br/>
-    [[Lab: HTML Fetcher]]
+    [[Lab: JSON Writer]]
   </td>
 </tr>
 
@@ -197,12 +197,12 @@
 
   <td width="33%">
     <sup>04/05 Wednesday</sup><br/>
-    [[Pending]]
+    [[HTTP and Sockets]]
   </td>
 
   <td width="33%">
     <sup>04/07 Friday</sup><br/>
-    [[Lab: Prime Finder]]
+    [[Lab: Header Fetcher]]
   </td>
 </tr>
 
@@ -239,12 +239,12 @@
 
   <td width="33%">
     <sup>04/19 Wednesday</sup><br/>
-    [[Pending]]
+    [[Sessions]]
   </td>
 
   <td width="33%">
     <sup>04/21 Friday</sup><br/>
-    [[Lab: Header Fetcher]]
+    [[Lab: Link Parser]]
   </td>
 </tr>
 
