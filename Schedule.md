@@ -233,7 +233,7 @@
   <td nowrap><sup>13</sup></td>
   <td width="33%">
     <sup>04/17 Monday</sup><br/>
-    [[Sessions]]<br/>
+    [[Cookies]]<br/>
     :checkered_flag: [[Project 3 Checkpoint|Project 3]]
   </td>
 
