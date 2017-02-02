@@ -183,7 +183,7 @@
 
   <td width="33%">
     <sup>03/31 Friday</sup><br/>
-    [[Lab: Synchronization]]
+    [[Lab: Work Queue]]
   </td>
 </tr>
 
