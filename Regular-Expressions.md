@@ -1,6 +1,6 @@
 Pending
 
-## Quiz
+## Quizzes
 
 There is a quiz associated with this topic at:
 
