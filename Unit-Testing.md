@@ -4,9 +4,9 @@
 
 ## Lecture Slides
 
-- [Software Testing - Motivation](#)
-- [Software Testing - Basics](#)
-- [Software Testing - Unit Testing](#)
+- [Testing - Motivation](#)
+- [Testing - Approaches](#)
+- [Testing - Unit Testing](#)
 
 ## Relevant Resources ##
 
