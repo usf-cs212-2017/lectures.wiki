@@ -1,6 +1,6 @@
-## Example Code ##
+## Lecture Code ##
 
-Pending
+- [Regular Expressions](../tree/master/Regular%20Expressions)
 
 ## Resources ##
 
