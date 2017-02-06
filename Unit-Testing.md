@@ -4,9 +4,9 @@
 
 ## Lecture Slides
 
-- [Testing - Motivation](#)
-- [Testing - Approaches](#)
-- [Testing - Unit Testing](#)
+- [Testing - Motivation](../blob/master/Unit%20Testing/slides/Testing%20-%20Motivation.pdf)
+- [Testing - Approaches](../blob/master/Unit%20Testing/slides/Testing%20-%20Approaches.pdf)
+- [Testing - Unit Testing](../blob/master/Unit%20Testing/slides/Testing%20-%20Unit%20Testing.pdf)
 
 ## Relevant Resources ##
 
