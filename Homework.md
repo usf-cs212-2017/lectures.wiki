@@ -2,7 +2,7 @@
 |:----:|:---------------|:--:|:----:|:----------------|
 | 1    | [Argument Map](https://classroom.github.com/assignment-invitations/3695a97df542bdec592b557811b830f5)   |    | 9    | *N/A*           |
 | 2    | [Word Index](https://classroom.github.com/assignment-invitations/fff753b30b62f9ce3e995a4bfab7f36a)     |    | 10   | Read/Write Lock |
-| 3    | HTML Parser    |    | 11   | Prime Finder    |
+| 3    | [HTML Cleaner](https://classroom.github.com/assignment-invitations/c38ac9fe4dc578ed6269d4f1cfbfb4ab)    |    | 11   | Prime Finder    |
 | 4    | HTML Fetcher   |    | 12   | *N/A*           |
 | 5    | *N/A*          |    | 13   | Header Fetcher  |
 | 6    | URL Sorter     |    | 14   | *N/A*           |
