@@ -51,7 +51,7 @@
 
   <td width="33%">
     <sup>02/08 Wednesday</sup><br/>
-    [[Unit Testing]]
+    [[Regular Expressions]]
   </td>
 
   <td width="33%">
@@ -153,7 +153,7 @@
   <td nowrap><sup>09</sup></td>
   <td width="33%">
     <sup>03/20 Monday</sup><br/>
-    [[Logging]], [[Assertions]]<br/>
+    [[Unit Testing]], [[Logging]]<br/>
     :checkered_flag: [[Project 2 Checkpoint|Project 2]]
   </td>
 
