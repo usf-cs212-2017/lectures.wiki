@@ -1,0 +1,18 @@
+## High Priority
+
+The following assignments are due TONIGHT 2/17 at 11:59pm.
+
+- [OOP: Members](https://usfca.instructure.com/courses/1566054/quizzes/2309967)
+- [OOP: Instances](https://usfca.instructure.com/courses/1566054/quizzes/2309968)
+- [OOP: Mutability, Part 1](https://usfca.instructure.com/courses/1566054/quizzes/2309971)
+- [OOP: Mutability, Part 2](https://usfca.instructure.com/courses/1566054/quizzes/2309976)
+
+Please work on these assignments before starting the rest of this lab.
+
+## Normal Priority
+
+If you have completed the high priority items above, please work on the following during the remainder of lab:
+
+- Work on the [[projects|Projects]] for this class. Keep in mind we are now PAST the checkpoint deadline for the first project!
+
+Please ask for help from the teacher assistants or instructor if you run into any issues. We will also be walking around class checking on your progress.
