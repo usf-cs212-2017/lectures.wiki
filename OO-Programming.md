@@ -1,6 +1,6 @@
 ## Lecture Code ##
 
-Pending
+- [Object-Oriented Programming (OOP) Principles](https://github.com/usf-cs212-2017/lectures/tree/master/OOP%20Principles)
 
 ## Lecture Slides ##
 
