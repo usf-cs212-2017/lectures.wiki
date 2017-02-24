@@ -16,3 +16,15 @@ If you have completed the high priority items above, please work on the followin
 - Work on the [[projects|Projects]] for this class. Keep in mind we are now PAST the checkpoint deadline for the first project!
 
 Please ask for help from the teacher assistants or instructor if you run into any issues. We will also be walking around class checking on your progress.
+
+## Optional
+
+Making good progress and want to practice data structures, iteration, and think about efficiency? See if you can fill in the following template:
+
+- [Template Code](https://repl.it/FxRn/0)
+
+If you are curious, where is one set of possible solutions:
+
+- [Solution Code](https://repl.it/FxRZ/0)
+
+Also, repl.it is a pretty neat tool :)
