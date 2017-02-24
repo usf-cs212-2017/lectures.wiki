@@ -27,4 +27,6 @@ If you are curious, where is one set of possible solutions:
 
 - [Solution Code](https://repl.it/FxRZ/0)
 
+Of all the possible ways of implementing this, which do you think is most efficient? Why? What about most general? Why?
+
 Also, repl.it is a pretty neat tool :)
