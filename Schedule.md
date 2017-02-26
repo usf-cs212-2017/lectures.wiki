@@ -106,12 +106,12 @@
   <td nowrap><sup>06</sup></td>
   <td width="33%">
     <sup>02/27 Monday</sup><br/>
-    [[Inheritance Hierarchy]]
+    [[Inheritance]]
   </td>
 
   <td width="33%">
     <sup>03/01 Wednesday</sup><br/>
-    [[Abstract and Nested Classes]]
+    [[Inheritance]]
   </td>
 
   <td width="33%">
