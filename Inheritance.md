@@ -1,11 +1,12 @@
 ## Slides
 
-- Inheritance: Introduction
-- Inheritance: Final Keyword
-- Inheritance: Casting
-- Inheritance: Abstract Class and Interfaces
-- Inheritance: Collections Revisited
-- Inheritance: Nested Classes
+- [Inheritance: Introduction](../blob/master/Inheritance/slides/Inheritance%20-%20Introduction.pdf)
+- [Inheritance: Final Keyword](../blob/master/Inheritance/slides/Inheritance%20-%20Final%20Keyword.pdf)
+- [Inheritance: Casting](../blob/master/Inheritance/slides/Inheritance%20-%20Casting.pdf)
+- [Inheritance: Abstract Class and Interfaces](../blob/master/Inheritance/slides/Inheritance%20-%20Abstract%20Classes%20and%20Interfaces.pdf)
+- [Inheritance: Collections Revisited](../blob/master/Inheritance/slides/Inheritance%20-%20Collections%20Revisited.pdf)
+- [Inheritance: Nested Classes](../blob/master/Inheritance/slides/Inheritance%20-%20Nested%20Classes.pdf)
+- [Inheritance: Generics](../blob/master/Inheritance/slides/Inheritance%20-%20Generics.pdf) *(Optional)*
 
 ## Videos
 
@@ -18,7 +19,7 @@
 
 ## Code
 
-- Pending
+- [Inheritance](https://github.com/usf-cs212-2017/lectures/tree/master/Inheritance)
 
 ## Resources
 
