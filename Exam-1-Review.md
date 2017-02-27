@@ -120,6 +120,8 @@ The following are some example topics that you may want to make sure you underst
 
 - You should understand how to extend the `Comparator` and `Comparable` interfaces to allow for custom sorting  using `Collections.sort()`.
 
+- You should understand basic HTML, and what components must be removed to be left with only words.
+
 - You should understand how to use the `Pattern` and `Matcher` classes in Java to handle regular expressions.
 
 - You should understand how to create **character classes**, such as `[a-z]` and `[^0-9]`, in regular expressions.
@@ -137,4 +139,3 @@ The following are some example topics that you may want to make sure you underst
 - You should understand how to use the `^`, `$`, `\A`, `\z`, and `\b` boundary matchers.
 
 - You should understand the different ways to use the `?` character in a regular expression. For example: `(?i)` to turn on the i flag, `(?:i)` to create a non-capturing group that matches the `i` character, `[?!]` to create a character class that matches the `?` and `!` characters, `i?` to match the `i` character 0 or 1 times (greedy), and `i+?` to match the `i` character 1 or more times (reluctant).
-
