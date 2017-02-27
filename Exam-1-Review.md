@@ -105,7 +105,7 @@ The following are some example topics that you may want to make sure you underst
 
 - You should understand how and when to use different **built-in data structures**, such as `ArrayList`, `LinkedList`, `HashSet`, `TreeSet`, `HashMap`, and `TreeMap`.
 
-- You should understand how to create, access, and efficiently iterate through a **nested data structure**.
+- You should understand how to create, access, and efficiently iterate through a **nested data structure**, and understand how to compare the pros/cons of different approaches to iteration.
 
 - You should understand how to create and use classes, including the meaning of terms like **constructors**, **methods**, and **members**.
 
