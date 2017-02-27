@@ -44,17 +44,34 @@ You must be in-class for the retake. The retake format is the same as before, ex
 
 The exam will cover topics on all of the lecture slides, homework assignments, quizzes, and additional resources covered thus far in class. The lectures covered so far include:
 
-- Pending
+- [Files and Exceptions](../tree/master/Files%20and%20Exceptions)
+- [Data Structures](../tree/master/Data%20Structures)
+- [[Regular Expressions]]
+- [[OO Programming]]
+- [[Inheritance]]
 
 The assignments covered so far include:
 
-- Pending
+- [Argument Map](https://classroom.github.com/assignment-invitations/3695a97df542bdec592b557811b830f5)
+- [Word Index](https://classroom.github.com/assignment-invitations/fff753b30b62f9ce3e995a4bfab7f36a)
+- [HTML Cleaner](https://classroom.github.com/assignment-invitations/c38ac9fe4dc578ed6269d4f1cfbfb4ab)
+- [JSON Writer](https://classroom.github.com/assignment-invitations/87a6f85d9cf2b142023f2902b573ae28)
 
 The PENDING assignment will **NOT** be on the exam.
 
 The quizzes covered so far include:
 
-- Pending
+| Quiz Name | Original | Practice |
+|:----------|:---------|:---------|
+| Regex Basics | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309972) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310331) |
+| OOP: Instances | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309968) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310332) |
+| OOP: Members | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309967) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310333) |
+| OOP: Mutability, Part 1 | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309971) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310330) |
+| OOP: Mutability, Part 2 | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309976) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310334) |
+| Inheritance: Casting | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309965) | Link |
+| Inheritance: Final Keyword | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309966) | Link |
+| Inheritance: Collections Revisited | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309969) | Link |
+| Inheritance: Basics | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309975) | Link |
 
 The following bonus topics will **not** be on the exam:
 
