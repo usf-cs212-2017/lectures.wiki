@@ -68,10 +68,10 @@ The quizzes covered so far include:
 | OOP: Members | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309967) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310333) |
 | OOP: Mutability, Part 1 | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309971) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310330) |
 | OOP: Mutability, Part 2 | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309976) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310334) |
-| Inheritance: Casting | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309965) | Link |
-| Inheritance: Final Keyword | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309966) | Link |
-| Inheritance: Collections Revisited | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309969) | Link |
-| Inheritance: Basics | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309975) | Link |
+| Inheritance: Casting | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309965) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310375) |
+| Inheritance: Final Keyword | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309966) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310373) |
+| Inheritance: Collections Revisited | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309969) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310372) |
+| Inheritance: Basics | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2309975) | [Link](https://usfca.instructure.com/courses/1566054/quizzes/2310374) |
 
 The following bonus topics will **not** be on the exam:
 
