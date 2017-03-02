@@ -5,7 +5,7 @@
 | 3    | [HTML Cleaner](https://classroom.github.com/assignment-invitations/c38ac9fe4dc578ed6269d4f1cfbfb4ab)    |    | 11   | Prime Finder    |
 | 4    | [JSON Writer](https://classroom.github.com/assignment-invitations/87a6f85d9cf2b142023f2902b573ae28)    |    | 12   | *N/A*           |
 | 5    | *N/A*          |    | 13   | Header Fetcher  |
-| 6    | URL Sorter     |    | 14   | *N/A*           |
+| 6    | [Book Sorter](https://classroom.github.com/assignment-invitations/b72503ed809b90539b697196e57cdb96)     |    | 14   | *N/A*           |
 | 7    | *N/A*          |    | 15   | *N/A*           |
 | 8    | *Spring Break* |    | 16   | *N/A*           |
 
