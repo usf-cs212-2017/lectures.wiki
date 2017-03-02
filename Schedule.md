@@ -116,7 +116,7 @@
 
   <td width="33%">
     <sup>03/03 Friday</sup><br/>
-    [[Lab: URL Sorter]]
+    [[Lab: Book Sorter]]
   </td>
 </tr>
 
