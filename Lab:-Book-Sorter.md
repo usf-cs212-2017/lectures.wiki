@@ -13,7 +13,7 @@ Please work on these assignments before starting the rest of this lab.
 
 If you have completed the high priority items above, please work on the following during the remainder of lab:
 
-- Start on the ???? homework assignment.
+- Start on the [Book Sorter](https://classroom.github.com/assignment-invitations/b72503ed809b90539b697196e57cdb96) homework assignment.
 
 - Work on the projects for this class. The project checkpoint for [[Project 2]] is not far!
 
