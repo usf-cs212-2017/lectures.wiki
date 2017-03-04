@@ -44,6 +44,7 @@ Congratulations, you passed code review! The next steps are:
 2. Click the "Delete Branch" button to delete the `review` branch after the merge is complete.
 3. Pull the changes to the `master` branch into your Eclipse environment.
 4. Address any remaining `TODO` comments before starting the next project, and make a final project release for this project. Do NOT mark this as a pre-release! **Do not skip this step!**
+5. Verify your final release passes the `project` script on the lab computers. *You do not need to create an issue to have the TAs verify this step---we trust that you'll do it yourself.*
 
 When the above is complete, you may begin working on the next project.
 ```
