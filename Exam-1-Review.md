@@ -57,7 +57,7 @@ The assignments covered so far include:
 - [HTML Cleaner](https://classroom.github.com/assignment-invitations/c38ac9fe4dc578ed6269d4f1cfbfb4ab)
 - [JSON Writer](https://classroom.github.com/assignment-invitations/87a6f85d9cf2b142023f2902b573ae28)
 
-The PENDING assignment will **NOT** be on the exam.
+The BookSorter assignment will **NOT** be on the exam.
 
 The quizzes covered so far include:
 
