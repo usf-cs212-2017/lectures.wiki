@@ -74,7 +74,7 @@ The command-line flag/value pairs may be provided in any order. **Your code shou
 The following are a few examples (non-comprehensive) to illustrate the usage of the command-line arguments. Consider the following example:
 
 ```
-java Driver -dir input/index/simple
+java Driver -path input/index/simple
             -query input/query/simple.txt
             -index index-simple.json
             -results results-simple.json
@@ -85,7 +85,7 @@ In this case your program should build an inverted index from all of the HTML fi
 Next, consider the following example:
 
 ```
-java Driver -dir input/index/simple
+java Driver -path input/index/simple
             -query input/query/simple.txt
             -exact -results 
 ```
@@ -95,7 +95,7 @@ Your program should execute the same as before, except that it will not output t
 Next, consider the following example:
 
 ```
-java Driver -dir input/index/simple
+java Driver -path input/index/simple
             -query input/query/simple.txt
             -exact
 ```
