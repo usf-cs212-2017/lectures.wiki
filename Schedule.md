@@ -153,18 +153,18 @@
   <td nowrap><sup>09</sup></td>
   <td width="33%">
     <sup>03/20 Monday</sup><br/>
-    [[Unit Testing]], [[Logging]]<br/>
+    [[Unit Testing]]<br/>
     :checkered_flag: [[Project 2 Checkpoint|Project 2]]
   </td>
 
   <td width="33%">
     <sup>03/22 Wednesday</sup><br/>
-    [[Multithreading]]
+    [[Logging]]
   </td>
 
   <td width="33%">
     <sup>03/24 Friday</sup><br/>
-    [[Lab: Threads]]
+    [[Lab: Debugging]]
   </td>
 </tr>
 
@@ -173,17 +173,17 @@
   <td nowrap><sup>10</sup></td>
   <td width="33%">
     <sup>03/27 Monday</sup><br/>
-    [[Conditional Synchronization]]
+    [[Multithreading]]
   </td>
 
   <td width="33%">
     <sup>03/29 Wednesday</sup><br/>
-    [[Thread Pools, Work Queues]]
+    [[Conditional Synchronization]]
   </td>
 
   <td width="33%">
     <sup>03/31 Friday</sup><br/>
-    [[Lab: Work Queue]]
+    [[Lab: Threads]]
   </td>
 </tr>
 
@@ -192,17 +192,17 @@
   <td nowrap><sup>11</sup></td>
   <td width="33%">
     <sup>04/03 Monday</sup><br/>
-    [[Volatile]], [[Deadlock]]
+    [[Thread Pools, Work Queues]]
   </td>
 
   <td width="33%">
     <sup>04/05 Wednesday</sup><br/>
-    [[HTTP and Sockets]]
+    [[Volatile]], [[Deadlock]]
   </td>
 
   <td width="33%">
     <sup>04/07 Friday</sup><br/>
-    [[Lab: Header Fetcher]]
+    [[Lab: Work Queue]]
   </td>
 </tr>
 
@@ -211,14 +211,15 @@
   <td nowrap><sup>12</sup></td>
   <td width="33%">
     <sup>04/10 Monday</sup><br/>
-    [[Servlets]]<br/>
+    [[Sockets]]<br/>
     :warning: [[Project Cutoff|Syllabus]]<br/>
     <div align="right"><sub>Withdraw Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
   <td width="33%">
     <sup>04/12 Wednesday</sup><br/>
-    [[Forms]]
+    [[Servlets]]<br/>
+    [[Bonus: Header Fetcher]]
   </td>
 
   <td width="33%">
