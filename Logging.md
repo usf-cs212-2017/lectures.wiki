@@ -1,11 +1,11 @@
 ## Slides
 
-- [Debugging - Assertions](https://drive.google.com/open?id=0BxYofk0iB_upbWRtbVd6bVVRZ0k)
-- [Debugging - Logging](https://drive.google.com/open?id=0BxYofk0iB_upZnc3LTYyOHlsbmM)
+- [Debugging - Assertions](../blob/master/Debugging/slides/Debugging%20-%20Assertions.pdf)
+- [Debugging - Logging](../blob/master/Debugging/slides/Debugging%20-%20Logging.pdf)
 
 ## Code
 
-- Pending
+- [Debugging](../tree/master/Debugging)
 
 ## Resources
 
