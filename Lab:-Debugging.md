@@ -13,7 +13,7 @@ If you have completed the high priority items above, please work on the followin
 
 - Complete the [Debugging](https://usfca.instructure.com/courses/1566054/quizzes/2309973) quiz in Canvas. It is due at 11:59pm next Friday.
 
-- Configure `log4j2` in Eclipse as a user library and make sure you can successfully run the lecture code in Eclipse. The lecture slides include steps, and there is an [old guide](http://tutoringcenter.cs.usfca.edu/resources/adding-user-libraries-in-eclipse.html) on the Tutoring Center website.
+- Configure `log4j2` in Eclipse as a user library and make sure you can successfully run the [[lecture code|Logging]] in Eclipse. The lecture slides include steps, and there is an [old guide](http://tutoringcenter.cs.usfca.edu/resources/adding-user-libraries-in-eclipse.html) on the Tutoring Center website.
 
 - Complete the "mini" [Log4j2 Setup](#) homework assignment. You only need to modify the `log4j2.xml` file for this assignment, and it is only worth 50 points total. It is due at 11:59pm next Friday.
 
