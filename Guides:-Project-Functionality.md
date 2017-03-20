@@ -15,10 +15,10 @@ To earn credit for project functionality, you must successfully complete the fol
 
   5. *New:* GitHub introduced a new "[Projects](https://help.github.com/articles/about-projects/)" feature that we are going to try out in class. Add this issue to the appropriate GitHub project as follows:
 
-    a. Click on the "Projects" tab. If you do not yet have a GitHub project named `Project #` where `#` is the project number, create one. Add two columns titled `Functionality` and `Design`.
+      1. Click on the "Projects" tab. If you do not yet have a GitHub project named `Project #` where `#` is the project number, create one. Add two columns titled `Functionality` and `Design`.
 
-    b. Click on the "Add Card" and located the issue you just created. Drag it to the `Functionality` column.
-
+      2. Click on the "Add Card" and located the issue you just created. Drag it to the `Functionality` column.
+ 
 The TA will remotely test your project. If everything passes *and* you created the issue correctly, he will update your grade on Canvas and enter instructions on how to sign up for a code review appointment. Otherwise, you will be asked to fix the issues and resubmit.
 
 ### Changes Before Code Review
