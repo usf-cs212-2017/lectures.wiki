@@ -15,6 +15,6 @@ If you have completed the high priority items above, please work on the followin
 
 - Configure `log4j2` in Eclipse as a user library and make sure you can successfully run the [[lecture code|Logging]] in Eclipse. The lecture slides include steps, and there is an [old guide](http://tutoringcenter.cs.usfca.edu/resources/adding-user-libraries-in-eclipse.html) on the Tutoring Center website.
 
-- Complete the "mini" [Log4j2 Setup](#) homework assignment. You only need to modify the `log4j2.xml` file for this assignment, and it is only worth 50 points total. It is due at 11:59pm next Friday.
+- Complete the "mini" [Log4j2 Setup](https://classroom.github.com/assignment-invitations/d90949387d329e395eb8ff511c670766) homework assignment. You only need to modify the `log4j2.xml` file for this assignment, and it is only worth 50 points total. It is due at 11:59pm next Friday.
 
 Please ask for help from the teacher assistants or instructor if you run into any issues. We will also be walking around class checking on your progress.
