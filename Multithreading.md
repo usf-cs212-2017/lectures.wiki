@@ -1,7 +1,7 @@
 ## Slides ##
 
-- Multithreading - Introduction
-- Multithreading - Synchronization
+- [Multithreading - Introduction](../blob/master/Multithreading%20-%20Basics/slides/Multithreading%20-%20Introduction.pdf)
+- [Multithreading - Synchronization](../blob/master/Multithreading%20-%20Basics/slides/Multithreading%20-%20Synchronization.pdf)
 - Multithreading - Thread Pools and Work Queues
 - Multithreading - Thread Liveness
 - Multithreading - Custom Locks
@@ -9,7 +9,7 @@
 
 ## Code ##
 
-- Multithreading - Basics
+- [Multithreading - Basics](https://github.com/usf-cs212-2017/lectures/tree/master/Multithreading%20-%20Basics)
 - Multithreading - Advanced
 - Multithreading - Demos
 
