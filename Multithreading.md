@@ -3,14 +3,15 @@
 - [Multithreading - Introduction](../blob/master/Multithreading%20-%20Basics/slides/Multithreading%20-%20Introduction.pdf)
 - [Multithreading - Synchronization](../blob/master/Multithreading%20-%20Basics/slides/Multithreading%20-%20Synchronization.pdf)
 - [Multithreading - Custom Locks](../blob/master/Multithreading%20-%20Synchronization/slides/Multithreading%20-%20Custom%20Locks.pdf)
-- Multithreading - Thread Pools and Work Queues
-- Multithreading - Volatile Keyword
-- Multithreading - Thread Liveness
+- [Multithreading - Thread Pools and Work Queues](../blob/master/Multithreading%20-%20Work%20Queues/slides/Multithreading%20-%20Work%20Queues.pdf)
+- [Multithreading - Volatile Keyword](../blob/master/Multithreading%20-%20Work%20Queues/slides/Multithreading%20-%20Volatile%20Keyword.pdf)
+- [Multithreading - Thread Liveness](../blob/master/Multithreading%20-%20Work%20Queues/slides/Multithreading%20-%20Thread%20Liveness.pdf)
 
 ## Code ##
 
-- [Multithreading - Basics](https://github.com/usf-cs212-2017/lectures/tree/master/Multithreading%20-%20Basics)
-- Multithreading - Advanced
+- [Multithreading - Basics](../tree/master/Multithreading%20-%20Basics)
+- [Multithreading - Synchronization](../tree/master/Multithreading%20-%20Synchronization)
+- [Multithreading - Work Queues](../tree/master/Multithreading%20-%20Work%20Queues)
 - Multithreading - Demos
 
 ## Videos ##
