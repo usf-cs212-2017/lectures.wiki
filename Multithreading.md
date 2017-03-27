@@ -17,9 +17,10 @@
 
 - [Multithreading - Introduction](https://youtu.be/FBQR8c6pJAI)
 - [Multithreading - Synchronization](https://youtu.be/QsR9A9gTD_E)
-- [Multithreading - Thread Liveness](https://youtu.be/b3pLN-Fj48g)
 - [Multithreading - Custom Locks](https://youtu.be/FmgQkP5bEus)
+- [Multithreading - Thread Liveness](https://youtu.be/b3pLN-Fj48g)
 - [Multithreading - Volatile Keyword](https://youtu.be/GqHpDiA2LcU)
+- [Multithreading - Directory Size Calculator Demo](https://www.youtube.com/playlist?list=PLm6V-0HXZmF1gz79T_7SaqTRzcWKAV7CQ)
 
 ## Resources
 
