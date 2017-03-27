@@ -178,7 +178,7 @@
 
   <td width="33%">
     <sup>03/29 Wednesday</sup><br/>
-    [[Conditional Synchronization]]
+    [[Synchronization|Multithreading]]
   </td>
 
   <td width="33%">
