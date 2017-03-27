@@ -2,10 +2,10 @@
 
 - [Multithreading - Introduction](../blob/master/Multithreading%20-%20Basics/slides/Multithreading%20-%20Introduction.pdf)
 - [Multithreading - Synchronization](../blob/master/Multithreading%20-%20Basics/slides/Multithreading%20-%20Synchronization.pdf)
+- [Multithreading - Custom Locks](../blob/master/Multithreading%20-%20Synchronization/slides/Multithreading%20-%20Custom%20Locks.pdf)
 - Multithreading - Thread Pools and Work Queues
-- Multithreading - Thread Liveness
-- Multithreading - Custom Locks
 - Multithreading - Volatile Keyword
+- Multithreading - Thread Liveness
 
 ## Code ##
 
