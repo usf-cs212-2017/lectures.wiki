@@ -12,6 +12,6 @@ If you have completed the high priority items above, please work on the followin
 
 - Complete the [Thread Basics](https://usfca.instructure.com/courses/1566054/quizzes/2309977) quiz in Canvas.
 - Complete the [Synchronization](https://usfca.instructure.com/courses/1566054/quizzes/2309961) quiz in Canvas.
-- Start on the IndexedSet homework assignment.
+- Start on the [Read Write Lock](https://classroom.github.com/assignment-invitations/779c0acd914d126649bb70d0fab92009) homework assignment.
 
 Please ask for help from the teacher assistants or instructor if you run into any issues. We will also be walking around class checking on your progress.
