@@ -192,12 +192,12 @@
   <td nowrap><sup>11</sup></td>
   <td width="33%">
     <sup>04/03 Monday</sup><br/>
-    [[Thread Pools, Work Queues]]
+    [[Synchronization|Multithreading]]
   </td>
 
   <td width="33%">
     <sup>04/05 Wednesday</sup><br/>
-    [[Volatile]], [[Deadlock]]
+    [[Work Queues|Multithreading]]
   </td>
 
   <td width="33%">
