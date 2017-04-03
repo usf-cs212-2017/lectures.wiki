@@ -38,4 +38,49 @@ The output of your inverted index and search results should be the same from the
 
 ## Hints
 
-Pending
+It is important to develop the project **iteratively**. One possible breakdown of tasks are:
+
+- Get `log4j2` working and start adding debug messages in your code. Once you are certain a class is working, disable debug messages for that class in your `log4j2.xml` file.
+
+- Consider extending your previous inverted index to create a thread-safe version. You may need to add additional functionality to your single-threaded versions, but this tends to make the debugging process simpler.
+
+- Create a thread-safe inverted index using the `synchronized` keyword. (Do not worry about efficiency yet.)
+
+- Modify how you build your index (both from a directory and from the web) to use multithreading and a work queue. Make sure you still pass the unit tests.
+
+- Modify how you search your index to use multithreading and a work queue. Make sure you still pass the unit tests.
+
+- Once you are sure this version works, convert your inverted index to use a custom read/write lock class. Make sure you still pass the unit tests.
+
+- Start worrying about efficiency. Make sure you are not under or over synchronizing, and that your multithreaded code is faster on average than your single-threaded code.
+
+- Test your code in a multitude of settings and with different numbers of threads. Some issues will only come up occasionally, or only on certain systems.
+
+- Test your code with logging enabled, and then test your code with logging completely disabled. Your code will run faster without logging, which sometimes causes some concurrency problems.
+
+- Lastly, do not start on this project until you understand the multithreading code shown in class. If you are stuck on the code shown in class, PLEASE SEEK HELP. You do not need to figure it out on your own—you can ask the CS tutors, the teacher assistant, or the instructor for help.
+
+  <table><tr><td>:confused: I cannot stress this enough! If you do not understand the simpler examples shown in class, you will get sucked into a black hole of debugging for the project. We are here to help prevent this from happening.</td></tr></table>
+
+The important part will be to test your code as you go. The tests provided only test the entire project as a whole, not the individual parts. You are responsible for testing the individual parts themselves.
+
+## Submission
+
+You must pass `ThreadTest.java` to be eligible for code review. You may sign up for code review even if you are not passing `StressTest.java`, but know that this means your code has efficiency issues.
+
+To receive a 100% and pass code review, you must also pass `Project3Test.java` and your project 3 code must be faster than your project 2 code. You can test this on a lab computer using the benchmark command as follows:
+
+```
+/home/public/cs212/benchmark gituser r3 r4
+ gituser specifies your github username
+ r3 specifies the release version of project 3 to test
+ r4 specifies the release version of project 4 to test
+```
+
+For example:
+
+```
+/home/public/cs212/benchmark sjengle v2.2.1 v3.1.7
+```
+
+This script will automatically download, compile, and compare your project `v2.2.1` and project `v3.1.7` releases for the `sjengle` username on Github.
