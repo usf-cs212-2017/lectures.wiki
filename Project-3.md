@@ -32,13 +32,9 @@ Your `main` method must be placed in a class named `Driver`. The `Driver` class 
 
 The command-line flag/value pairs may be provided in any order. **Your code should support all of the command-line arguments from the [[previous projects|Project 2]] as well.**
 
-### Examples
-
-Pending
-
 ## Output
 
-Pending
+The output of your inverted index and search results should be the same from the [[previous projects|Project 2]]. As before, you should **only generate output files if the necessary flags are provided**.
 
 ## Hints
 
