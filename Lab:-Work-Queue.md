@@ -5,7 +5,7 @@ The following assignments are due TONIGHT 2/17 at 11:59pm.
 - [Read Write Lock](https://classroom.github.com/assignment-invitations/779c0acd914d126649bb70d0fab92009)
 - Complete the [[quizzes assigned|Lab: Threads]] last lab.
 
-Please also keep in mind the [project cutoff|Syllabus#project-cutoff] and withdraw deadline is Monday.
+Please also keep in mind the [[project cutoff|Syllabus#project-cutoff]] and withdraw deadline is Monday.
 
 ## Normal Priority
 
