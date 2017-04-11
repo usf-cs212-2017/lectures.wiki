@@ -211,15 +211,14 @@
   <td nowrap><sup>12</sup></td>
   <td width="33%">
     <sup>04/10 Monday</sup><br/>
-    [[Sockets]]<br/>
+    [[Multithreading]]<br/>
     :warning: [[Project Cutoff|Syllabus]]<br/>
     <div align="right"><sub>Withdraw Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
   <td width="33%">
     <sup>04/12 Wednesday</sup><br/>
-    [[Servlets]]<br/>
-    [[Bonus: Header Fetcher]]
+    [[Sockets]]<br/>
   </td>
 
   <td width="33%">
@@ -234,7 +233,7 @@
   <td nowrap><sup>13</sup></td>
   <td width="33%">
     <sup>04/17 Monday</sup><br/>
-    [[Cookies]]<br/>
+    [[Servlets]]<br/>
     :checkered_flag: [[Project 3 Checkpoint|Project 3]]
   </td>
 
