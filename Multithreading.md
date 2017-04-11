@@ -12,7 +12,7 @@
 - [Multithreading - Basics](../tree/master/Multithreading%20-%20Basics)
 - [Multithreading - Synchronization](../tree/master/Multithreading%20-%20Synchronization)
 - [Multithreading - Work Queues](../tree/master/Multithreading%20-%20Work%20Queues)
-- Multithreading - Demos
+- [Multithreading - Demos](../tree/master/Multithreading%20-%20Demos)
 
 ## Videos ##
 
