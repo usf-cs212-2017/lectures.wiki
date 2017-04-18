@@ -1,11 +1,11 @@
 ## Slides
 
-- [Dynamic Webpages - Introduction](#)
-- [Dynamic Webpages - Servlets](#)
+- [Dynamic Webpages - Introduction](../blob/master/Servlets/slides/Dynamic%20Webpages%20-%20Introduction.pdf)
+- [Dynamic Webpages - Servlets](../blob/master/Servlets/slides/Dynamic%20Webpages%20-%20Servlets.pdf)
 
 ## Code
 
-- [Servlets](#)
+- [Servlets](../tree/master/Servlets)
 
 ## Videos
 
