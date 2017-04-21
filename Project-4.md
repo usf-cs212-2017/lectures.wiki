@@ -17,7 +17,9 @@ This project will be graded in your [[final code review appointment|Final Code R
 
 # Web Crawler
 
-Pending
+For this project, you will extend your [[previous project|Project 3]] to support building your index from the web instead of a directory of text files. Your web crawler should be multithreaded using a work queue and should process URLs in a breadth-first manner. You should not need to change your inverted index data structure or searching code for this project.
+
+The output requirements of this project are identical to the [[previous project|Project 3]], except everywhere you had file paths you will have absolute URLs.
 
 ## Functionality
 
