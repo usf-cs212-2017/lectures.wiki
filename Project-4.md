@@ -7,8 +7,8 @@ This is the **last** project for this course. There will be no design grade for 
 | Max Points | Description |
 |:----------:|:------------|
 | 20/20 | Web Crawler Functionality |
-| 20/20 | Search Engine Core Functionality |
-| 70/60 | Search Engine Additional Functionality |
+| 20/20 | [[Search Engine Core Functionality|Project 4b]] |
+| 70/60 | [[Search Engine Additional Functionality|Project 4b]] |
 | **110/100** | **Project 4 Functionality Total** |
 
 Regardless of what you implemented, you will NOT earn points for the search engine if you are not passing 100% of the web crawler tests, and will NOT earn points for additional functionality if you have not fully implemented the core functionality!
