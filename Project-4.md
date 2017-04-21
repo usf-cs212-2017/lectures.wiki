@@ -14,7 +14,6 @@ Pending
 
 ## Input
 
-
 Your `main` method must be placed in a class named `Driver`. The `Driver` class should accept the following additional command-line arguments:
 
 - `-url seed` where `-url` indicates the next argument `seed` is the seed URL your web crawler should initially crawl to build the inverted index.
@@ -25,7 +24,7 @@ The command-line flag/value pairs may be provided in any order. **Your code shou
 
 ## Output
 
-Pending
+The output of your inverted index should be the same from the [[previous project|Project 3]]. However, you should only generate output files if the necessary flags are provided.
 
 # Search Engine
 
