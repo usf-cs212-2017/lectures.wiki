@@ -1,4 +1,12 @@
-Pending
+## Slides
+
+- Relational Databases - Introduction
+- Relational Databases - SQL
+
+## Videos/Writeups
+
+- SQL Demo (Writeup)
+- [Contact Demo (Video)](https://youtu.be/MZ-YVJETFAA)
 
 ## MySQL Accounts
 
