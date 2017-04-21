@@ -14,7 +14,14 @@ Pending
 
 ## Input
 
-Pending
+
+Your `main` method must be placed in a class named `Driver`. The `Driver` class should accept the following additional command-line arguments:
+
+- `-url seed` where `-url` indicates the next argument `seed` is the seed URL your web crawler should initially crawl to build the inverted index.
+
+- `-limit total` where `-limit` indicates the next argument `total` is the total number of URLs to crawl (including the seed URL) when building the index. Use `50` as the default value if this flag is not properly provided.
+
+The command-line flag/value pairs may be provided in any order. **Your code should support all of the command-line arguments from the [[previous projects|Project 3]] as well.**
 
 ## Output
 
@@ -30,7 +37,11 @@ Pending
 
 ## Input
 
-Pending
+Your `main` method must be placed in a class named `Driver`. The `Driver` class should accept the following additional command-line arguments:
+
+- `-port num` where `-port` indicates the next argument is the port the web server should use to accept socket connections. Use `8080` as the default value if it is not provided.
+
+The command-line flag/value pairs may be provided in any order. **Your code should support all of the command-line arguments from the [[previous projects|Project 3]] as well.**
 
 ## Output
 
@@ -38,6 +49,6 @@ The majority of the output for this project will be in the form of HTTP response
 
 ## Testing
 
-No unit tests will be provided for this project. Instead, you will demonstrate your search engine functionality to the instructor during your [[final code review appointment|Final Code Reviews]] during finals week.
+No tests will be provided for this project. Instead, you will demonstrate your search engine functionality to the instructor during your [[final code review appointment|Final Code Reviews]] during finals week.
 
 
