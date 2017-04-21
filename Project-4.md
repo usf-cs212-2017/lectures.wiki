@@ -35,9 +35,19 @@ The output of your inverted index should be the same from the [[previous project
 
 # Search Engine
 
-Pending
+For this project, you will create a customizable search engine that builds off all your previous projects. This project will use multithreading, an inverted index, servlets, sockets, cookies, Jetty, HTTP, and HTML.
+
+**:warning: You must pass 100% of the web crawler tests to be eligible for these points.**
 
 ## Functionality
+
+The functionality for this project is broken into 2 parts: core functionality and additional features. You must complete the core functionality *before* attempting additional features.
+
+### Core Features
+
+Pending
+
+### Additional Features
 
 Pending
 
