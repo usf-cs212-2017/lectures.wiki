@@ -51,3 +51,15 @@ mysql> CREATE TABLE demo_users (
 Query OK, 0 rows affected (0.17 sec)
 ```
 
+Verify that the `demo_users` table was created correctly with the following commands. Remember,
+do not copy/paste the `mysql>` text:
+
+```sql
+mysql> SHOW TABLES;
++------------------+
+| Tables_in_user01 |
++------------------+
+| demo_users       |
++------------------+
+```
+
