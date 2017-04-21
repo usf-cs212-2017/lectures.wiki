@@ -124,7 +124,8 @@ Now, create the `demo_phones` table:
 
 ```sql
 CREATE TABLE demo_phones (
-id INTEGER NOT NULL AUTO_INCREMENT PRIMARY KEY, area CHAR(3) NOT NULL DEFAULT '555',
+id INTEGER NOT NULL AUTO_INCREMENT PRIMARY KEY, 
+area CHAR(3) NOT NULL DEFAULT '555',
 number CHAR(8) NOT NULL,
 description VARCHAR(15),
 userid INTEGER NOT NULL);
