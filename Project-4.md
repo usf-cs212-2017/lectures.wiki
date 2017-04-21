@@ -6,7 +6,7 @@ This is the **last** project for this course. There will be no design grade for 
 
 | Max Points | Description |
 |:----------:|:------------|
-| 20/20 | Web Crawler Functionality |
+| 20/20 | [[Web Crawler Functionality|Project 4a]] |
 | 20/20 | [[Search Engine Core Functionality|Project 4b]] |
 | 70/60 | [[Search Engine Additional Functionality|Project 4b]] |
 | **110/100** | **Project 4 Functionality Total** |
