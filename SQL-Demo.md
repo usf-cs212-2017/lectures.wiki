@@ -103,4 +103,72 @@ mysql> SELECT * FROM demo_users;
 +----+-------+
 ```
 
+To sort the rows, use the command:
+
+```sql
+mysql> SELECT * FROM demo_users ORDER BY name ASC;
++----+-------+
+| id | name  |
++----+-------+
+|  2 | Alice |
+|  4 | Billy |
+|  1 | Cathy |
+|  5 | David |
+|  3 | Emily |
++----+-------+
+```
+
+Use the `DESC` keyword if you want to sort in descending order instead.
+
+Now, create the `demo_phones` table:
+
+```sql
+CREATE TABLE demo_phones (
+id INTEGER NOT NULL AUTO_INCREMENT PRIMARY KEY, area CHAR(3) NOT NULL DEFAULT '555',
+number CHAR(8) NOT NULL,
+description VARCHAR(15),
+userid INTEGER NOT NULL);
+```
+
+Make sure everything looks right:
+
+```sql
+mysql> DESCRIBE demo_phones;
++-------------+-------------+------+-----+---------+----------------+
+| Field       | Type        | Null | Key | Default | Extra          |
++-------------+-------------+------+-----+---------+----------------+
+| id          | int(11)     | NO   | PRI | NULL    | auto_increment |
+| area        | char(3)     | NO   |     | 555     |                |
+| number      | char(8)     | NO   |     | NULL    |                |
+| description | varchar(15) | YES  |     | NULL    |                |
+| userid      | int(11)     | NO   |     | NULL    |                |
++-------------+-------------+------+-----+---------+----------------+
+```
+
+Now, time to insert a row into this table:
+
+```
+INSERT INTO demo_phones
+(area, number, description, userid) 
+VALUES ('555', '111-1111', 'Work', 1);
+```
+
+When inserting, you can mix up the order of the columns:
+
+```
+INSERT INTO demo_phones
+(userid, area, number, description) 
+VALUES (1, '555', '222-2222', 'Cell');
+```
+
+When inserting, you can take advantage of the default value for area:
+
+```
+INSERT INTO demo_phones 
+(number, description, userid) 
+VALUES ('333-3333', 'Home', 2);
+```
+
+You can verify the default value did get set correctly by looking at only the last row:
+
 Pending
