@@ -8,14 +8,15 @@ The output requirements of this project are identical to the [[previous project|
 
 For this project, your code must pass all of the [[previous project requirements|Project 3]] and support the following additional functionality:
 
-<!--
 - Add support to build the inverted index from a seed URL instead of a directory using a web crawler.
 
-- Use [sockets](https://docs.oracle.com/javase/8/docs/api/java/net/Socket.html) to download webpages over HTTP when crawling. It is acceptable to read the entire web page into memory at once.
+- The web crawler must be multithreaded using a work queue such that each URL that must be crawled is handled by a single worker thread.
+
+- To avoid a infinite crawl, the web crawler should parse up to a fixed limit of unique URLs as specified by a command-line argument. If the argument is missing, the crawler should parse up to a maximum of 50 links by default (including the seed URL). 
+
+- The web crawler must use [sockets](https://docs.oracle.com/javase/8/docs/api/java/net/Socket.html) to download webpages over HTTP when crawling. It is acceptable to read the entire web page into memory at once.
 
   <em>You may NOT use the [`URL`](https://docs.oracle.com/javase/8/docs/api/java/net/URL.html) class to download the HTML, but you may use this class to parse and clean URLs (see the **Relative URLs** and **Unique URLs** sections below).</em>
-
-- ~~Process no more than 50 unique URLs (including the seed URL) total per seed. For some seeds, it is possible you will crawl fewer than 50 URLs.~~
 
 - Convert all processed URLs to a consistent absolute form (remove fragments, convert relative URLs to absolute URLs, etc.) and do not process the same URL more than once. For example, if you already processed <http://cs.usfca.edu/~cs212/gutenberg/1228.htm> and encounter <http://cs.usfca.edu/~cs212/gutenberg/1228.htm#link2H_4_0006>, you should *not* re-process this URL and it should not count towards the total. 
 
@@ -23,7 +24,7 @@ For this project, your code must pass all of the [[previous project requirements
 
 - Use a **breadth-first** approach to crawling URLs. For example, suppose the seed URL has 49 or more URLs on the page. The first 49 URLs on the seed page (plus the seed URL itself) should be a part of the crawl. 
 
-  *This is commonly done by keeping a queue of pending/unprocessed URLs to crawl. The seed should be the first URL added to this queue, and each unique URL found while crawling should be added to this queue. Crawling is then a matter of processing URLs from this queue until the queue is empty.*
+  *If you use the work queue correctly, then crawling will automatically be breadth-first.*
 
 - For each cleaned, unique URL that must be crawled:
 
@@ -34,7 +35,6 @@ For this project, your code must pass all of the [[previous project requirements
   - Remove any `style` and `script` segments and remove all of the HTML tags and entities.
 
   - Clean and parse the resulting text to populate the inverted index.
-//-->
 
 Your program should still support building your index from a directory if provided. The exact and partial search functionality should remain unchanged. You should not need to modify any of your previous classes except for `Driver` for this part of the project!
 
