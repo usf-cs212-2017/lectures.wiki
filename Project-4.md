@@ -1,6 +1,13 @@
 For this project, you will build upon your [[previous projects|Project 3]] to create a fully functional search engine. **You must fully pass the previous project (functionality and design) to be eligible for a grade on this project.**
 
-This project is split into two main components: (1) a web crawler, and (2) a search engine. You must pass the web crawler functionality tests BEFORE starting on the search engine. Similarly, you must implement the search engine core features before the additional features.
+This project is split into two main components: (1) a web crawler, and (2) a search engine. You must pass the web crawler functionality tests BEFORE starting on the search engine. Similarly, you must implement the search engine core features before the additional features. The grade breakdown is as follows:
+
+| Max Points | Description |
+|:----------:|:------------|
+| 25/25 | Web Crawler Functionality |
+| 25/25 | Search Engine Core Functionality |
+| 60/50 | Search Engine Additional Functionality |
+| **110/100** | **Project 4 Functionality Total** |
 
 This is the **last** project for this course. There will be no design grade for this project, only a functionality grade. However, you may earn up to a 110% on this project. This project will be graded in your [[final code review appointment|Final Code Reviews]] during finals week.
 
