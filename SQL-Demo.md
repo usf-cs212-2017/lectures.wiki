@@ -42,4 +42,6 @@ id INTEGER NOT NULL AUTO_INCREMENT PRIMARY KEY,
 name VARCHAR(15) NOT NULL );
 ```
 
-Pending
+You will see output similar to the snippet below. Notice that the `mysql>` text is the actual prompt, and the `->` symbol indicates a multi-line command and appears automatically after you press <kbd>Enter</kdb>. You will also get a status message after each command. In this case, we see that the query was okay. If there was an issue, you’ll see an error instead.
+
+
