@@ -22,5 +22,24 @@ The exact tables will depend on which point you are at in the demo script. Refer
 
 ## Getting Started
 
-Pending
+First, `ssh` in to one of the CS lab computers and run `mysql`. Remember to use the command `rusers -a` to determine which lab computers are free after you log on to `stargate`:
 
+```bash
+ssh [username]@stargate.cs.usfca.edu
+ssh [username]@g12##.cs.usfca.edu
+mysql -h sql.cs.usfca.edu -u user## -D user## -p
+```
+
+Replace `user##` with your assigned MySQL username and enter your password when prompted. You will always use these first few commands to get started using `mysql` on the lab computers.
+
+## Creating Tables
+
+Now, we can start creating our tables. Start by creating the `demo_users` table. Each user should have a unique id, which will be the primary key of the table. Copy/paste the following at the prompt:
+
+```sql
+CREATE TABLE demo_users (
+id INTEGER NOT NULL AUTO_INCREMENT PRIMARY KEY,
+name VARCHAR(15) NOT NULL );
+```
+
+Pending
