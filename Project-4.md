@@ -17,21 +17,19 @@ This project will be graded in your [[final code review appointment|Final Code R
 
 # Web Crawler
 
-For this project, you will extend your [[previous project|Project 3]] to support building your index from the web instead of a directory of text files. Your web crawler should be multithreaded using a work queue and should process URLs in a breadth-first manner. You should not need to change your inverted index data structure or searching code for this project.
-
-The output requirements of this project are identical to the [[previous project|Project 3]], except everywhere you had file paths you will have absolute URLs.
-
-## Details
+For this project, you will extend your [[previous project|Project 3]] to support building your index from the web instead of a directory of text files. This project will use multithreading, an inverted index, sockets, and HTTP.
 
 See the [[Web Crawler|Project 4a]] for additional details.
+
+**:warning: You must pass functionality and design for [[Project 3]] to be eligible for these points.**
 
 # Search Engine
 
 For this project, you will create a customizable search engine that builds off all your previous projects. This project will use multithreading, an inverted index, servlets, sockets, cookies, Jetty, HTTP, and HTML.
 
+See the [[Search Engine|Project 4b]] for additional details.
+
 **:warning: You must pass 100% of the web crawler tests to be eligible for these points.**
 
-## Details
 
-See the [[Search Engine|Project 4b]] for additional details.
 
