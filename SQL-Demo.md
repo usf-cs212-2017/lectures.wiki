@@ -67,7 +67,7 @@ You should see output similar to:
 +------------------+
 ```
 
-For future commands, the prompt, command, and output will be given. When trying these commands yourself, make sure to only copy the command, not the `mysql>` prompt and the output after the `;` and newline!
+For future commands, the prompt, command, and output will often be given all at once. When trying these commands yourself, make sure to only copy the command, not the `mysql>` prompt and the output after the `;` and newline!
 
 We can see the columns in our table with this command:
 
@@ -81,3 +81,26 @@ mysql> DESCRIBE demo_users;
 +-------+-------------+------+-----+---------+----------------+
 ```
 
+We can insert multiple values into our table at once:
+
+```sql
+INSERT INTO demo_users (name) VALUES
+('Cathy'), ('Alice'), ('Emily'), ('Billy'), ('David');
+```
+
+To see all of the rows you entered into your table, use the statement:
+
+```sql
+mysql> SELECT * FROM demo_users;
++----+-------+
+| id | name  |
++----+-------+
+|  1 | Cathy |
+|  2 | Alice |
+|  3 | Emily |
+|  4 | Billy |
+|  5 | David |
++----+-------+
+```
+
+Pending
