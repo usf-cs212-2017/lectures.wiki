@@ -51,15 +51,33 @@ mysql> CREATE TABLE demo_users (
 Query OK, 0 rows affected (0.17 sec)
 ```
 
-Verify that the `demo_users` table was created correctly with the following commands. Remember,
-do not copy/paste the `mysql>` text:
+Verify that the `demo_users` table was created correctly with the following command:
 
 ```sql
-mysql> SHOW TABLES;
+SHOW TABLES;
+```
+
+You should see output similar to:
+
+```
 +------------------+
 | Tables_in_user01 |
 +------------------+
 | demo_users       |
 +------------------+
+```
+
+For future commands, the prompt, command, and output will be given. When trying these commands yourself, make sure to only copy the command, not the `mysql>` prompt and the output after the `;` and newline!
+
+We can see the columns in our table with this command:
+
+```sql
+mysql> DESCRIBE demo_users;
++-------+-------------+------+-----+---------+----------------+
+| Field | Type        | Null | Key | Default | Extra          |
++-------+-------------+------+-----+---------+----------------+
+| id    | int(11)     | NO   | PRI | NULL    | auto_increment |
+| name  | varchar(15) | NO   |     | NULL    |                |
++-------+-------------+------+-----+---------+----------------+
 ```
 
