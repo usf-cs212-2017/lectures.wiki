@@ -629,7 +629,7 @@ ORDER BY name;
 
 We can also use aggregate functions in combination with `GROUP BY` to do some interesting things:
 
-```
+```sql
 SELECT name, 
 count(number) AS 'phone numbers' 
 FROM demo_users
@@ -651,7 +651,7 @@ GROUP BY name;
 
 This is especially useful for calculating averages, maximums, etc. Putting everything together, we can generate our original desired table using this statement:
 
-```
+```sql
 SELECT 
 userid AS 'ID',
 name AS 'Name',
