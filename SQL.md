@@ -3,9 +3,13 @@
 - Relational Databases - Introduction
 - Relational Databases - SQL
 
+## Examples
+
+- [[SQL Demo]]
+- [[SQL Contact Demo]]
+
 ## Videos/Writeups
 
-- [[SQL Demo (Writeup)|SQL Demo]]
 - [Contact Demo (Video)](https://youtu.be/MZ-YVJETFAA)
 
 ## MySQL Accounts
