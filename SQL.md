@@ -1,7 +1,7 @@
 ## Slides
 
-- Relational Databases - Introduction
-- Relational Databases - SQL
+- [Relational Databases - Introduction](https://drive.google.com/open?id=0BxYofk0iB_upQkdxdlZCOUZSYm8)
+- [Relational Databases - SQL](https://drive.google.com/open?id=0BxYofk0iB_upblRyQ09qU1ExQkE)
 
 ## Examples
 
