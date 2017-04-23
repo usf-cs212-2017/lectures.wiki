@@ -323,10 +323,254 @@ Note that this is not creating a new table in our database. You can consider thi
 
 Most of the time, however, it is recommended to use **join** operations instead of the approach outlined above. This makes it more explicit exactly how you want to join together the results of both tables. For example, do you want to include all rows of `demo_users` with a match in `demo_phones`, all rows of `demo_phones` with a match in `demo_users`, or only rows that match both tables?
 
-
-
+Suppose we only want to see rows for user IDs that exist in both the `demo_users` and `demo_phones` table (i.e. exclude `Emily` since she has no phone number). We can do this using an **inner join** operation where the `id` column in `demo_users` matches the `userid` column in `demo_phones`:
 
 ```sql
+SELECT * FROM demo_users
+INNER JOIN demo_phones
+ON demo_phones.userid = demo_users.id;
+```
+
+```
++----+-------+----+------+----------+-------------+--------+
+| id | name  | id | area | number   | description | userid |
++----+-------+----+------+----------+-------------+--------+
+|  1 | Cathy |  1 | 555  | 111-1111 | Work        |      1 |
+|  1 | Cathy |  2 | 555  | 222-2222 | Cell        |      1 |
+|  2 | Alice |  3 | 555  | 333-3333 | Home        |      2 |
+|  4 | Billy |  4 | 555  | 444-4444 | Home        |      4 |
+|  5 | David |  5 | 555  | 555-5555 | Cell        |      5 |
++----+-------+----+------+----------+-------------+--------+
+```
+
+We can swap the order we specify the tables. This will not change the rows returned, but does change the order of the columns:
+
+```sql
+SELECT * FROM demo_phones
+INNER JOIN demo_users
+ON demo_users.id = demo_phones.userid;
+```
+
+```
++----+------+----------+-------------+--------+----+-------+
+| id | area | number   | description | userid | id | name  |
++----+------+----------+-------------+--------+----+-------+
+|  1 | 555  | 111-1111 | Work        |      1 |  1 | Cathy |
+|  2 | 555  | 222-2222 | Cell        |      1 |  1 | Cathy |
+|  3 | 555  | 333-3333 | Home        |      2 |  2 | Alice |
+|  4 | 555  | 444-4444 | Home        |      4 |  4 | Billy |
+|  5 | 555  | 555-5555 | Cell        |      5 |  5 | David |
++----+------+----------+-------------+--------+----+-------+
+```
+
+We can specify which columns we want displayed to improve the output:
+
+```sql
+SELECT name, area, number, description 
+FROM demo_users
+INNER JOIN demo_phones
+ON demo_users.id = demo_phones.userid;
+```
+
+```sql
++-------+------+----------+-------------+
+| name  | area | number   | description |
++-------+------+----------+-------------+
+| Cathy | 555  | 111-1111 | Work        |
+| Cathy | 555  | 222-2222 | Cell        |
+| Alice | 555  | 333-3333 | Home        |
+| Billy | 555  | 444-4444 | Home        |
+| David | 555  | 555-5555 | Cell        |
++-------+------+----------+-------------+
+```
+
+We can skip the `ON` clause with a `NATURAL JOIN` instead:
+
+```sql
+SELECT * FROM demo_phones
+NATURAL JOIN demo_users;
+```
+
+```
++----+------+----------+-------------+--------+-------+
+| id | area | number   | description | userid | name  |
++----+------+----------+-------------+--------+-------+
+|  1 | 555  | 111-1111 | Work        |      1 | Cathy |
+|  2 | 555  | 222-2222 | Cell        |      1 | Alice |
+|  3 | 555  | 333-3333 | Home        |      2 | Emily |
+|  4 | 555  | 444-4444 | Home        |      4 | Billy |
+|  5 | 555  | 555-5555 | Cell        |      5 | David |
++----+------+----------+-------------+--------+-------+
+```
+
+However, it joined on `id` in both tables instead of `userid`. We can fix our table as follows:
+
+```sql
+ALTER TABLE demo_users CHANGE id userid INTEGER;
+```
+
+Now we can see the new column name:
+
+```sql
+mysql> DESCRIBE demo_users;
++--------+-------------+------+-----+---------+-------+
+| Field  | Type        | Null | Key | Default | Extra |
++--------+-------------+------+-----+---------+-------+
+| userid | int(11)     | NO   | PRI | 0       |       |
+| name   | varchar(15) | NO   |     | NULL    |       |
++--------+-------------+------+-----+---------+-------+
+```
+
+Now that our columns are named the same in both tables, our natural join works as expected:
+
+```sql
+SELECT * FROM demo_phones
+NATURAL JOIN demo_users;
+```
+
+```
++--------+----+------+----------+-------------+-------+
+| userid | id | area | number   | description | name  |
++--------+----+------+----------+-------------+-------+
+|      1 |  1 | 555  | 111-1111 | Work        | Cathy |
+|      1 |  2 | 555  | 222-2222 | Cell        | Cathy |
+|      2 |  3 | 555  | 333-3333 | Home        | Alice |
+|      4 |  4 | 555  | 444-4444 | Home        | Billy |
+|      5 |  5 | 555  | 555-5555 | Cell        | David |
++--------+----+------+----------+-------------+-------+
+```
+
+There are also **outer joins**. Inner joins only include rows where both tables match. An **outer join** will include all rows from the outer table, and show the matches from the other table. If there is not a match, you will see a `NULL` value:
+
+```
+SELECT * FROM demo_users
+LEFT OUTER JOIN demo_phones
+ON demo_users.userid = demo_phones.userid;
+```
+
+```
++--------+-------+------+------+----------+-------------+--------+
+| userid | name  | id   | area | number   | description | userid |
++--------+-------+------+------+----------+-------------+--------+
+|      1 | Cathy |    1 | 555  | 111-1111 | Work        |      1 |
+|      1 | Cathy |    2 | 555  | 222-2222 | Cell        |      1 |
+|      2 | Alice |    3 | 555  | 333-3333 | Home        |      2 |
+|      4 | Billy |    4 | 555  | 444-4444 | Home        |      4 |
+|      5 | David |    5 | 555  | 555-5555 | Cell        |      5 |
+|      3 | Emily | NULL | NULL | NULL     | NULL        |   NULL |
++--------+-------+------+------+----------+-------------+--------+
+```
+
+We can clearly see above that `Emily` is missing a phone number. 
+
+And, of course, we can make those joins `NATURAL` to avoid the extra typing:
+
+```sql
+SELECT * FROM demo_users
+NATURAL LEFT OUTER JOIN demo_phones;
+```
+
+```
++--------+-------+------+------+----------+-------------+
+| userid | name  | id   | area | number   | description |
++--------+-------+------+------+----------+-------------+
+|      1 | Cathy |    1 | 555  | 111-1111 | Work        |
+|      1 | Cathy |    2 | 555  | 222-2222 | Cell        |
+|      2 | Alice |    3 | 555  | 333-3333 | Home        |
+|      4 | Billy |    4 | 555  | 444-4444 | Home        |
+|      5 | David |    5 | 555  | 555-5555 | Cell        |
+|      3 | Emily | NULL | NULL | NULL     | NULL        |
++--------+-------+------+------+----------+-------------+
+```
+
+The direction of the outer join (left versus right) only indicates which table should be considered the "outer" table. You can also just swap the order of the tables, so some SQL databases do not include both `LEFT OUTER` and `RIGHT OUTER` joins. The database server we are using does support both.
+
+To demonstrate this, we first need to add an extra row in our `demo_phones` table that does not have a matching `userid` in the `demo_users` table:
+
+```sql
+INSERT INTO demo_phones (number, userid)
+VALUES ('777-7777', 6);
+```
+
+Now for the `RIGHT OUTER JOIN` statement:
+
+```sql
+SELECT * FROM demo_users
+NATURAL RIGHT OUTER JOIN demo_phones;
+```
+
+```
++--------+----+------+----------+-------------+-------+
+| userid | id | area | number   | description | name  |
++--------+----+------+----------+-------------+-------+
+|      1 |  1 | 555  | 111-1111 | Work        | Cathy |
+|      1 |  2 | 555  | 222-2222 | Cell        | Cathy |
+|      2 |  3 | 555  | 333-3333 | Home        | Alice |
+|      4 |  4 | 555  | 444-4444 | Home        | Billy |
+|      5 |  5 | 555  | 555-5555 | Cell        | David |
+|      6 |  6 | 555  | 777-7777 | NULL        | NULL  |
++--------+----+------+----------+-------------+-------+
+```
+
+Notice the rows returned are the same if we use a `LEFT OUTER JOIN` but swap the order of the tables:
+
+```sql
+SELECT * FROM demo_phones
+NATURAL LEFT OUTER JOIN demo_users;
+```
+
+```
++--------+----+------+----------+-------------+-------+
+| userid | id | area | number   | description | name  |
++--------+----+------+----------+-------------+-------+
+|      1 |  1 | 555  | 111-1111 | Work        | Cathy |
+|      1 |  2 | 555  | 222-2222 | Cell        | Cathy |
+|      2 |  3 | 555  | 333-3333 | Home        | Alice |
+|      4 |  4 | 555  | 444-4444 | Home        | Billy |
+|      5 |  5 | 555  | 555-5555 | Cell        | David |
+|      6 |  6 | 555  | 777-7777 | NULL        | NULL  |
++--------+----+------+----------+-------------+-------+
+```
+
+We can get a full outer join using the `UNION` clause:
+
+```sql
+SELECT * FROM demo_users
+LEFT OUTER JOIN demo_phones
+ON demo_users.userid = demo_phones.userid
+UNION
+SELECT * FROM demo_users
+RIGHT OUTER JOIN demo_phones
+ON demo_users.userid = demo_phones.userid;
+```
+
+```
++--------+-------+------+------+----------+-------------+--------+
+| userid | name  | id   | area | number   | description | userid |
++--------+-------+------+------+----------+-------------+--------+
+|      1 | Cathy |    1 | 555  | 111-1111 | Work        |      1 |
+|      1 | Cathy |    2 | 555  | 222-2222 | Cell        |      1 |
+|      2 | Alice |    3 | 555  | 333-3333 | Home        |      2 |
+|      4 | Billy |    4 | 555  | 444-4444 | Home        |      4 |
+|      5 | David |    5 | 555  | 555-5555 | Cell        |      5 |
+|      3 | Emily | NULL | NULL | NULL     | NULL        |   NULL |
+|   NULL | NULL  |    6 | 555  | 777-7777 | NULL        |      6 |
++--------+-------+------+------+----------+-------------+--------+
+```
+
+Here we can see both the user missing a phone number and the phone number missing a user.
+
+There are other operations, like `CONCAT`, which can further improve the display:
+
+```sql
+SELECT userid, name,
+CONCAT('(', area, ') ', number) FROM demo_users
+NATURAL LEFT OUTER JOIN demo_phones ORDER BY name;
+```
+
+PENDING
+
+```
 SELECT 
 demo_users.id AS 'ID',
 name AS 'Name',
