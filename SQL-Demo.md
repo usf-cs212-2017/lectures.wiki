@@ -568,16 +568,100 @@ CONCAT('(', area, ') ', number) FROM demo_users
 NATURAL LEFT OUTER JOIN demo_phones ORDER BY name;
 ```
 
-PENDING
+```
++--------+-------+---------------------------------+
+| userid | name  | CONCAT('(', area, ') ', number) |
++--------+-------+---------------------------------+
+|      2 | Alice | (555) 333-3333                  |
+|      4 | Billy | (555) 444-4444                  |
+|      1 | Cathy | (555) 111-1111                  |
+|      1 | Cathy | (555) 222-2222                  |
+|      5 | David | (555) 555-5555                  |
+|      3 | Emily | NULL                            |
++--------+-------+---------------------------------+
+```
+
+Note the awful column name. This actually can make it difficult to access these results later on using Java. We can use the `AS` clause to produce better column names:
+
+```sql
+SELECT userid, name,
+CONCAT('(', area, ') ', number) AS phone 
+FROM demo_users
+NATURAL LEFT OUTER JOIN demo_phones 
+ORDER BY name;
+```
+
+```
++--------+-------+----------------+
+| userid | name  | phone          |
++--------+-------+----------------+
+|      2 | Alice | (555) 333-3333 |
+|      4 | Billy | (555) 444-4444 |
+|      1 | Cathy | (555) 111-1111 |
+|      1 | Cathy | (555) 222-2222 |
+|      5 | David | (555) 555-5555 |
+|      3 | Emily | NULL           |
++--------+-------+----------------+
+```
+
+And, we can replace the `NULL` value with something else if we want:
+
+```sql
+SELECT userid, name,
+IFNULL(CONCAT('(', area, ') ', number), 'N/A') AS phone 
+FROM demo_users
+NATURAL LEFT OUTER JOIN demo_phones 
+ORDER BY name;
+```
+
+```
++--------+-------+----------------+
+| userid | name  | phone          |
++--------+-------+----------------+
+|      2 | Alice | (555) 333-3333 |
+|      4 | Billy | (555) 444-4444 |
+|      1 | Cathy | (555) 111-1111 |
+|      1 | Cathy | (555) 222-2222 |
+|      5 | David | (555) 555-5555 |
+|      3 | Emily | N/A            |
++--------+-------+----------------+
+```
+
+We can also use aggregate functions in combination with `GROUP BY` to do some interesting things:
+
+```
+SELECT name, 
+count(number) AS 'phone numbers' 
+FROM demo_users
+NATURAL LEFT OUTER JOIN demo_phones 
+GROUP BY name;
+```
+
+```
++-------+---------------+
+| name  | phone numbers |
++-------+---------------+
+| Alice |             1 |
+| Billy |             1 |
+| Cathy |             2 |
+| David |             1 |
+| Emily |             0 |
++-------+---------------+
+```
+
+This is especially useful for calculating averages, maximums, etc. Putting everything together, we can generate our original desired table using this statement:
 
 ```
 SELECT 
-demo_users.id AS 'ID',
+userid AS 'ID',
 name AS 'Name',
 IFNULL(CONCAT('(', area, ') ', number), 'N\A') AS 'Phone',
 IFNULL(description, 'N/A') AS 'Type'
 FROM demo_users
-LEFT OUTER JOIN demo_phones 
-ON demo_users.id = demo_phones.userid
+NATURAL LEFT OUTER JOIN demo_phones 
 ORDER BY name;
 ```
+
+## Enforcing Relationships
+
+Pending
