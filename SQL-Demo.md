@@ -182,4 +182,71 @@ VALUES ('333-3333', 'Home', 2);
 
 You can verify the default value did get set correctly by looking at only the last row:
 
+```
+mysql> SELECT * FROM demo_phones WHERE id=3;
++----+------+----------+-------------+--------+
+| id | area | number   | description | userid |
++----+------+----------+-------------+--------+
+|  3 | 555  | 333-3333 | Home        |      2 |
++----+------+----------+-------------+--------+
+```
+
+You can also insert a `NULL` into the `description` column:
+
+```sql
+INSERT INTO demo_phones
+(area, number, description, userid) 
+VALUES ('555', '444-4444', null, 4);
+```
+
+You can skip specifying the columns, but then you have to provide all columns (including ones that are `AUTO_INCREMENT`, may be `NULL`, or have default values):
+
+```sql
+INSERT INTO demo_phones
+VALUES (5, '555', '555-5555', 'Cell', 5);
+```
+
+Lets make sure everything looks right so far:
+
+```sql
+mysql> SELECT * FROM demo_phones;
++----+------+----------+-------------+--------+
+| id | area | number   | description | userid |
++----+------+----------+-------------+--------+
+|  1 | 555  | 111-1111 | Work        |      1 |
+|  2 | 555  | 222-2222 | Cell        |      1 |
+|  3 | 555  | 333-3333 | Home        |      2 |
+|  4 | 555  | 444-4444 | NULL        |      4 |
+|  5 | 555  | 555-5555 | Cell        |      5 |
++----+------+----------+-------------+--------+
+```
+
+Actually, lets get rid of that `NULL` value. We can update a row as follows:
+
+```sql
+UPDATE demo_phones
+SET description='Home' 
+WHERE ISNULL(description);
+```
+
+You should see the following messages, indicating 1 row was changed:
+
+```sql
+Query OK, 1 row affected (0.08 sec)
+Rows matched: 1  Changed: 1  Warnings: 0
+```
+
+Now to double-check:
+
+```sql
+mysql> SELECT * FROM demo_phones WHERE id=4;
++----+------+----------+-------------+--------+
+| id | area | number   | description | userid |
++----+------+----------+-------------+--------+
+|  4 | 555  | 444-4444 | Home        |      4 |
++----+------+----------+-------------+--------+
+```
+
+## Joining Data
+
 Pending
