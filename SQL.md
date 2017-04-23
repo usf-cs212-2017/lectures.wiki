@@ -5,7 +5,7 @@
 
 ## Videos/Writeups
 
-- SQL Demo (Writeup)
+- [[SQL Demo (Writeup)|SQL Demo]]
 - [Contact Demo (Video)](https://youtu.be/MZ-YVJETFAA)
 
 ## MySQL Accounts
