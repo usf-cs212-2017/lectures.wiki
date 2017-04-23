@@ -277,9 +277,9 @@ mysql> SELECT * FROM demo_users, demo_phones;
 ...
 ```
 
-However, this is clearly not what we want! It ends up just repeating the first table over and over again, resulting in way too many rows. And, it is combining unrelated data. For example, The number `111-1111` only belongs to `Cathy`, but is listed for each user. Using this type of `SELECT` statement is actually performing a *cross product* instead of a *join* operation.
+However, this is clearly not what we want! It ends up just repeating the first table over and over again, resulting in way too many rows. And, it is combining unrelated data. For example, The number `111-1111` only belongs to `Cathy`, but is listed for each user. 
 
-One way forward is to use the cross product operation, but filter out rows that do not make sense. For example:
+Using this type of `SELECT` statement is actually performing a *Cartesian product*. One way forward with this approach is to filter out rows that do not make sense. For example:
 
 ```sql
 SELECT * FROM demo_users, demo_phones
@@ -319,7 +319,12 @@ This statement will give us the following results:
 +----+-------+----+------+----------+-------------+--------+
 ```
 
-Pending
+Note that this is not creating a new table in our database. You can consider this a *derived table* or simply the results of our SQL query.
+
+Most of the time, however, it is recommended to use **join** operations instead of the approach outlined above. This makes it more explicit exactly how you want to join together the results of both tables. For example, do you want to include all rows of `demo_users` with a match in `demo_phones`, all rows of `demo_phones` with a match in `demo_users`, or only rows that match both tables?
+
+
+
 
 ```sql
 SELECT 
