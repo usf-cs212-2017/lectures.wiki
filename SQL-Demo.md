@@ -714,6 +714,39 @@ If it isn’t using `InnoDB` as the ENGINE, then run the following commands:
 
 ```sql
 ALTER TABLE demo_users ENGINE=InnoDB;
+ALTER TABLE demo_phones ENGINE=InnoDB;
 ```
 
-Pending
+Next, we have to add in the `FOREIGN KEY` constraint to enforce relationships between the two tables:
+
+```sql
+ALTER TABLE demo_phones 
+ADD FOREIGN KEY (userid)
+REFERENCES demo_users(userid);
+```
+
+Now, when we try to add a row with a non existent user, we get an error. Try it out:
+
+```sql
+INSERT INTO demo_phones 
+(number, userid) 
+VALUES ('777-7777', 6);
+```
+
+```
+ERROR 1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`user01`.`demo_phones`, CONSTRAINT `demo_phones_ibfk_1` FOREIGN KEY (`userid`) REFERENCES `demo_users` (`userid`))
+```
+
+Now that we are done with this example, go ahead and drop the tables:
+
+```sql
+DROP TABLE demo_phones, demo_users;
+```
+
+And verify you no longer have those tables:
+
+```sql
+mysql> SHOW TABLES;
+Empty set (0.00 sec)
+```
+
