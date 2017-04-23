@@ -8,7 +8,7 @@
 - [[SQL Demo]]
 - [[SQL Contact Demo]]
 
-## Videos/Writeups
+## Videos
 
 - [Contact Demo (Video)](https://youtu.be/MZ-YVJETFAA)
 
@@ -40,3 +40,33 @@ where `newpass` is your new password.
 
 **:warning: If you lose your password, you need to ask CS Support to reset your account. I cannot do that for you!**
 
+## Quiz Tables
+
+These are the tables used by the quizzes.
+
+```sql
+CREATE TABLE web_users (
+userid    INTEGER NOT NULL AUTO_INCREMENT PRIMARY KEY,
+username  VARCHAR(15) NOT NULL UNIQUE,
+firstname VARCHAR(15) NOT NULL,
+lastname  VARCHAR(15) NOT NULL,
+age       INTEGER NOT NULL,
+gender    ENUM('female', 'male') NOT NULL);
+
+INSERT INTO web_users VALUES
+(1, 'cworth', 'Cathy', 'Worth', 58, 'female'),
+(2, 'azayne', 'Alice', 'Zayne', 14, 'female'),
+(3, 'dverne', 'David', 'Verne', 27, 'male'),
+(4, 'byoung', 'Billy', 'Young', 42, 'male'),
+(5, 'euriel', 'Emily', 'Uriel', 39, 'female');
+```
+
+```sql
+CREATE TABLE upper (
+id INTEGER NOT NULL PRIMARY KEY,
+up CHAR(1) NOT NULL );
+
+CREATE TABLE lower (
+id INTEGER NOT NULL PRIMARY KEY,
+lo CHAR(1) NOT NULL );
+```
