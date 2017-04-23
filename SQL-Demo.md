@@ -24,13 +24,17 @@ The exact tables will depend on which point you are at in the demo script. Refer
 
 First, `ssh` in to one of the CS lab computers and run `mysql`. Remember to use the command `rusers -a` to determine which lab computers are free after you log on to `stargate`:
 
-```bash
+```
 ssh [username]@stargate.cs.usfca.edu
-ssh [username]@g12##.cs.usfca.edu
-mysql -h sql.cs.usfca.edu -u user## -D user## -p
+ssh [username]@[computer].cs.usfca.edu
+mysql -h sql.cs.usfca.edu -u [user##] -D [user##] -p
 ```
 
-Replace `user##` with your assigned MySQL username and enter your password when prompted. You will always use these first few commands to get started using `mysql` on the lab computers.
+Replace `[username]` (including the `[` and `]` square brackets) with your MyUSF username, `[computer]` with one of the lab computer names, like `g1201` or `hrn23501`, and `[user##]` with your assigned MySQL username and enter your password when prompted. 
+
+The `-h` flag indicates the next value is the MySQL server hostname, the `-u` flag indicates the next value is the MySQL username, the `-D` flag indicates the database to use (will always be the same as your MySQL username), and `-p` indicates MySQL should prompt you for a password.
+
+You will always use these first few commands to get started using `mysql` on the lab computers.
 
 ## Creating Tables
 
