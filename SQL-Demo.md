@@ -249,4 +249,86 @@ mysql> SELECT * FROM demo_phones WHERE id=4;
 
 ## Joining Data
 
+It would be nice if we could see a unified view of our data in a nice, easy-to-read format. Something like:
+
+| ID | Name  | Phone          | Type |
+|:--:|:------|:---------------|:-----|
+|  2 | Alice | (555) 333-3333 | Home |
+|  4 | Billy | (555) 444-4444 | Home |
+|  1 | Cathy | (555) 111-1111 | Work |
+|  1 | Cathy | (555) 222-2222 | Cell |
+|  5 | David | (555) 555-5555 | Cell |
+|  3 | Emily | N/A            | N/A  |
+
+This requires us to **join** together data from two different tables using SQL. We could try to just simply select data from both tables:
+
+```sql
+mysql> SELECT * FROM demo_users, demo_phones;
++----+-------+----+------+----------+-------------+--------+
+| id | name  | id | area | number   | description | userid |
++----+-------+----+------+----------+-------------+--------+
+|  1 | Cathy |  1 | 555  | 111-1111 | Work        |      1 |
+|  2 | Alice |  1 | 555  | 111-1111 | Work        |      1 |
+|  3 | Emily |  1 | 555  | 111-1111 | Work        |      1 |
+|  4 | Billy |  1 | 555  | 111-1111 | Work        |      1 |
+|  5 | David |  1 | 555  | 111-1111 | Work        |      1 |
+|  1 | Cathy |  2 | 555  | 222-2222 | Cell        |      1 |
+|  2 | Alice |  2 | 555  | 222-2222 | Cell        |      1 |
+...
+```
+
+However, this is clearly not what we want! It ends up just repeating the first table over and over again, resulting in way too many rows. And, it is combining unrelated data. For example, The number `111-1111` only belongs to `Cathy`, but is listed for each user. Using this type of `SELECT` statement is actually performing a *cross product* instead of a *join* operation.
+
+One way forward is to use the cross product operation, but filter out rows that do not make sense. For example:
+
+```sql
+SELECT * FROM demo_users, demo_phones
+WHERE demo_users.id = demo_phones.userid;
+```
+
+This gives us a more reasonable looking output:
+
+```
++----+-------+----+------+----------+-------------+--------+
+| id | name  | id | area | number   | description | userid |
++----+-------+----+------+----------+-------------+--------+
+|  1 | Cathy |  1 | 555  | 111-1111 | Work        |      1 |
+|  1 | Cathy |  2 | 555  | 222-2222 | Cell        |      1 |
+|  2 | Alice |  3 | 555  | 333-3333 | Home        |      2 |
+|  4 | Billy |  4 | 555  | 444-4444 | Home        |      4 |
+|  5 | David |  5 | 555  | 555-5555 | Cell        |      5 |
++----+-------+----+------+----------+-------------+--------+
+```
+
+We can even filter our results even further. For example, we can focus only on `Cell` numbers:
+
+```SQL
+SELECT * FROM demo_users, demo_phones 
+WHERE demo_users.id = demo_phones.userid 
+AND description = 'Cell';
+```
+
+This statement will give us the following results:
+
+```
++----+-------+----+------+----------+-------------+--------+
+| id | name  | id | area | number   | description | userid |
++----+-------+----+------+----------+-------------+--------+
+|  1 | Cathy |  2 | 555  | 222-2222 | Cell        |      1 |
+|  5 | David |  5 | 555  | 555-5555 | Cell        |      5 |
++----+-------+----+------+----------+-------------+--------+
+```
+
 Pending
+
+```sql
+SELECT 
+demo_users.id AS 'ID',
+name AS 'Name',
+IFNULL(CONCAT('(', area, ') ', number), 'N\A') AS 'Phone',
+IFNULL(description, 'N/A') AS 'Type'
+FROM demo_users
+LEFT OUTER JOIN demo_phones 
+ON demo_users.id = demo_phones.userid
+ORDER BY name;
+```
