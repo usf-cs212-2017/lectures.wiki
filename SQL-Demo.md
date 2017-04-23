@@ -664,4 +664,56 @@ ORDER BY name;
 
 ## Enforcing Relationships
 
+But wait, there is something weird here now:
+
+```sql
+mysql> SELECT * FROM demo_phones;
++----+------+----------+-------------+--------+
+| id | area | number   | description | userid |
++----+------+----------+-------------+--------+
+|  1 | 555  | 111-1111 | Work        |      1 |
+|  2 | 555  | 222-2222 | Cell        |      1 |
+|  3 | 555  | 333-3333 | Home        |      2 |
+|  4 | 555  | 444-4444 | Home        |      4 |
+|  5 | 555  | 555-5555 | Cell        |      5 |
+|  6 | 555  | 777-7777 | NULL        |      6 |
++----+------+----------+-------------+--------+
+```
+
+Do we have a user 6 in our table?
+
+```sql
+mysql> SELECT * FROM demo_users WHERE userid=6;
+Empty set (0.00 sec)
+```
+
+How did this happen? Wasn't one of the main benefits of using relational databases to be able to enforce relationships between our tables? We should not be able to add a phone number for a non-existent user!
+
+Lets get rid of it:
+
+```sql
+mysql> DELETE FROM demo_phones WHERE id=6;
+Query OK, 1 row affected (0.05 sec)
+```
+
+So, if we want MySQL to enforce relationships between our table we need to make sure we are using the InnoDB engine and use foreign key constraints. Let’s fix our tables so this works, starting with `demo_users`. To see the details about this table, use the following command:
+
+```sql
+mysql> SHOW CREATE TABLE demo_users; 
++-------+--------------------------------+ 
+| Table | Create Table 
++-------+--------------------------------+ 
+| users | CREATE TABLE `users` (
+`userid` int(11) NOT NULL DEFAULT '0', `name` varchar(15) NOT NULL,
+PRIMARY KEY (`userid`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 |
++-------+--------------------------------+
+```
+
+If it isn’t using `InnoDB` as the ENGINE, then run the following commands:
+
+```sql
+ALTER TABLE demo_users ENGINE=InnoDB;
+```
+
 Pending
