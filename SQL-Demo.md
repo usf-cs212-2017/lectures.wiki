@@ -30,11 +30,17 @@ ssh [username]@[computer].cs.usfca.edu
 mysql -h sql.cs.usfca.edu -u [user##] -D [user##] -p
 ```
 
-Replace `[username]` (including the `[` and `]` square brackets) with your MyUSF username, `[computer]` with one of the lab computer names, like `g1201` or `hrn23501`, and `[user##]` with your assigned MySQL username and enter your password when prompted. 
+Replace `[username]` (including the `[` and `]` square brackets) with your MyUSF username, `[computer]` with one of the lab computer names, like `g1201` or `hrn23501`, and `[user##]` with your assigned MySQL username.
 
 The `-h` flag indicates the next value is the MySQL server hostname, the `-u` flag indicates the next value is the MySQL username, the `-D` flag indicates the database to use (will always be the same as your MySQL username), and `-p` indicates MySQL should prompt you for a password.
 
-You will always use these first few commands to get started using `mysql` on the lab computers.
+When prompted, enter your MySQl password. It will be default to the same as the username, but you should change this after logging in for the first time. You can do this using the following command:
+
+```sql
+SET PASSWORD = PASSWORD('newpass');
+```
+
+Replace `newpass` with your new password. If you forget this password, you must ask CS Support to reset your account. You only need to change the password after logging in for the first time.
 
 ## Creating Tables
 
