@@ -36,6 +36,9 @@ If you have not already passed [[Project 1]] (both functionality and design) and
 
 ## Final Graded Project
 
+The project(s) that will be graded during your final code review appointment depend on which projects you have already completed by the **last day of class**. You can only have the functionality of 1 project and design of 1 project evaluated during your final code review appointment. These do not have to be the same project, but must be consecutive projects. See the below table:
+
+<div align=center>
 <table>
 <thead>
 <tr>
@@ -57,42 +60,45 @@ If you have not already passed [[Project 1]] (both functionality and design) and
 <td align=center>Y</td><td align=center>Y</td>
 <td align=center>Y</td><td align=center>N</td>
 <td align=center>N</td><td align=center>N</td>
-<td>??</td><td>??</td>
+<td>[[Project 2]] Design</td><td>[[Project 3]] Tests*</td>
 </tr>
 
 <tr valign=top>
 <td align=center>Y</td><td align=center>Y</td>
 <td align=center>Y</td><td align=center>N</td>
 <td align=center>Y</td><td align=center>N</td>
-<td>??</td><td>??</td>
+<td>[[Project 2]] Design</td><td>[[Project 3]] Tests*</td>
 </tr>
 
 <tr valign=top>
 <td align=center>Y</td><td align=center>Y</td>
 <td align=center>Y</td><td align=center>Y</td>
 <td align=center>N</td><td align=center>N</td>
-<td>??</td><td>??</td>
+<td>[[Project 3]] Tests</td><td>[[Project 3]] Design</td>
 </tr>
 
 <tr valign=top>
 <td align=center>Y</td><td align=center>Y</td>
 <td align=center>Y</td><td align=center>Y</td>
 <td align=center>Y</td><td align=center>N</td>
-<td>[[Project 3]] Design</td><td>[[Project 4a]] Functionality</td>
+<td>[[Project 3]] Design</td><td>[[Project 4a]] Tests</td>
 </tr>
 
 <tr valign=top>
 <td align=center>Y</td><td align=center>Y</td>
 <td align=center>Y</td><td align=center>Y</td>
 <td align=center>Y</td><td align=center>Y</td>
-<td>[[Project 4a]] Functionality</td><td>[[Project 4b]] Functionality</td>
+<td>[[Project 4a]] Tests</td><td>[[Project 4b]] Demo</td>
 </tr>
 </tbody>
 </table>
 
+<sup>F: Functionality, D: Design/Code Review, *Will verify actually multithreading</sup>
+</div>
 
+You will receive a 0% on any remaining ungraded projects.
 
-The project(s) that will be graded during your final code review appointment depend on which projects you have already completed by the **last day of class**. The following assume you are passing [[Project 1]] functionality and design, and [[Project 2]] functionality.
+For example:
 
 - If you are not passing the design of [[Project 2]] by the last day of class, you may have the design of [[Project 2]] and the functionality of [[Project 3]] evaluated during your final code review.
 
