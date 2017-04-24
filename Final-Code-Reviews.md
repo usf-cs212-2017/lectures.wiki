@@ -1,8 +1,4 @@
-Here are some details regarding how your final project code reviews will be handled. Keep in mind the following [[Pass Requirement|Syllabus]] from the syllabus:
-
-> Project Pass Requirement 2: Students must pass the functionality requirements for a minimum of 3 projects and the design requirements for at least 2 projects by the end of the semester.
-
-Failure to meet 1 or more pass requirements will result in an automatic F letter grade for this course.
+Here are some details regarding how your final project code reviews will be handled. You can only have the functionality of 1 project and design of 1 project evaluated during your final code review appointment. These do not have to be the same project, but must be consecutive projects. See the following sections for details.
 
 ## Normal Review Cutoff
 
@@ -14,12 +10,46 @@ If you create a passing release, open an issue for that release on Github with t
 
 *I provide NO guarantee for any code review appointments requested after that date.* If you do not pass the functionality of a project by that date, then that will be the project verified and graded during your final code review.
 
-## Final Code Review
+## Final Code Review Appointment
 
-Pending
+**:calendar: Tuesday, May 16th to Thursday, May 18th, 2017**
 
+Your last code review appointment will be during finals week. You will receive a grade on your last unfinished project and your final grade for this class during this appointment. 
 
+You can sign up for a final code review appointment by logging into Canvas, clicking the "Calendar" icon at the side (below Courses), and then clicking on the "Scheduler" tab. You should see an appointment block titled "CS 212 Spring 2017". Each appointment is 30 minutes.
 
-<!--
-https://github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki/Final-Code-Review
-//-->
+Each person must sign up for exactly 1 appointment, which will be enforced by Canvas. Sign up quickly so you can work around your final exam and travel schedules. If you cannot make one of the listed times, please post on Piazza.
+
+You must arrive on-time for your appointment. If you arrive late, we may not be able to complete a full code review and your final project grade will suffer as a result.
+
+## Pass Requirements
+
+The [[Syllabus]] states the following **Pass Requirements** regarding projects:
+
+> **Project Pass Requirement 1:** Students must pass the functionality requirements for a minimum of 2 projects and the design requirements for at least 1 project by the project cutoff deadline.
+> 
+> **Project Pass Requirement 2:** Students must pass the functionality requirements for a minimum of 3 projects and the design requirements for at least 2 projects by the end of the semester.
+
+Failure to meet 1 or more of the pass requirements results in an automatic F letter grade for this course. 
+
+If you have not already passed [[Project 1]] (both functionality and design) and [[Project 2]] functionality, then you are already receiving an automatic F for this course and are not eligible for a final code review appointment.
+
+## Final Graded Project
+
+The project(s) that will be graded during your final code review appointment depend on which projects you have already completed by the **last day of class**. The following assume you are passing [[Project 1]] functionality and design, and [[Project 2]] functionality.
+
+- If you are not passing the design of [[Project 2]] by the last day of class, you may have the design of [[Project 2]] and the functionality of [[Project 3]] evaluated during your final code review.
+
+  *You must pass both the [[Project 2]] design and [[Project 3]] functionality to avoid an automatic F for this course. However, you will still receive an automatic 0% for [[Project 3]] design and all of [[Project 4]].*
+
+- If you are fully passing both the functionality and design of [[Project 2]] but not the functionality of [[Project 3]] by the last day of class, then both the functionality and design of [[Project 3]] will be evaluated.
+
+  *You must pass the functionality of [[Project 3]] to avoid an automatic F for this course. However, you will still receive an automatic 0% for all of [[Project 4]].*
+
+- If you are fully passing both the functionality and design of [[Project 2]] and the functionality of [[Project 3]] (but not the design) by the last day of class, then the design of [[Project 3]] and functionality of [[Project 4a]] will be evaluated.
+
+  *You will still earn an automatic 0% for [[Project 4b]].*
+
+- If you are fully passing both the functionality and design of [[Project 2]], and the functionality and design of [[Project 3]] by the last day of class, then the functionality of [[Project 4a]] and [[Project 4b]] will be evaluated.
+
+Keep in mind that meeting the pass requirements does not guarantee a passing grade. You can use the [What-If Grades](https://guides.instructure.com/m/4212/l/55065-how-do-i-approximate-my-assignment-scores-using-the-what-if-grades-feature) feature in Canvas to estimate the impact this will have on your final letter grade for the course.
