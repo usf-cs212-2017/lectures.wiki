@@ -36,6 +36,62 @@ If you have not already passed [[Project 1]] (both functionality and design) and
 
 ## Final Graded Project
 
+<table>
+<thead>
+<tr>
+<th colspan=2>[[Project 1]]</th>
+<th colspan=2>[[Project 2]]</th>
+<th colspan=2>[[Project 3]]</th>
+<th colspan=2>Final Code Review</th>
+</tr>
+<tr>
+<th>F</th><th>D</th>
+<th>F</th><th>D</th>
+<th>F</th><th>D</th>
+<th>Part 1</th><th>Part 2</th>
+</tr>
+</thead>
+
+<tbody>
+<tr valign=top>
+<td align=center>Y</td><td align=center>Y</td>
+<td align=center>Y</td><td align=center>N</td>
+<td align=center>N</td><td align=center>N</td>
+<td>??</td><td>??</td>
+</tr>
+
+<tr valign=top>
+<td align=center>Y</td><td align=center>Y</td>
+<td align=center>Y</td><td align=center>N</td>
+<td align=center>Y</td><td align=center>N</td>
+<td>??</td><td>??</td>
+</tr>
+
+<tr valign=top>
+<td align=center>Y</td><td align=center>Y</td>
+<td align=center>Y</td><td align=center>Y</td>
+<td align=center>N</td><td align=center>N</td>
+<td>??</td><td>??</td>
+</tr>
+
+<tr valign=top>
+<td align=center>Y</td><td align=center>Y</td>
+<td align=center>Y</td><td align=center>Y</td>
+<td align=center>Y</td><td align=center>N</td>
+<td>[[Project 3]] Design</td><td>[[Project 4a]] Functionality</td>
+</tr>
+
+<tr valign=top>
+<td align=center>Y</td><td align=center>Y</td>
+<td align=center>Y</td><td align=center>Y</td>
+<td align=center>Y</td><td align=center>Y</td>
+<td>[[Project 4a]] Functionality</td><td>[[Project 4b]] Functionality</td>
+</tr>
+</tbody>
+</table>
+
+
+
 The project(s) that will be graded during your final code review appointment depend on which projects you have already completed by the **last day of class**. The following assume you are passing [[Project 1]] functionality and design, and [[Project 2]] functionality.
 
 - If you are not passing the design of [[Project 2]] by the last day of class, you may have the design of [[Project 2]] and the functionality of [[Project 3]] evaluated during your final code review.
