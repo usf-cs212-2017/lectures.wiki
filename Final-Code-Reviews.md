@@ -42,10 +42,10 @@ The project(s) that will be graded during your final code review appointment dep
 <table width="100%">
 <thead>
 <tr>
-<th colspan=2>[[Project 1]]</th>
-<th colspan=2>[[Project 2]]</th>
-<th colspan=2>[[Project 3]]</th>
-<th colspan=2>Final Code Review</th>
+<th colspan=2 nowrap>[[Project 1]]</th>
+<th colspan=2 nowrap>[[Project 2]]</th>
+<th colspan=2 nowrap>[[Project 3]]</th>
+<th colspan=2 width="100%">Final Code Review</th>
 </tr>
 <tr>
 <th>F</th><th>D</th>
