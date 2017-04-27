@@ -13,7 +13,8 @@ Please work on these assignments before starting the rest of this lab.
 
 If you have completed the high priority items above, please work on the following during the remainder of lab: 
 
-- Pending
+- [SQL: Joins](https://usfca.instructure.com/courses/1566054/quizzes/2309960)
+- [SQL: Grouping](https://usfca.instructure.com/courses/1566054/quizzes/2309960)
 
 Please ask for help from the teacher assistants or instructor if you run into any issues. We will also be walking around class checking on your progress.
 
