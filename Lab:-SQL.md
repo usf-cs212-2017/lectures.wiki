@@ -16,3 +16,5 @@ If you have completed the high priority items above, please work on the followin
 - Pending
 
 Please ask for help from the teacher assistants or instructor if you run into any issues. We will also be walking around class checking on your progress.
+
+:warning: Check the deadline of these quizzes! They have a shorter deadline schedule due to the upcoming exam.
