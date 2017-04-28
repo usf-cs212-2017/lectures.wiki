@@ -4,19 +4,19 @@ The exam will take the entire class time of 65 minutes. The questions may consis
 
   1. You may reference the [Java 8 API Documentation](http://docs.oracle.com/javase/8/docs/api/) on the lab computers.
 
-    <table><tbody><tr><td>
-    :warning: <em>The exam and the APIs above are the only websites you may have open. You may not browse to any other page. Examples of what is not allowed include: the official Java tutorials, code examples on Github or StackOverflow, lecture slides, YouTube videos, or the old quizzes on Canvas. This is not an exhaustive list. Any website not explicitly authorized should be considered unauthorized.</em>
+  <table><tbody><tr><td>
+  :warning: <em>The exam and the APIs above are the only websites you may have open. You may not browse to any other page. Examples of what is not allowed include: the official Java tutorials, code examples on Github or StackOverflow, lecture slides, YouTube videos, or the old quizzes on Canvas. This is not an exhaustive list. Any website not explicitly authorized should be considered unauthorized.</em>
     </td></tr></tbody></table>
 
   2. You may ask the instructor for clarification on an exam question.
 
-    <table><tbody><tr><td>
+  <table><tbody><tr><td>
     :warning: <em>You may not copy from or consult with your fellow classmates (or anyone other than the instructor) during the exam. This includes copying from another student's computer monitor. Make sure you adjust your monitor when you arrive so it is not visible to others.</em>
     </td></tr></tbody></table>
 
   3. You may ask the instructor for a 1 blank page to use as scratch paper at the start of class. You will be asked to place your name on the page and return it at the end of the exam.
 
-    <table><tbody><tr><td>
+  <table><tbody><tr><td>
     :warning: <em>You may not bring your own paper. You must turn in your scratch paper at the end of class even if it is still blank.</em>
     </td></tr></tbody></table>
 
