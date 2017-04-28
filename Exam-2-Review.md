@@ -1,6 +1,24 @@
 ## Exam Format
 
-Pending
+The exam will take the entire class time of 65 minutes. The questions may consist of multiple choice (radio buttons), multiple answer (checkboxes), fill in the blank (text box), short answer (essay box), and short code snippets (essay box). The exam must be taken on the lab computers and will be conducted in Canvas. The exam is closed-book closed-note with these exceptions:
+
+1. You may reference the [CS 212 Documentation Portal](http://cs.usfca.edu/~cs212/docs/) on the lab computers. This includes the Java 8 API, Jetty API, Servlet API, Log4j2 API, and the  MySQL 5.5 Reference Guide.
+
+    :warning: *The exam and the portal website above are the only websites you may have open. You may not browse to any other page. Examples of what is not allowed include: the official Java tutorials, code examples on Github or StackOverflow, lecture slides, YouTube videos, or the old quizzes on Canvas. This is not an exhaustive list. Any website not explicitly authorized should be considered unauthorized.*
+
+2. You may ask the instructor for clarification on an exam question.
+
+    :warning: *You may not copy from or consult with your fellow classmates (or anyone other than the instructor) during the exam. This includes copying from another student's computer monitor. Make sure you adjust your monitor when you arrive so it is not visible to others.*
+
+3. You may ask the instructor for a 1 blank page to use as scratch paper at the start of class. You will be asked to place your name on the page and return it at the end of the exam.
+
+    :warning: *You may not bring your own paper. You must turn in your scratch paper at the end of class even if it is still blank.*
+
+:rotating_light: **There is a 0 tolerance cheating policy: any use of unauthorized materials will immediately result in a 0 on the exam.** As stated in the syllabus, honor code violations may also result in an immediate F for the entire course.
+
+This includes using your laptop or phone, opening any other program other than a browser on the lab computers, opening any other webpages other than Canvas or the Java 8 API, or opening any other pages in Canvas other than the exam.
+
+:information_source: *Canvas may assign your exam a grade based on the questions that can be automatically graded—not including any essay-style questions. Those questions will be graded manually, and your score will be adjusted after that process is complete.* 
 
 ## Exam Retake
 
