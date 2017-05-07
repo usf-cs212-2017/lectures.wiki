@@ -39,3 +39,9 @@ If you are a Windows user, you need to setup the tunnel (or port forwarding) usi
 
 - [Java Database Connectivity (JDBC) Slides](https://drive.google.com/file/d/0BxYofk0iB_upNUp2V1BiWGw3NlU/view?usp=sharing)
 - [The Java Tutorials – Lesson: JDBC Basics](https://docs.oracle.com/javase/tutorial/jdbc/basics/index.html)
+
+## Security Notes
+
+Nothing we do regarding security will be effective unless we use encrypted communication between the client browser and the web server. For this, you should be using HTTPS instead of HTTP. 
+
+Unless you are a security expert, I always recommend you use a package designed by security professionals for handling sensitive information (like username and passwords). However, there are some best practices guides out there. See the [OWASP](https://www.owasp.org/index.php/About_OWASP) [Password Storage Cheat Sheet](https://www.owasp.org/index.php/Password_Storage_Cheat_Sheet) for an example. 
