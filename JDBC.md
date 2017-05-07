@@ -1,6 +1,7 @@
 ## Code
 
-- Pending
+- [Jetty and JDBC](../tree/master/Jetty%20and%20JDBC)
+- User Accounts
 
 ## Videos
 
