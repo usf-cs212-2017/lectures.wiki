@@ -296,7 +296,7 @@
 
   <td width="33%">
     <sup>05/10 Wednesday</sup><br/>
-    [[User Accounts]]<br/>
+    [[User Accounts|JDBC]]<br/>
     <div align="right"><sub>Classes End</sub> <sup><sub>:calendar:</sub></sup></div>
   </td>
 
